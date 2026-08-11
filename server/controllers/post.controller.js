@@ -360,12 +360,16 @@ const deletePost = async (req, res) => {
     }
 
     const user = await User.findById(req.userId);
+    const community = await Community.findById(post.community);
 
     if (
       !user ||
       (post.user.toString() !== req.userId &&
-        user.role !== "moderator" &&
-        user.role !== "admin")
+        user.role !== "admin" &&
+        (!community ||
+          !community.moderators.some(
+            (moderator) => moderator.toString() === req.userId
+          )))
     ) {
       return res.status(401).json({
         message: "Unauthorized to delete this post",
