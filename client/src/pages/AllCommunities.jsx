@@ -1,0 +1,48 @@
+import { useEffect } from "react";
+import { getNotJoinedCommunitiesAction } from "../redux/actions/communityActions";
+import { useDispatch, useSelector } from "react-redux";
+import CommonLoading from "../components/loader/CommonLoading";
+import CommunityCard from "../components/community/CommunityCard";
+
+const AllCommunities = () => {
+  const dispatch = useDispatch();
+
+  const notJoinedCommunities = useSelector(
+    (state) => state.community?.notJoinedCommunities
+  );
+
+  useEffect(() => {
+    dispatch(getNotJoinedCommunitiesAction());
+  }, [dispatch]);
+
+  if (!notJoinedCommunities) {
+    return (
+      <div className="main-section flex items-center justify-center">
+        <CommonLoading />
+      </div>
+    );
+  }
+
+  if (notJoinedCommunities.length === 0) {
+    return (
+      <div className="main-section rounded-3xl border border-dashed border-primary-200 bg-white/80 p-8 text-center shadow-soft">
+        <p className="text-lg font-black text-ink-900">
+          No new spaces are available right now.
+        </p>
+        <p className="mt-2 text-sm text-ink-500">
+          Check back after more communities are added.
+        </p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="main-section grid grid-cols-1 items-center gap-5 rounded-3xl border border-white/70 bg-white/70 px-4 py-4 shadow-soft md:grid-cols-2">
+      {notJoinedCommunities?.map((community) => (
+        <CommunityCard key={community._id} community={community} />
+      ))}
+    </div>
+  );
+};
+
+export default AllCommunities;
