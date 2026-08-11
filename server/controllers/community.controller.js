@@ -317,10 +317,34 @@ const addModToCommunity = async (req, res) => {
   try {
     const userId = req.body.userId;
     const communityName = req.params.name;
+
+    const community = await Community.findOne({
+      name: communityName,
+    });
+
+    if (!community) {
+      return res.status(404).json({
+        message: "Community not found",
+      });
+    }
+
+    const requester = await User.findById(req.userId);
+
+    if (
+      !requester ||
+      (requester.role !== "admin" &&
+        !community.moderators.some(
+          (moderator) => moderator.toString() === req.userId
+        ))
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to add moderators to this community",
+      });
+    }
+
     const currentUser = await User.findById(userId);
 
-
-    if (currentUser.role !== "moderator") {
+    if (!currentUser || currentUser.role !== "moderator") {
       return res.status(401).json({
         message: "Only moderators can be added.",
       });
