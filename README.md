@@ -24,9 +24,33 @@ The original SocialEcho project is credited in the Open Source Attribution secti
 
 **Phase 1 — Rebranding & UI redesign: Complete**
 
+Phase 1 focused on transforming the inherited SocialEcho interface into the ConnectAI product identity.
+
+Implemented:
+
+- Rebranded the application from SocialEcho to ConnectAI
+- Redesigned the application visual identity and branding
+- Redesigned the authentication interface, including Sign In and Sign Up flows
+- Redesigned the main navigation and application layout
+- Redesigned the Home feed and Profile experience
+- Added the ConnectAI visual language, including branding, typography, spacing, and UI components
+- Updated frontend pages and components to use the ConnectAI product identity
+- Added project documentation and screenshots for the ConnectAI interface
+
 **Phase 2 — Backend security hardening: In progress**
 
-The current version includes the ConnectAI product identity and redesigned interface, while retaining the inherited social-platform functionality. Backend authorization and moderation workflows are being progressively audited and hardened.
+Phase 2 focuses on auditing and strengthening authorization and moderation workflows across the inherited backend.
+
+Implemented so far:
+
+- Server-side post deletion authorization
+- Community-scoped ban and unban authorization
+- Community-scoped moderator assignment authorization
+- Community-scoped moderation report access
+- Authorization for report dismissal
+- Validation of post/community relationships during report creation
+
+The current version retains the inherited social-platform functionality while progressively modernizing and hardening the codebase.
 
 ### Current Functionality
 
