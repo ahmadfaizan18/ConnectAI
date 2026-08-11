@@ -6,14 +6,14 @@ The project started from the open-source [SocialEcho](https://github.com/nz-m/So
 
 ## Current Status
 
-**Phase 1 — Rebranding & UI redesign: Complete**
+**Phase 1 — Rebranding & UI Redesign: Complete**
 
 The current version includes a redesigned ConnectAI identity and interface while retaining the existing application's core social functionality.
 
-### Current functionality
+### Current Functionality
 
 - User authentication and profiles
-- Posts, comments, likes and saved posts
+- Posts, comments, likes, and saved posts
 - Follow/unfollow functionality
 - Communities and community membership
 - Content reporting and moderation
@@ -23,7 +23,7 @@ The current version includes a redesigned ConnectAI identity and interface while
 - Email notifications
 - Automated content moderation
 
-### ConnectAI development roadmap
+### ConnectAI Development Roadmap
 
 - [ ] Strengthen authentication and authorization
 - [ ] AI-assisted post creation
@@ -41,12 +41,14 @@ The current version includes a redesigned ConnectAI identity and interface while
 ## Tech Stack
 
 ### Frontend
+
 - React.js
 - Redux
 - Tailwind CSS
 - Axios
 
 ### Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -55,6 +57,7 @@ The current version includes a redesigned ConnectAI identity and interface while
 - Passport.js
 
 ### AI / NLP
+
 - Hugging Face Transformers
 - Perspective API
 - TextRazor
@@ -62,6 +65,7 @@ The current version includes a redesigned ConnectAI identity and interface while
 - BART Large MNLI
 
 ### Other
+
 - Nodemailer
 - Crypto-js
 - Multer
@@ -85,64 +89,94 @@ The current version includes a redesigned ConnectAI identity and interface while
              │                       │
         NLP/Moderation          Email Services
         APIs / Classifier        Nodemailer
-Running Locally
-Prerequisites
-Node.js
-MongoDB or MongoDB Atlas
-1. Clone
-git clone <your-connectai-repository-url>
+```
+
+## Running Locally
+
+### Prerequisites
+
+- Node.js
+- MongoDB or MongoDB Atlas
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ahmadfaizan18/ConnectAI.git
 cd ConnectAI
-2. Install frontend dependencies
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
 cd client
 npm install
-3. Install backend dependencies
+```
+
+### 3. Install Backend Dependencies
+
+```bash
 cd ../server
 npm install
-4. Configure environment variables
+```
 
-Create the required .env files using the provided .env.example files.
+### 4. Configure Environment Variables
 
-Do not commit .env files or API keys to the repository.
+Create the required `.env` files using the provided `.env.example` files.
 
-5. Start the backend
+Do not commit `.env` files or API keys to the repository.
+
+### 5. Start the Backend
+
+```bash
 cd server
 npm start
+```
 
-The API runs on port 4000 by default.
+The API runs on port `4000` by default.
 
-6. Start the frontend
+### 6. Start the Frontend
 
-In a second terminal:
+Open a second terminal:
 
+```bash
 cd client
 npm start
+```
 
 The frontend runs on:
 
+```text
 http://localhost:3000
-Project Structure
+```
+
+## Project Structure
+
+```text
 ConnectAI/
 ├── client/              # React frontend
 ├── server/              # Express API and MongoDB integration
 ├── classifier_server/   # Optional NLP classification service
 ├── LICENSE
 └── README.md
-Development Roadmap
+```
+
+## Development Roadmap
 
 ConnectAI is being developed incrementally while modernizing the inherited codebase.
 
-The long-term goal is to combine a conventional social platform with AI-assisted creation, discovery, moderation and conversation intelligence.
+The long-term goal is to combine a conventional social platform with AI-assisted creation, discovery, moderation, and conversation intelligence.
 
 Major planned areas include:
 
-Authentication and authorization improvements
-AI-powered social features
-Real-time communication
-TypeScript migration
-Automated testing
-Database and API optimization
-Containerization and deployment
-Open Source Attribution
+- Authentication and authorization improvements
+- AI-powered social features
+- Real-time communication
+- TypeScript migration
+- Automated testing
+- Database and API optimization
+- Containerization and deployment
+
+## Open Source Attribution
 
 ConnectAI is derived from the open-source SocialEcho project by Neaz Mahmud.
 
@@ -154,8 +188,8 @@ The original MIT license and copyright notice are preserved in this repository.
 
 Copyright (c) 2023 Neaz Mahmud.
 
-License
+## License
 
 This project preserves the original MIT License from SocialEcho.
 
-See LICENSE for the complete license text.
+See [LICENSE](LICENSE) for the complete license text.
