@@ -1,193 +1,161 @@
 # ConnectAI
 
-ConnectAI is a customized MERN social platform foundation being evolved from the open-source SocialEcho project. The current application keeps the original social, moderation, community, profile, and context-authentication workflows while introducing a new ConnectAI product identity and UI direction for future AI-powered social features.
+ConnectAI is a full-stack social platform built with the MERN stack and currently being evolved into an AI-powered social experience.
 
-Original upstream project: [SocialEcho by Neaz Mahmud](https://github.com/nz-m/SocialEcho)
+The project started from the open-source [SocialEcho](https://github.com/nz-m/SocialEcho) codebase and is being substantially redesigned and extended through multiple development phases.
 
-Original demo: [SocialEcho Demo](https://youtu.be/Tmncayg7FeU)
+## Current Status
 
-Original SocialEcho reference screenshot:
+**Phase 1 — Rebranding & UI redesign: Complete**
 
-![Original SocialEcho community UI](https://raw.githubusercontent.com/nz-m/SocialEcho/main/resources/UI-community.png)
+The current version includes a redesigned ConnectAI identity and interface while retaining the existing application's core social functionality.
 
-## Table of Contents
+### Current functionality
 
-- [Project Overview](#project-overview)
-- [Features](#features)
-- [Technologies](#technologies)
-- [Schema Diagram](#schema-diagram)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [License](#license)
+- User authentication and profiles
+- Posts, comments, likes and saved posts
+- Follow/unfollow functionality
+- Communities and community membership
+- Content reporting and moderation
+- Admin and moderator dashboards
+- Context-based authentication
+- Device management
+- Email notifications
+- Automated content moderation
 
-## Project Overview
+### ConnectAI development roadmap
 
-ConnectAI is currently a full-stack social application built with the MERN stack: MongoDB, Express.js, React.js, and Node.js. It is being transformed into an AI-oriented social platform over multiple phases. Phase 1 focuses on rebranding and visual/product customization only; backend architecture, authentication behavior, and AI functionality remain inherited from SocialEcho for now.
-
-The inherited application includes automated content moderation, context-based authentication, profiles, posts, comments, likes, saved posts, follows, communities, reports, and admin/moderator dashboards.
-
-### Existing Automated Content Moderation
-
-The inherited automated content moderation system utilizes various NLP (Natural Language Processing) APIs. These APIs include:
-
-- Perspective API: Used for filtering spam, profanity, toxicity, harassment etc.
-- TextRazor API: Integrated for content categorization.
-- Hugging Face Interface API: Utilized with BART Large MNLI for content categorization.
-
-A Flask application has been developed to provide similar functionality as the Hugging Face Interface API's classifier. The Flask app utilizes the BART Large MNLI model. It operates as a zero-shot classification pipeline with a PyTorch framework.
-
-The system allows flexibility in choosing different services for API usage or disabling them without affecting overall functionality by using a common interface for interacting with the APIs.
-
-When a user posts content, it can pass through automated filtering to check community guideline compliance. Users can also report posts for manual review.
-
-### Existing Context-Based Authentication
-
-The inherited platform implements context-based authentication to enhance user account security. It takes into consideration user location, IP address, and device information for authentication purposes. Users can manage their devices directly from the platform.
-
-In case of a suspicious login attempt, users are promptly notified via email and are required to confirm their identity to protect against unauthorized access.
-
-### User Roles
-
-There are three existing user roles within the system:
-
-1. Admin: The admin role manages the overall system, including moderator management, community management, content moderation, monitoring user activity, and more.
-2. Moderators: Moderators manage communities, manually review reported posts, and perform other moderation-related tasks.
-3. General Users: General users have the ability to make posts, like comments, and perform other actions within the platform.
-
-
-
-## Features
-
-- [x] User authentication and authorization (JWT)
-- [x] User profile creation and management
-- [x] Post creation and management
-- [x] Commenting on posts
-- [x] Liking posts and comments
-- [x] Following/unfollowing users
-- [x] Reporting posts
-- [x] Content moderation
-- [x] Context-based authentication
-- [x] Device management
-- [x] Admin dashboard
-- [x] Moderator dashboard
-- [x] Email notifications
-- [ ] AI assistant features
-- [ ] Real-time notifications
+- [ ] Strengthen authentication and authorization
+- [ ] AI-assisted post creation
+- [ ] AI-generated post and discussion summaries
+- [ ] AI-suggested replies
+- [ ] Topic extraction and intelligent discovery
+- [ ] Semantic search
+- [ ] AI-powered community recommendations
+- [ ] Real-time notifications and messaging
 - [ ] TypeScript migration
+- [ ] Automated testing and CI
+- [ ] Database and API performance optimization
 - [ ] Dockerized production deployment
 
+## Tech Stack
 
-## Technologies
-
+### Frontend
 - React.js
 - Redux
+- Tailwind CSS
+- Axios
+
+### Backend
 - Node.js
 - Express.js
 - MongoDB
-- Tailwind CSS
-- JWT Authentication
+- Mongoose
+- JWT
 - Passport.js
+
+### AI / NLP
+- Hugging Face Transformers
+- Perspective API
+- TextRazor
+- Flask
+- BART Large MNLI
+
+### Other
 - Nodemailer
 - Crypto-js
-- Flask
-- Hugging Face Transformers
+- Multer
 
+## Architecture
 
-## Schema Diagram
-
-![Schema Diagram](https://raw.githubusercontent.com/nz-m/SocialEcho/main/resources/Schema-Diagram.png)
-
-
-
-## Getting Started
-
-### Prerequisites
-
-Before running the application, make sure you have the following installed:
-
-- Node.js
-- MongoDB or MongoDB Atlas account
-
-### Installation
-
-1. Clone the repository
-
-```bash
+```text
+                    ConnectAI
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+     React Client              Express API
+     React + Redux            Node.js + REST
+     Tailwind CSS                    │
+          │                          │
+          └──────────────┬───────────┘
+                         │
+                     MongoDB
+                         │
+             ┌───────────┴───────────┐
+             │                       │
+        NLP/Moderation          Email Services
+        APIs / Classifier        Nodemailer
+Running Locally
+Prerequisites
+Node.js
+MongoDB or MongoDB Atlas
+1. Clone
 git clone <your-connectai-repository-url>
-```
-2. Go to the project directory and install dependencies for both the client and server
-
-```bash
+cd ConnectAI
+2. Install frontend dependencies
 cd client
 npm install
-```
-
-```bash
-cd server
+3. Install backend dependencies
+cd ../server
 npm install
-```
+4. Configure environment variables
 
-3. Create a `.env` file in both the `client` and `server` directories and add the environment variables as shown in the `.env.example` files.
-4. Start the server
+Create the required .env files using the provided .env.example files.
 
-```bash
+Do not commit .env files or API keys to the repository.
+
+5. Start the backend
 cd server
 npm start
-```
 
-5. Start the client
+The API runs on port 4000 by default.
 
-```bash
+6. Start the frontend
+
+In a second terminal:
+
 cd client
 npm start
-```
 
+The frontend runs on:
 
-### Configuration
+http://localhost:3000
+Project Structure
+ConnectAI/
+├── client/              # React frontend
+├── server/              # Express API and MongoDB integration
+├── classifier_server/   # Optional NLP classification service
+├── LICENSE
+└── README.md
+Development Roadmap
 
-Run the `admin_tool.sh` script from the server directory with permissions for executing the script. This script is used for configuring the admin account, creating the initial communities, and other settings.
-```bash
-./admin_tool.sh
-``` 
+ConnectAI is being developed incrementally while modernizing the inherited codebase.
 
-#### `.env` Variables
+The long-term goal is to combine a conventional social platform with AI-assisted creation, discovery, moderation and conversation intelligence.
 
-For email service of context-based authentication, the following variables are required:
+Major planned areas include:
 
-```bash
-EMAIL=
-PASSWORD=
-EMAIL_SERVICE=
-```
+Authentication and authorization improvements
+AI-powered social features
+Real-time communication
+TypeScript migration
+Automated testing
+Database and API optimization
+Containerization and deployment
+Open Source Attribution
 
-For content moderation, you need the `PERSPECTIVE_API_KEY` and either the `INTERFACE_API_KEY` or `TEXTRAZOR_API_KEY`. Visit the following links to obtain the API keys:
+ConnectAI is derived from the open-source SocialEcho project by Neaz Mahmud.
 
-- [Perspective API](https://developers.perspectiveapi.com/s/docs-get-started)
-- [TextRazor API](https://www.textrazor.com/)
-- [Hugging Face Interface API](https://huggingface.co/facebook/bart-large-mnli)
+Original project:
 
-If you prefer, the Flask server can be run locally as an alternative to using the Hugging Face Interface API or TextRazor API. Refer to the `classifier_server` directory for more information.
+https://github.com/nz-m/SocialEcho
 
+The original MIT license and copyright notice are preserved in this repository.
 
->**Note:** Configuration for context-based authentication and content moderation features are **_not mandatory_** to run the application. However, these features will not be available if the configuration is not provided.
+Copyright (c) 2023 Neaz Mahmud.
 
+License
 
-## Usage
+This project preserves the original MIT License from SocialEcho.
 
-### Admin
-
-The admin dashboard can be accessed at the `/admin` route. Use the `admin_tool.sh` script to configure the admin account. The admin account can be used to manage moderators, communities, and perform other admin-related tasks. You can also enable/disable or switch API services using the admin dashboard.
-
-### Moderator
-
-The inherited codebase automatically assigns moderator status to accounts using the `@mod.socialecho.com` email domain. This behavior is preserved during Phase 1 and should be redesigned during the security phase.
-
-#### Original Demo
-https://youtu.be/Tmncayg7FeU
-
-## License
-
-This project preserves the original open-source MIT License from SocialEcho. Keep the original copyright and permission notice in copies or substantial portions of the software.
-
-Original copyright: Copyright (c) 2023 Neaz Mahmud.
-
+See LICENSE for the complete license text.
