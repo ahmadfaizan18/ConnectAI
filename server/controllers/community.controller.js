@@ -200,7 +200,31 @@ const banUser = async (req, res) => {
   try {
     const { id, name } = req.params;
 
-    const community = await Community.findOneAndUpdate(
+    const community = await Community.findOne({
+      name,
+    });
+
+    if (!community) {
+      return res.status(404).json({
+        message: "Community not found",
+      });
+    }
+
+    const user = await User.findById(req.userId);
+
+    if (
+      !user ||
+      (user.role !== "admin" &&
+        !community.moderators.some(
+          (moderator) => moderator.toString() === req.userId
+        ))
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to ban user from this community",
+      });
+    }
+
+    const updatedCommunity = await Community.findOneAndUpdate(
       {
         name,
       },
@@ -217,7 +241,7 @@ const banUser = async (req, res) => {
       }
     );
 
-    res.status(200).json(community);
+    res.status(200).json(updatedCommunity);
   } catch (error) {
     res.status(500).json({
       message: "Error banning user from community",
@@ -234,7 +258,31 @@ const unbanUser = async (req, res) => {
   try {
     const { id, name } = req.params;
 
-    const community = await Community.findOneAndUpdate(
+    const community = await Community.findOne({
+      name,
+    });
+
+    if (!community) {
+      return res.status(404).json({
+        message: "Community not found",
+      });
+    }
+
+    const user = await User.findById(req.userId);
+
+    if (
+      !user ||
+      (user.role !== "admin" &&
+        !community.moderators.some(
+          (moderator) => moderator.toString() === req.userId
+        ))
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to unban user from this community",
+      });
+    }
+
+    const updatedCommunity = await Community.findOneAndUpdate(
       {
         name,
       },
@@ -248,7 +296,7 @@ const unbanUser = async (req, res) => {
       }
     );
 
-    res.status(200).json(community);
+    res.status(200).json(updatedCommunity);
   } catch (error) {
     res.status(500).json({
       message: "Error unbanning user from community",
