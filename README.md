@@ -1,10 +1,13 @@
 # ConnectAI
 
-ConnectAI is a full-stack social platform built with the MERN stack and evolved from the open-source SocialEcho project.
+ConnectAI is a full-stack social platform built with the MERN stack and evolved from the open-source SocialEcho project. The project is being redesigned and extended into an AI-oriented social platform, with ongoing work focused on product modernization, backend security, user discovery, and AI-powered features.
 
-The project is being redesigned and extended into an AI-oriented social platform, with the current phase focused on product rebranding, UI redesign, backend security hardening, and modernization of the inherited codebase.
+## Live Demo
 
-The original SocialEcho project is credited in the Open Source Attribution section below.
+- **Live Application:** https://connectai-1.onrender.com
+- **GitHub Repository:** https://github.com/ahmadfaizan18/ConnectAI
+
+> Production deployment: React frontend on Render, Express/Node.js backend on Render, and MongoDB Atlas as the production database.
 
 ## Preview
 
@@ -20,79 +23,59 @@ The original SocialEcho project is credited in the Open Source Attribution secti
 
 ![ConnectAI Profile](screenshots/connectai-profile.png)
 
-## Current Status
+## Features
 
-**Phase 1 — Rebranding & UI redesign: Complete**
-
-Phase 1 focused on transforming the inherited SocialEcho interface into the ConnectAI product identity.
-
-Implemented:
-
-- Rebranded the application from SocialEcho to ConnectAI
-- Redesigned the application visual identity and branding
-- Redesigned the authentication interface, including Sign In and Sign Up flows
-- Redesigned the main navigation and application layout
-- Redesigned the Home feed and Profile experience
-- Added the ConnectAI visual language, including branding, typography, spacing, and UI components
-- Updated frontend pages and components to use the ConnectAI product identity
-- Added project documentation and screenshots for the ConnectAI interface
-
-**Phase 2 — Backend security hardening: In progress**
-
-Phase 2 focuses on auditing and strengthening authorization and moderation workflows across the inherited backend.
-
-Implemented so far:
-
-- Server-side post deletion authorization
-- Community-scoped ban and unban authorization
-- Community-scoped moderator assignment authorization
-- Community-scoped moderation report access
-- Authorization for report dismissal
-- Validation of post/community relationships during report creation
-
-The current version retains the inherited social-platform functionality while progressively modernizing and hardening the codebase.
-
-### Current Functionality
-
-- User authentication and profiles
+- User registration and authentication
+- JWT-based authentication with protected routes
+- User profiles and profile discovery
+- Unique `@username` system
+- Case-insensitive partial name and username search
+- Prefix-first search relevance ranking
 - Posts, comments, likes, and saved posts
 - Follow/unfollow functionality
 - Communities and community membership
 - Content reporting and moderation
 - Admin and moderator dashboards
-- Context-based authentication
 - Device management
-- Email notifications
+- Email notification and password-reset workflows
 - Automated content moderation
+- Responsive React-based interface
 
-### Security Improvements
+## Recent Engineering Work
 
-The backend is undergoing ongoing security hardening across authentication, authorization, and moderation workflows.
+### Username-Based User Discovery
 
-Implemented improvements include:
+- Added required unique usernames to user accounts
+- Backfilled usernames for existing users
+- Added username validation and duplicate-username handling
+- Added partial name/username search
+- Added prefix-first search ranking: username prefix, name prefix, then substring match
+- Removed email addresses from public user-search results
+- Added `@username` display across profiles, search results, posts, comments, and navigation
+- Added username support to signup and authentication responses
+
+### Backend Security Hardening
 
 - Server-side post ownership and role-based deletion authorization
 - Community-scoped ban and unban authorization
 - Community-scoped moderator assignment authorization
 - Community-scoped moderation report access
-- Authorization for report dismissal based on community moderation privileges
-- Validation of post and community relationships when creating reports
+- Authorization for report dismissal
+- Validation of post/community relationships during report creation
 - JWT-protected backend routes
 
-### ConnectAI Development Roadmap
+## Deployment
 
-- [x] Backend authorization hardening
-- [ ] AI-assisted post creation
-- [ ] AI-generated post and discussion summaries
-- [ ] AI-suggested replies
-- [ ] Topic extraction and intelligent discovery
-- [ ] Semantic search
-- [ ] AI-powered community recommendations
-- [ ] Real-time notifications and messaging
-- [ ] TypeScript migration
-- [ ] Automated testing and CI
-- [ ] Database and API performance optimization
-- [ ] Dockerized production deployment
+| Component | Technology | Deployment |
+|---|---|---|
+| Frontend | React.js, Redux, Tailwind CSS | Render Static Site |
+| Backend | Node.js, Express.js | Render Web Service |
+| Database | MongoDB, Mongoose | MongoDB Atlas |
+| Authentication | JWT, Passport.js | Backend |
+| Email | Nodemailer | Backend |
+| NLP / Moderation | Hugging Face, Perspective API, TextRazor | Backend / classifier service |
+
+Environment-specific secrets and configuration are managed through Render environment variables and are not committed to the repository.
 
 ## Tech Stack
 
@@ -129,22 +112,22 @@ Implemented improvements include:
 ## Architecture
 
 ```text
-                    ConnectAI
-                       │
-          ┌────────────┴────────────┐
-          │                         │
-     React Client              Express API
-     React + Redux            Node.js + REST
-     Tailwind CSS                    │
-          │                          │
-          └──────────────┬───────────┘
-                         │
-                     MongoDB
-                         │
-             ┌───────────┴───────────┐
-             │                       │
-        NLP/Moderation          Email Services
-        APIs / Classifier        Nodemailer
+                         ConnectAI
+                            │
+             ┌──────────────┴──────────────┐
+             │                             │
+        React Client                  Express API
+        React + Redux                Node.js + REST
+        Tailwind CSS                       │
+             │                             │
+             └──────────────┬──────────────┘
+                            │
+                       MongoDB Atlas
+                            │
+              ┌─────────────┴─────────────┐
+              │                           │
+        NLP / Moderation              Email Services
+        APIs / Classifier               Nodemailer
 ```
 
 ## Running Locally
@@ -179,7 +162,7 @@ npm install
 
 Create the required `.env` files using the provided `.env.example` files.
 
-Do not commit `.env` files or API keys to the repository.
+Do not commit `.env` files, passwords, API keys, database credentials, or other secrets to the repository.
 
 ### 5. Start the Backend
 
@@ -199,7 +182,7 @@ cd client
 npm start
 ```
 
-The frontend runs on:
+The frontend runs at:
 
 ```text
 http://localhost:3000
@@ -215,6 +198,24 @@ ConnectAI/
 ├── LICENSE
 └── README.md
 ```
+
+## Development Roadmap
+
+- [x] Product rebranding and UI redesign
+- [x] Backend authorization hardening
+- [x] Username-based user discovery
+- [x] Production deployment
+- [ ] AI-assisted post creation
+- [ ] AI-generated post and discussion summaries
+- [ ] AI-suggested replies
+- [ ] Topic extraction and intelligent discovery
+- [ ] Semantic search
+- [ ] AI-powered community recommendations
+- [ ] Real-time notifications and messaging
+- [ ] TypeScript migration
+- [ ] Automated testing and CI
+- [ ] Database and API performance optimization
+- [ ] Dockerized production deployment
 
 ## Open Source Attribution
 
