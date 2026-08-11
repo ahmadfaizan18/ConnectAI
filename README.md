@@ -1,8 +1,10 @@
 # ConnectAI
 
-ConnectAI is a full-stack social platform built with the MERN stack and currently being evolved into an AI-powered social experience.
+ConnectAI is a full-stack social platform built with the MERN stack and evolved from the open-source SocialEcho project.
 
-The project started from the open-source [SocialEcho](https://github.com/nz-m/SocialEcho) codebase and is being substantially redesigned and extended through multiple development phases.
+The project is being redesigned and extended into an AI-oriented social platform, with the current phase focused on product rebranding, UI redesign, backend security hardening, and modernization of the inherited codebase.
+
+The original SocialEcho project is credited in the Open Source Attribution section below.
 
 ## Preview
 
@@ -20,9 +22,11 @@ The project started from the open-source [SocialEcho](https://github.com/nz-m/So
 
 ## Current Status
 
-**Phase 1 — Rebranding & UI Redesign: Complete**
+**Phase 1 — Rebranding & UI redesign: Complete**
 
-The current version includes a redesigned ConnectAI identity and interface while retaining the existing application's core social functionality.
+**Phase 2 — Backend security hardening: In progress**
+
+The current version includes the ConnectAI product identity and redesigned interface, while retaining the inherited social-platform functionality. Backend authorization and moderation workflows are being progressively audited and hardened.
 
 ### Current Functionality
 
@@ -37,9 +41,23 @@ The current version includes a redesigned ConnectAI identity and interface while
 - Email notifications
 - Automated content moderation
 
+### Security Improvements
+
+The backend is undergoing ongoing security hardening across authentication, authorization, and moderation workflows.
+
+Implemented improvements include:
+
+- Server-side post ownership and role-based deletion authorization
+- Community-scoped ban and unban authorization
+- Community-scoped moderator assignment authorization
+- Community-scoped moderation report access
+- Authorization for report dismissal based on community moderation privileges
+- Validation of post and community relationships when creating reports
+- JWT-protected backend routes
+
 ### ConnectAI Development Roadmap
 
-- [ ] Strengthen authentication and authorization
+- [x] Backend authorization hardening
 - [ ] AI-assisted post creation
 - [ ] AI-generated post and discussion summaries
 - [ ] AI-suggested replies
@@ -173,22 +191,6 @@ ConnectAI/
 ├── LICENSE
 └── README.md
 ```
-
-## Development Roadmap
-
-ConnectAI is being developed incrementally while modernizing the inherited codebase.
-
-The long-term goal is to combine a conventional social platform with AI-assisted creation, discovery, moderation, and conversation intelligence.
-
-Major planned areas include:
-
-- Authentication and authorization improvements
-- AI-powered social features
-- Real-time communication
-- TypeScript migration
-- Automated testing
-- Database and API optimization
-- Containerization and deployment
 
 ## Open Source Attribution
 
