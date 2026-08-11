@@ -36,6 +36,24 @@ const addUserValidator = [
         throw err;
       }
     }),
+  check("username")
+    .isLength({ min: 3, max: 20 })
+    .withMessage("Username must be between 3 and 20 characters long")
+    .matches(/^[a-z0-9_]+$/)
+    .withMessage(
+      "Username can only contain lowercase letters, numbers, and underscores"
+    )
+    .trim()
+    .custom(async (value) => {
+      try {
+        const user = await User.findOne({ username: value });
+        if (user) {
+          throw new Error("This username is already taken");
+        }
+      } catch (err) {
+        throw err;
+      }
+    }),
   check(
     "password",
     "Please enter a password with 6 or more characters"

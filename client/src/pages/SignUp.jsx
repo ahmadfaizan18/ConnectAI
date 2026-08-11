@@ -12,6 +12,7 @@ const SignUpNew = () => {
   const [loading, setLoading] = useState(false);
   const [loadingText, setLoadingText] = useState("");
   const [name, setName] = useState("");
+  const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [avatar, setAvatar] = useState(null);
@@ -24,6 +25,10 @@ const SignUpNew = () => {
 
   const handleNameChange = (e) => {
     setName(e.target.value);
+  };
+
+  const handleUsernameChange = (e) => {
+    setUsername(e.target.value);
   };
 
   const handleEmailChange = (e) => {
@@ -73,6 +78,7 @@ const SignUpNew = () => {
     setLoadingText("Signing up...");
     const formData = new FormData();
     formData.append("name", name);
+    formData.append("username", username);
     formData.append("email", email);
     formData.append("password", password);
     formData.append("avatar", avatar);
@@ -175,11 +181,43 @@ const SignUpNew = () => {
               value={name}
               onChange={handleNameChange}
               className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
+              placeholder="Full name"
+              required
+              autoComplete="off"
+            />
+          </div>
+          <div className="relative mt-4 flex items-center">
+            <span className="absolute">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                className="mx-3 h-6 w-6 text-gray-300"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zm0 0v1.875a2.625 2.625 0 005.25 0V12a8.25 8.25 0 10-8.25 8.25h.375a2.625 2.625 0 000-5.25H12"
+                />
+              </svg>
+            </span>
+            <input
+              id="new-username"
+              name="new-username"
+              type="text"
+              value={username}
+              onChange={handleUsernameChange}
+              className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
               placeholder="Username"
               required
               autoComplete="off"
             />
           </div>
+          <p className="mt-2 text-xs text-ink-400">
+            3-20 characters: lowercase letters, numbers, and underscores
+          </p>
           <label
             htmlFor="avatar"
             className="mx-auto mt-6 flex cursor-pointer items-center rounded-xl border-2 border-dashed border-primary-200 bg-primary-50/40 px-3 py-3 text-center transition hover:border-primary-400"
@@ -275,7 +313,7 @@ const SignUpNew = () => {
               className="block w-full rounded-xl border border-ink-200 bg-white px-10 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
               placeholder="Password"
               required
-              autoComplete="off"
+              autoComplete="new-password"
             />
           </div>
           <div className="mt-6">

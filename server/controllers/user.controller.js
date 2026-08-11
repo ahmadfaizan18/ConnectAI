@@ -191,6 +191,7 @@ const signin = async (req, res, next) => {
       user: {
         _id: existingUser._id,
         name: existingUser.name,
+        username: existingUser.username,
         email: existingUser.email,
         role: existingUser.role,
         avatar: existingUser.avatar,
@@ -307,6 +308,7 @@ const addUser = async (req, res, next) => {
 
   newUser = new User({
     name: req.body.name,
+    username: req.body.username,
     email: req.body.email,
     password: hashedPassword,
     role: role,
@@ -327,9 +329,15 @@ const addUser = async (req, res, next) => {
       next();
     }
   } catch (err) {
-    res.status(400).json({
-      message: "Failed to add user",
-    });
+    if (err.code === 11000 && err.keyPattern?.username) {
+      res.status(400).json({
+        message: "This username is already taken",
+      });
+    } else {
+      res.status(400).json({
+        message: "Failed to add user",
+      });
+    }
   }
 };
 

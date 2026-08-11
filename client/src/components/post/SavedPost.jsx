@@ -38,6 +38,7 @@ const SavedPost = ({ post }) => {
           />
           <div className="">
             <p className="text-lg font-semibold">{user.name}</p>
+            <p className="text-xs text-gray-500">@{user.username}</p>
             <p className="text-xs text-gray-500">{community.name}</p>
           </div>
         </div>

@@ -99,6 +99,7 @@ const Navbar = ({ userData, toggleLeftbar, showLeftbar }) => {
                   <div className="text-sm font-semibold text-gray-700 hover:underline">
                     <Link to={`/profile`}>{userData.name}</Link>
                   </div>
+                  <div className="text-sm text-gray-500">@{userData.username}</div>
                   <div className="text-sm text-gray-500">{userData.email}</div>
                 </div>
                 <hr className="my-2" />

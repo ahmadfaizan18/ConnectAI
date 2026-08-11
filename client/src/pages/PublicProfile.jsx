@@ -66,6 +66,7 @@ const PublicProfile = () => {
 
   const {
     name,
+    username,
     avatar,
     location: userLocation,
     bio,
@@ -147,6 +148,9 @@ const PublicProfile = () => {
           <h1 className="mt-3 text-center text-lg font-bold capitalize">
             {name}
           </h1>
+          <p className="text-center text-sm font-medium text-ink-500">
+            @{username}
+          </p>
           <p className="ga-2 flex items-center justify-center text-center text-gray-500">
             <CiLocationOn className="text-lg" />
             {userLocation === "" ? "N/A" : userLocation}

@@ -22,6 +22,7 @@ const PublicProfileCard = ({ user }) => {
         />
         <div>
           <h2 className="font-bold text-base">{user.name}</h2>
+          <p className="text-sm text-ink-500">@{user.username}</p>
           <p className="flex items-center gap-2">
             <CiLocationOn className="text-lg" />
             {user.location || "N/A"}

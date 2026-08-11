@@ -37,6 +37,7 @@ const getPublicUsers = async (req, res) => {
         $project: {
           _id: 1,
           name: 1,
+          username: 1,
           avatar: 1,
           location: 1,
         },
@@ -53,6 +54,7 @@ const getPublicUsers = async (req, res) => {
         $project: {
           _id: 1,
           name: 1,
+          username: 1,
           avatar: 1,
           location: 1,
           followerCount: { $size: "$followers" },
@@ -137,6 +139,7 @@ const getPublicUser = async (req, res) => {
 
     const responseData = {
       name: user.name,
+      username: user.username,
       avatar: user.avatar,
       location: user.location,
       bio: user.bio,
@@ -270,7 +273,7 @@ const getFollowingUsers = async (req, res) => {
     const relationships = await Relationship.find({
       follower: req.userId,
     })
-      .populate("following", "_id name avatar location")
+      .populate("following", "_id name avatar location username")
       .lean();
 
     const followingUsers = relationships

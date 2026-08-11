@@ -41,6 +41,9 @@ const CommentSidebar = ({ comments }) => {
                       {comment.user.name}
                     </Link>
                   </span>
+                  <span className="text-gray-500 text-xs ml-1">
+                    @{comment.user.username}
+                  </span>
                   <p className="text-gray-500 text-xs ml-1">
                     {comment.createdAt}
                   </p>

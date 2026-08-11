@@ -46,6 +46,9 @@ const OwnProfileCard = ({ user }) => {
             <h2 className="mt-5 text-center text-2xl font-black text-ink-900">
               {user.name}
             </h2>
+            <p className="mt-1 text-center text-sm font-medium text-ink-500">
+              @{user.username}
+            </p>
             {user.bio ? (
               <p className="flex items-center justify-center gap-2 text-ink-600">
                 <GrContactInfo className="text-gray-500" />

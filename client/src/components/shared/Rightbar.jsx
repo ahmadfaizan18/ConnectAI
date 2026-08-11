@@ -171,6 +171,9 @@ const Rightbar = () => {
                     {user.name}
                   </Link>
                   <div className="text-xs text-slate-400">
+                    @{user.username}
+                  </div>
+                  <div className="text-xs text-slate-400">
                     Followers: {user.followerCount}
                   </div>
                 </div>

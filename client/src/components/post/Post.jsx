@@ -47,6 +47,7 @@ const Post = ({ post }) => {
                 {user.name}
               </Link>
             )}
+            <span className="text-sm text-gray-500">@{user.username}</span>
             <Link
               to={`/community/${community.name}`}
               className="text-sm text-gray-500"

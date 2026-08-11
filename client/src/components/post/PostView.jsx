@@ -90,6 +90,7 @@ const PostView = ({ post, userData }) => {
                 {user.name}
               </Link>
             )}
+            <span className="text-sm text-gray-500">@{user.username}</span>
             <Link
               to={`/community/${community.name}`}
               className="text-xs text-gray-500"
