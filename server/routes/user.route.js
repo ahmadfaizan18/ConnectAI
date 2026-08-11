@@ -11,6 +11,8 @@ const {
   getModProfile,
   getUser,
   updateInfo,
+  forgotPassword,
+  resetPassword,
 } = require("../controllers/user.controller");
 
 const {
@@ -64,6 +66,8 @@ router.post(
   signin,
   sendLoginVerificationEmail
 );
+router.post("/forgot-password", signUpSignInLimiter, forgotPassword);
+router.post("/reset-password", signUpSignInLimiter, resetPassword);
 router.post("/logout", logout);
 
 router.put("/:id", requireAuth, decodeToken, updateInfo);

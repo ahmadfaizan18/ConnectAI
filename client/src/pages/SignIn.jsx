@@ -193,6 +193,14 @@ const SignIn = () => {
               )}
             </button>
           </div>
+          <div className="mt-4 text-center">
+            <Link
+              to="/forgot-password"
+              className="text-sm font-medium text-primary-600 hover:text-primary-700"
+            >
+              Forgot password?
+            </Link>
+          </div>
         </form>
         <span className="flex items-center justify-center py-4 text-sm text-ink-600 lg:col-start-2">
           <a

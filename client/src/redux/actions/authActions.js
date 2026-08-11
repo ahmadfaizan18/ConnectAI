@@ -252,3 +252,19 @@ export const unblockContextAuthDataAction = (contextId) => async (dispatch) => {
     });
   }
 };
+
+export const forgotPasswordAction = (email) => async () => {
+  const { error, data } = await api.forgotPassword(email);
+  if (error) {
+    return { error, data: null };
+  }
+  return { error: null, data };
+};
+
+export const resetPasswordAction = (formData) => async () => {
+  const { error, data } = await api.resetPassword(formData);
+  if (error) {
+    return { error, data: null };
+  }
+  return { error: null, data };
+};

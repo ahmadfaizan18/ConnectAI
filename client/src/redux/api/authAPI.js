@@ -42,6 +42,40 @@ export const logout = async () => {
   }
 };
 
+export const forgotPassword = async (email) => {
+  try {
+    const res = await API.post(
+      "/users/forgot-password",
+      { email },
+      {
+        headers: {
+          "Content-Type": "application/json",
+        },
+      }
+    );
+    return { error: null, data: res.data };
+  } catch (error) {
+    return handleApiError(error);
+  }
+};
+
+export const resetPassword = async ({ email, token, newPassword }) => {
+  try {
+    const res = await API.post(
+      "/users/reset-password",
+      { email, token, newPassword },
+      {
+        headers: {
+          "Content-Type": "application/json",
+        },
+      }
+    );
+    return { error: null, data: res.data };
+  } catch (error) {
+    return handleApiError(error);
+  }
+};
+
 export const getModProfile = async () => {
   try {
     const res = await API.get("/users/moderator");
