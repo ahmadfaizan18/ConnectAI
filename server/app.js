@@ -19,7 +19,7 @@ const Database = require("./config/database");
 const decodeToken = require("./middlewares/auth/decodeToken");
 
 const app = express();
-
+app.set("trust proxy", 1);
 const cors = require("cors");
 const morgan = require("morgan");
 const passport = require("passport");
@@ -32,7 +32,7 @@ const db = new Database(process.env.MONGODB_URI, {
 });
 
 db.connect().catch((err) =>
-  console.error("Error connecting to database:", err)
+  console.error("Error connecting to database:", err),
 );
 
 app.use(cors());
@@ -40,7 +40,7 @@ app.use(morgan("dev"));
 app.use("/assets/userFiles", express.static(__dirname + "/assets/userFiles"));
 app.use(
   "/assets/userAvatars",
-  express.static(__dirname + "/assets/userAvatars")
+  express.static(__dirname + "/assets/userAvatars"),
 );
 
 app.use(express.json());
