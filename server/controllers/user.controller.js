@@ -1,13 +1,17 @@
 const bcrypt = require("bcrypt");
+const crypto = require("crypto");
+const nodemailer = require("nodemailer");
 const User = require("../models/user.model");
 const jwt = require("jsonwebtoken");
 const Token = require("../models/token.model");
 const Post = require("../models/post.model");
 const Community = require("../models/community.model");
 const UserPreference = require("../models/preference.model");
+const EmailVerification = require("../models/email.model");
 const formatCreatedAt = require("../utils/timeConverter");
 const { verifyContextData, types } = require("./auth.controller");
 const { saveLogInfo } = require("../middlewares/logger/logInfo");
+const { resetPasswordHTML } = require("../utils/emailTemplates");
 const duration = require("dayjs/plugin/duration");
 const dayjs = require("dayjs");
 dayjs.extend(duration);
@@ -459,6 +463,159 @@ const updateInfo = async (req, res) => {
   }
 };
 
+/**
+ * @route POST /users/forgot-password
+ */
+const forgotPassword = async (req, res) => {
+  const GENERIC_RESPONSE =
+    "If an account exists for that email, a reset link has been sent.";
+
+  try {
+    const { email } = req.body;
+
+    if (!email) {
+      return res.status(400).json({
+        message: "Invalid email address",
+      });
+    }
+
+    const existingUser = await User.findOne({
+      email: { $eq: email },
+    });
+
+    if (!existingUser) {
+      return res.status(200).json({
+        message: GENERIC_RESPONSE,
+      });
+    }
+
+    const resetToken = crypto.randomBytes(32).toString("hex");
+    const hashedToken = crypto
+      .createHash("sha256")
+      .update(resetToken)
+      .digest("hex");
+
+    const resetLink = `${process.env.CLIENT_URL}/reset-password?token=${resetToken}&email=${encodeURIComponent(email)}`;
+
+    const USER = process.env.EMAIL;
+    const PASS = process.env.PASSWORD;
+
+    let transporter = nodemailer.createTransport({
+      service: process.env.EMAIL_SERVICE,
+      auth: {
+        user: USER,
+        pass: PASS,
+      },
+    });
+
+    let info = await transporter.sendMail({
+      from: `"SocialEcho" <${USER}>`,
+      to: email,
+      subject: "Reset your password",
+      html: resetPasswordHTML(existingUser.name, resetLink),
+    });
+
+    const newVerification = new EmailVerification({
+      email,
+      verificationCode: hashedToken,
+      messageId: info.messageId,
+      for: "passwordReset",
+    });
+
+    await newVerification.save();
+
+    res.status(200).json({
+      message: GENERIC_RESPONSE,
+    });
+  } catch (err) {
+    await saveLogInfo(null, err.message, "password reset", "error");
+    res.status(500).json({
+      message: "Something went wrong",
+    });
+  }
+};
+
+/**
+ * @route POST /users/reset-password
+ */
+const resetPassword = async (req, res) => {
+  try {
+    const { email, token, newPassword } = req.body;
+
+    if (!email || !token || !newPassword) {
+      return res.status(400).json({
+        message: "Email, token and new password are required",
+      });
+    }
+
+    if (newPassword.length < 6) {
+      return res.status(400).json({
+        message: "Please enter a password with 6 or more characters",
+      });
+    }
+
+    const hashedToken = crypto
+      .createHash("sha256")
+      .update(token)
+      .digest("hex");
+
+    const verification = await EmailVerification.findOne({
+      email: { $eq: email },
+      verificationCode: { $eq: hashedToken },
+      for: { $eq: "passwordReset" },
+    });
+
+    if (!verification) {
+      return res.status(400).json({
+        message: "Invalid or expired reset link",
+      });
+    }
+
+    const thirtyMinutes = 30 * 60 * 1000;
+    if (
+      Date.now() - new Date(verification.createdAt).getTime() > thirtyMinutes
+    ) {
+      return res.status(400).json({
+        message: "Invalid or expired reset link",
+      });
+    }
+
+    const hashedPassword = await bcrypt.hash(newPassword, 10);
+
+    await User.findOneAndUpdate(
+      {
+        email: { $eq: email },
+      },
+      {
+        password: hashedPassword,
+      }
+    );
+
+    await EmailVerification.deleteOne({
+      _id: verification._id,
+    });
+
+    const existingUser = await User.findOne({
+      email: { $eq: email },
+    });
+
+    if (existingUser) {
+      await Token.deleteMany({
+        user: existingUser._id,
+      });
+    }
+
+    res.status(200).json({
+      message:
+        "Password reset successfully. Please sign in with your new password.",
+    });
+  } catch (err) {
+    res.status(500).json({
+      message: "Internal server error",
+    });
+  }
+};
+
 module.exports = {
   addUser,
   signin,
@@ -467,4 +624,6 @@ module.exports = {
   getModProfile,
   getUser,
   updateInfo,
+  forgotPassword,
+  resetPassword,
 };
