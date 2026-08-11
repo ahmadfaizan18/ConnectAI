@@ -359,6 +359,19 @@ const deletePost = async (req, res) => {
       });
     }
 
+    const user = await User.findById(req.userId);
+
+    if (
+      !user ||
+      (post.user.toString() !== req.userId &&
+        user.role !== "moderator" &&
+        user.role !== "admin")
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to delete this post",
+      });
+    }
+
     await post.remove();
     res.status(200).json({
       message: "Post deleted successfully",
