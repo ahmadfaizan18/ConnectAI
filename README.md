@@ -4,6 +4,20 @@ ConnectAI is a full-stack social platform built with the MERN stack and currentl
 
 The project started from the open-source [SocialEcho](https://github.com/nz-m/SocialEcho) codebase and is being substantially redesigned and extended through multiple development phases.
 
+## Preview
+
+### Sign In
+
+![ConnectAI Sign In](screenshots/connectai-signin.png)
+
+### Home Feed
+
+![ConnectAI Home Feed](screenshots/connectai-home.png)
+
+### Profile
+
+![ConnectAI Profile](screenshots/connectai-profile.png)
+
 ## Current Status
 
 **Phase 1 — Rebranding & UI Redesign: Complete**
