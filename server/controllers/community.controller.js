@@ -1,6 +1,7 @@
 const Community = require("../models/community.model");
 const Rule = require("../models/rule.model");
 const User = require("../models/user.model");
+const Post = require("../models/post.model");
 const Report = require("../models/report.model");
 const dayjs = require("dayjs");
 const relativeTime = require("dayjs/plugin/relativeTime");
@@ -390,6 +391,14 @@ const reportPost = async (req, res) => {
       });
     }
 
+    const post = await Post.findById(postId);
+
+    if (!post || post.community.toString() !== communityId) {
+      return res.status(400).json({
+        message: "Invalid post or community",
+      });
+    }
+
     const reportedPost = await Report.findOne({
       post: {$eq: postId},
     });
@@ -439,15 +448,30 @@ const getReportedPosts = async (req, res) => {
     const community = await Community.findOne({
       name: communityName,
     })
-      .select("_id")
+      .select("_id moderators")
       .lean();
 
-    const communityId = community._id;
     if (!community) {
       return res.status(404).json({
         message: "Community not found",
       });
     }
+
+    const requester = await User.findById(req.userId);
+
+    if (
+      !requester ||
+      (requester.role !== "admin" &&
+        !community.moderators.some(
+          (moderator) => moderator.toString() === req.userId
+        ))
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to view reported posts",
+      });
+    }
+
+    const communityId = community._id;
 
     const reportedPosts = await Report.find({ community: communityId })
       .populate({
@@ -493,6 +517,32 @@ const getReportedPosts = async (req, res) => {
 const removeReportedPost = async (req, res) => {
   try {
     const postId = req.params.postId;
+
+    const report = await Report.findOne({
+      post: postId,
+    });
+
+    if (!report) {
+      return res.status(404).json({
+        message: "Report not found",
+      });
+    }
+
+    const community = await Community.findById(report.community);
+    const requester = await User.findById(req.userId);
+
+    if (
+      !requester ||
+      (requester.role !== "admin" &&
+        (!community ||
+          !community.moderators.some(
+            (moderator) => moderator.toString() === req.userId
+          )))
+    ) {
+      return res.status(401).json({
+        message: "Unauthorized to remove reported post",
+      });
+    }
 
     await Report.findOneAndDelete({
       post: postId,
