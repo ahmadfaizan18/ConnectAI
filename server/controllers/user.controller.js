@@ -44,7 +44,7 @@ const signin = async (req, res, next) => {
     req,
     "User attempting to sign in",
     LOG_TYPE.SIGN_IN,
-    LEVEL.INFO
+    LEVEL.INFO,
   );
 
   try {
@@ -57,7 +57,7 @@ const signin = async (req, res, next) => {
         req,
         MESSAGE.INCORRECT_EMAIL,
         LOG_TYPE.SIGN_IN,
-        LEVEL.ERROR
+        LEVEL.ERROR,
       );
 
       return res.status(404).json({
@@ -67,7 +67,7 @@ const signin = async (req, res, next) => {
 
     const isPasswordCorrect = await bcrypt.compare(
       password,
-      existingUser.password
+      existingUser.password,
     );
 
     if (!isPasswordCorrect) {
@@ -75,7 +75,7 @@ const signin = async (req, res, next) => {
         req,
         MESSAGE.INCORRECT_PASSWORD,
         LOG_TYPE.SIGN_IN,
-        LEVEL.ERROR
+        LEVEL.ERROR,
       );
 
       return res.status(400).json({
@@ -96,7 +96,7 @@ const signin = async (req, res, next) => {
           req,
           MESSAGE.DEVICE_BLOCKED,
           LOG_TYPE.SIGN_IN,
-          LEVEL.WARN
+          LEVEL.WARN,
         );
 
         return res.status(401).json({
@@ -113,7 +113,7 @@ const signin = async (req, res, next) => {
           req,
           MESSAGE.CONTEXT_DATA_VERIFY_ERROR,
           LOG_TYPE.SIGN_IN,
-          LEVEL.ERROR
+          LEVEL.ERROR,
         );
 
         return res.status(500).json({
@@ -126,7 +126,7 @@ const signin = async (req, res, next) => {
           req,
           MESSAGE.MULTIPLE_ATTEMPT_WITHOUT_VERIFY,
           LOG_TYPE.SIGN_IN,
-          LEVEL.WARN
+          LEVEL.WARN,
         );
 
         return res.status(401).json({
@@ -153,7 +153,7 @@ const signin = async (req, res, next) => {
               "os",
               "platform",
               "browser",
-            ].includes(prop)
+            ].includes(prop),
           )
         ) {
           req.mismatchedProps = mismatchedProps;
@@ -202,7 +202,7 @@ const signin = async (req, res, next) => {
       req,
       MESSAGE.SIGN_IN_ERROR + err.message,
       LOG_TYPE.SIGN_IN,
-      LEVEL.ERROR
+      LEVEL.ERROR,
     );
 
     res.status(500).json({
@@ -230,7 +230,7 @@ const getUser = async (req, res, next) => {
     const totalCommunities = communities.length;
 
     const postCommunities = await Post.find({ user: user._id }).distinct(
-      "community"
+      "community",
     );
     const totalPostCommunities = postCommunities.length;
 
@@ -347,7 +347,7 @@ const logout = async (req, res) => {
         null,
         MESSAGE.LOGOUT_SUCCESS,
         LOG_TYPE.LOGOUT,
-        LEVEL.INFO
+        LEVEL.INFO,
       );
     }
     res.status(200).json({
@@ -500,7 +500,9 @@ const forgotPassword = async (req, res) => {
       .update(resetToken)
       .digest("hex");
 
-    const resetLink = `${process.env.CLIENT_URL}/reset-password?token=${resetToken}&email=${encodeURIComponent(email)}`;
+    const resetLink = `${
+      process.env.CLIENT_URL
+    }/reset-password?token=${resetToken}&email=${encodeURIComponent(email)}`;
 
     const USER = process.env.EMAIL;
     const PASS = process.env.PASSWORD;
@@ -533,6 +535,7 @@ const forgotPassword = async (req, res) => {
       message: GENERIC_RESPONSE,
     });
   } catch (err) {
+    console.error("PASSWORD RESET ERROR:", err);
     await saveLogInfo(null, err.message, "password reset", "error");
     res.status(500).json({
       message: "Something went wrong",
@@ -559,10 +562,7 @@ const resetPassword = async (req, res) => {
       });
     }
 
-    const hashedToken = crypto
-      .createHash("sha256")
-      .update(token)
-      .digest("hex");
+    const hashedToken = crypto.createHash("sha256").update(token).digest("hex");
 
     const verification = await EmailVerification.findOne({
       email: { $eq: email },
@@ -578,7 +578,8 @@ const resetPassword = async (req, res) => {
 
     const thirtyMinutes = 30 * 60 * 1000;
     if (
-      Date.now() - new Date(verification.createdAt).getTime() > thirtyMinutes
+      Date.now() - new Date(verification.createdAt).getTime() >
+      thirtyMinutes
     ) {
       return res.status(400).json({
         message: "Invalid or expired reset link",
@@ -593,7 +594,7 @@ const resetPassword = async (req, res) => {
       },
       {
         password: hashedPassword,
-      }
+      },
     );
 
     await EmailVerification.deleteOne({
