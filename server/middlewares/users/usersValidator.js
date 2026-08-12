@@ -1,7 +1,6 @@
 const { check, validationResult } = require("express-validator");
 const User = require("../../models/user.model");
-const path = require("path");
-const fs = require("fs");
+const { deleteByPublicId } = require("../../config/cloudinary");
 
 const addUserValidator = [
   check("name")
@@ -61,7 +60,7 @@ const addUserValidator = [
   check("role").default("general"),
 ];
 
-const addUserValidatorHandler = (req, res, next) => {
+const addUserValidatorHandler = async (req, res, next) => {
   const errors = validationResult(req);
   const mappedErrors = errors.mapped();
 
@@ -69,17 +68,7 @@ const addUserValidatorHandler = (req, res, next) => {
     next();
   } else {
     if (req.files && req.files.length > 0) {
-      const { filename } = req.files[0];
-      const filePath = path.join(
-        __dirname,
-        `../../assets/userAvatars/${filename}`
-      );
-      fs.unlink(filePath, (err) => {
-        if (err) {
-          console.error(err);
-        }
-        console.log(`${filePath} was deleted`);
-      });
+      await deleteByPublicId(req.filePublicId, "image");
     }
     res
       .status(400)

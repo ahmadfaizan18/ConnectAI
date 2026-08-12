@@ -66,13 +66,13 @@ ConnectAI is a full-stack social platform built with the MERN stack and evolved 
 
 ## Deployment
 
-| Component | Technology | Deployment |
-|---|---|---|
-| Frontend | React.js, Redux, Tailwind CSS | Render Static Site |
-| Backend | Node.js, Express.js | Render Web Service |
-| Database | MongoDB, Mongoose | MongoDB Atlas |
-| Authentication | JWT, Passport.js | Backend |
-| Email | Nodemailer | Backend |
+| Component        | Technology                               | Deployment                   |
+| ---------------- | ---------------------------------------- | ---------------------------- |
+| Frontend         | React.js, Redux, Tailwind CSS            | Render Static Site           |
+| Backend          | Node.js, Express.js                      | Render Web Service           |
+| Database         | MongoDB, Mongoose                        | MongoDB Atlas                |
+| Authentication   | JWT, Passport.js                         | Backend                      |
+| Email            | Nodemailer                               | Backend                      |
 | NLP / Moderation | Hugging Face, Perspective API, TextRazor | Backend / classifier service |
 
 Environment-specific secrets and configuration are managed through Render environment variables and are not committed to the repository.

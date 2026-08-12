@@ -10,12 +10,12 @@ const User = require("../models/user.model");
 const Relationship = require("../models/relationship.model");
 const Report = require("../models/report.model");
 const PendingPost = require("../models/pendingPost.model");
-const fs = require("fs");
+const { deleteByPublicId } = require("../config/cloudinary");
 
 const createPost = async (req, res) => {
   try {
     const { communityId, content } = req.body;
-    const { userId, file, fileUrl, fileType } = req;
+    const { userId, fileUrl, fileType } = req;
 
     const community = await Community.findOne({
       _id: { $eq: communityId },
@@ -23,13 +23,8 @@ const createPost = async (req, res) => {
     });
 
     if (!community) {
-      if (file) {
-        const filePath = `./assets/userFiles/${file.filename}`;
-        fs.unlink(filePath, (err) => {
-          if (err) {
-            console.error(err);
-          }
-        });
+      if (req.filePublicId) {
+        await deleteByPublicId(req.filePublicId, fileType || "image");
       }
 
       return res.status(401).json({
@@ -76,13 +71,15 @@ const confirmPost = async (req, res) => {
       return res.status(404).json({ message: "Post not found" });
     }
 
-    const { user, community, content, fileUrl, fileType } = pendingPost;
+    const { user, community, content, fileUrl, fileType, filePublicId } =
+      pendingPost;
     const newPost = new Post({
       user,
       community,
       content,
       fileUrl,
       fileType,
+      filePublicId,
     });
 
     await PendingPost.findOneAndDelete({

@@ -30,6 +30,9 @@ const userSchema = new Schema(
     avatar: {
       type: String,
     },
+    avatarPublicId: {
+      type: String,
+    },
     followers: [
       {
         type: Schema.Types.ObjectId,

@@ -1,23 +1,8 @@
-const fs = require("fs");
 const multer = require("multer");
-const path = require("path");
+const { uploadFromBuffer } = require("../../config/cloudinary");
 
 function fileUpload(req, res, next) {
-  const up_folder = path.join(__dirname, "../../assets/userFiles");
-
-  const storage = multer.diskStorage({
-    destination: (req, file, cb) => {
-      if (!fs.existsSync(up_folder)) {
-        fs.mkdirSync(up_folder, { recursive: true });
-      }
-      cb(null, up_folder);
-    },
-    filename: (req, file, cb) => {
-      const uniqueSuffix = Date.now() + "-" + Math.round(Math.random() * 1e9);
-      const ext = path.extname(file.originalname);
-      cb(null, file.fieldname + "-" + uniqueSuffix + ext);
-    },
-  });
+  const storage = multer.memoryStorage();
 
   const upload = multer({
     storage: storage,
@@ -36,7 +21,7 @@ function fileUpload(req, res, next) {
     },
   });
 
-  upload.any()(req, res, (err) => {
+  upload.any()(req, res, async (err) => {
     if (err) {
       return res.status(500).json({
         success: false,
@@ -50,15 +35,22 @@ function fileUpload(req, res, next) {
     }
 
     const file = req.files[0];
-    const fileUrl = `${req.protocol}://${req.get("host")}/assets/userFiles/${
-      file.filename
-    }`;
-
-    req.file = file;
-    req.fileUrl = fileUrl;
-    req.fileType = file.mimetype.split("/")[0];
-
-    next();
+    try {
+      const result = await uploadFromBuffer(file.buffer, {
+        folder: "posts",
+      });
+      req.file = file;
+      req.fileUrl = result.secure_url;
+      req.filePublicId = result.public_id;
+      req.fileType = file.mimetype.split("/")[0];
+      next();
+    } catch (uploadError) {
+      return res.status(500).json({
+        success: false,
+        message: "Error uploading file",
+        error: uploadError.message,
+      });
+    }
   });
 }
 

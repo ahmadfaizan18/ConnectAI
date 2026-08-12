@@ -1,9 +1,7 @@
 const mongoose = require("mongoose");
 const Schema = mongoose.Schema;
 
-const fs = require("fs");
-const path = require("path");
-const { promisify } = require("util");
+const { deleteByPublicId } = require("../config/cloudinary");
 
 const postSchema = new Schema(
   {
@@ -16,6 +14,9 @@ const postSchema = new Schema(
       trim: true,
     },
     fileType: {
+      type: String,
+    },
+    filePublicId: {
       type: String,
     },
     community: {
@@ -50,12 +51,8 @@ postSchema.index({ content: "text" });
 
 postSchema.pre("remove", async function (next) {
   try {
-    if (this.fileUrl) {
-      const filename = path.basename(this.fileUrl);
-      const deleteFilePromise = promisify(fs.unlink)(
-        path.join(__dirname, "../assets/userFiles", filename)
-      );
-      await deleteFilePromise;
+    if (this.filePublicId) {
+      await deleteByPublicId(this.filePublicId, this.fileType || "image");
     }
 
     await this.model("Comment").deleteMany({ _id: this.comments });

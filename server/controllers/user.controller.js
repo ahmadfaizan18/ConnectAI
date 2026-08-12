@@ -297,11 +297,7 @@ const addUser = async (req, res, next) => {
 
   const defaultAvatar =
     "https://raw.githubusercontent.com/nz-m/public-files/main/dp.jpg";
-  const fileUrl = req.files?.[0]?.filename
-    ? `${req.protocol}://${req.get("host")}/assets/userAvatars/${
-        req.files[0].filename
-      }`
-    : defaultAvatar;
+  const fileUrl = req.fileUrl ? req.fileUrl : defaultAvatar;
 
   const emailDomain = req.body.email.split("@")[1];
   const role = emailDomain === "mod.socialecho.com" ? "moderator" : "general";
@@ -313,6 +309,7 @@ const addUser = async (req, res, next) => {
     password: hashedPassword,
     role: role,
     avatar: fileUrl,
+    avatarPublicId: req.filePublicId ? req.filePublicId : null,
   });
 
   try {

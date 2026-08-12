@@ -1,22 +1,8 @@
-const fs = require("fs");
-function avatarUpload(req, res, next) {
-  const multer = require("multer");
-  const path = require("path");
-  const up_folder = path.join(__dirname, "../../assets/userAvatars");
+const multer = require("multer");
+const { uploadFromBuffer } = require("../../config/cloudinary");
 
-  const storage = multer.diskStorage({
-    destination: (req, file, cb) => {
-      if (!fs.existsSync(up_folder)) {
-        fs.mkdirSync(up_folder, { recursive: true });
-      }
-      cb(null, up_folder);
-    },
-    filename: (req, file, cb) => {
-      const uniqueSuffix = Date.now() + "-" + Math.round(Math.random() * 1e9);
-      const ext = path.extname(file.originalname);
-      cb(null, file.fieldname + "-" + uniqueSuffix + ext);
-    },
-  });
+function avatarUpload(req, res, next) {
+  const storage = multer.memoryStorage();
 
   const upload = multer({
     storage: storage,
@@ -36,15 +22,34 @@ function avatarUpload(req, res, next) {
     },
   });
 
-  upload.any()(req, res, (err) => {
+  upload.any()(req, res, async (err) => {
     if (err) {
-      res.status(500).json({
+      return res.status(500).json({
         success: false,
         message: "Error uploading file",
         error: err.message,
       });
-    } else {
+    }
+
+    if (!req.files || req.files.length === 0) {
+      return next();
+    }
+
+    const file = req.files[0];
+    try {
+      const result = await uploadFromBuffer(file.buffer, {
+        folder: "avatars",
+        resourceType: "image",
+      });
+      req.fileUrl = result.secure_url;
+      req.filePublicId = result.public_id;
       next();
+    } catch (uploadError) {
+      return res.status(500).json({
+        success: false,
+        message: "Error uploading file",
+        error: uploadError.message,
+      });
     }
   });
 }

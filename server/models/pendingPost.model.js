@@ -1,9 +1,7 @@
 const mongoose = require("mongoose");
 const Schema = mongoose.Schema;
 
-const fs = require("fs");
-const path = require("path");
-const { promisify } = require("util");
+const { deleteByPublicId } = require("../config/cloudinary");
 
 const pendingPostSchema = new Schema(
   {
@@ -16,6 +14,9 @@ const pendingPostSchema = new Schema(
       trim: true,
     },
     fileType: {
+      type: String,
+    },
+    filePublicId: {
       type: String,
     },
     community: {
@@ -45,12 +46,8 @@ const pendingPostSchema = new Schema(
 
 pendingPostSchema.pre("remove", async function (next) {
   try {
-    if (this.fileUrl) {
-      const filename = path.basename(this.fileUrl);
-      const deleteFilePromise = promisify(fs.unlink)(
-        path.join(__dirname, "../assets/userFiles", filename)
-      );
-      await deleteFilePromise;
+    if (this.filePublicId) {
+      await deleteByPublicId(this.filePublicId, this.fileType || "image");
     }
     next();
   } catch (error) {
@@ -62,12 +59,8 @@ pendingPostSchema.pre("deleteMany", async function (next) {
   try {
     const pendingPosts = await this.model.find(this.getFilter());
     for (const post of pendingPosts) {
-      if (post.fileUrl) {
-        const filename = path.basename(post.fileUrl);
-        const deleteFilePromise = promisify(fs.unlink)(
-          path.join(__dirname, "../assets/userFiles", filename)
-        );
-        await deleteFilePromise;
+      if (post.filePublicId) {
+        await deleteByPublicId(post.filePublicId, post.fileType || "image");
       }
     }
     next();
