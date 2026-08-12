@@ -1,6 +1,5 @@
 const bcrypt = require("bcrypt");
 const crypto = require("crypto");
-const nodemailer = require("nodemailer");
 const User = require("../models/user.model");
 const jwt = require("jsonwebtoken");
 const Token = require("../models/token.model");
@@ -12,6 +11,7 @@ const formatCreatedAt = require("../utils/timeConverter");
 const { verifyContextData, types } = require("./auth.controller");
 const { saveLogInfo } = require("../middlewares/logger/logInfo");
 const { resetPasswordHTML } = require("../utils/emailTemplates");
+const { sendEmail } = require("../utils/email");
 const duration = require("dayjs/plugin/duration");
 const dayjs = require("dayjs");
 dayjs.extend(duration);
@@ -504,19 +504,7 @@ const forgotPassword = async (req, res) => {
       process.env.CLIENT_URL
     }/reset-password?token=${resetToken}&email=${encodeURIComponent(email)}`;
 
-    const USER = process.env.EMAIL;
-    const PASS = process.env.PASSWORD;
-
-    let transporter = nodemailer.createTransport({
-      service: process.env.EMAIL_SERVICE,
-      auth: {
-        user: USER,
-        pass: PASS,
-      },
-    });
-
-    let info = await transporter.sendMail({
-      from: `"SocialEcho" <${USER}>`,
+    const data = await sendEmail({
       to: email,
       subject: "Reset your password",
       html: resetPasswordHTML(existingUser.name, resetLink),
@@ -525,7 +513,7 @@ const forgotPassword = async (req, res) => {
     const newVerification = new EmailVerification({
       email,
       verificationCode: hashedToken,
-      messageId: info.messageId,
+      messageId: data.id,
       for: "passwordReset",
     });
 

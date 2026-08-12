@@ -1,12 +1,11 @@
-const nodemailer = require("nodemailer");
 const SuspiciousLogin = require("../../models/suspiciousLogin.model");
 const UserContext = require("../../models/context.model");
 const EmailVerification = require("../../models/email.model");
 const { query, validationResult } = require("express-validator");
 const { verifyLoginHTML } = require("../../utils/emailTemplates");
+const { sendEmail } = require("../../utils/email");
 
 const CLIENT_URL = process.env.CLIENT_URL;
-const EMAIL_SERVICE = process.env.EMAIL_SERVICE;
 
 const verifyLoginValidation = [
   query("email").isEmail().normalizeEmail(),
@@ -20,9 +19,6 @@ const verifyLoginValidation = [
   },
 ];
 const sendLoginVerificationEmail = async (req, res) => {
-  const USER = process.env.EMAIL;
-  const PASS = process.env.PASSWORD;
-
   const currentContextData = req.currentContextData;
 
   const { email, name } = req.user;
@@ -32,16 +28,7 @@ const sendLoginVerificationEmail = async (req, res) => {
   const blockLink = `${CLIENT_URL}/block-device?id=${id}&email=${email}`;
 
   try {
-    let transporter = nodemailer.createTransport({
-      service: EMAIL_SERVICE,
-      auth: {
-        user: USER,
-        pass: PASS,
-      },
-    });
-
-    let info = await transporter.sendMail({
-      from: `"SocialEcho" <${USER}>`,
+    const data = await sendEmail({
       to: email,
       subject: "Action Required: Verify Recent Login",
       html: verifyLoginHTML(
@@ -55,7 +42,7 @@ const sendLoginVerificationEmail = async (req, res) => {
     const newVerification = new EmailVerification({
       email,
       verificationCode: id,
-      messageId: info.messageId,
+      messageId: data.id,
       for: "login",
     });
 
