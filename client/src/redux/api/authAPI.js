@@ -18,8 +18,15 @@ export const signUp = async (formData) => {
     });
     return { error: null, data: res.data };
   } catch (error) {
+    const responseData = error.response?.data;
+    const errors = Array.isArray(responseData?.errors)
+      ? responseData.errors
+      : [
+          responseData?.message ||
+            "Unable to create your account. Please try again.",
+        ];
     return {
-      error: error.response.data.errors,
+      error: errors,
       data: null,
     };
   }

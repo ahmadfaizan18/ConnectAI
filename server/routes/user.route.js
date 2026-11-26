@@ -46,7 +46,7 @@ router.get("/public-users/:id", requireAuth, decodeToken, getPublicUser);
 router.get("/public-users", requireAuth, decodeToken, getPublicUsers);
 router.get("/moderator", requireAuth, decodeToken, getModProfile);
 router.get("/following", requireAuth, decodeToken, getFollowingUsers);
-router.get("/:id", requireAuth, getUser);
+router.get("/:id", requireAuth, decodeToken, getUser);
 
 router.post(
   "/signup",

@@ -24,15 +24,13 @@ const SignIn = () => {
     event.preventDefault();
     setLoading(true);
     setLoadingText("Signing in...");
-    const formData = new FormData();
-    formData.append("username", username);
-    formData.append("password", password);
+    const credentials = { username, password };
     const timeout = setTimeout(() => {
       setLoadingText(
         "This is taking longer than usual. Please wait while backend services are getting started."
       );
     }, 5000);
-    await dispatch(signInAction(formData, navigate));
+    await dispatch(signInAction(credentials, navigate));
     setLoading(false);
     clearTimeout(timeout);
   };

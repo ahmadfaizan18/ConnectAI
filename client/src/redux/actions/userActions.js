@@ -12,7 +12,7 @@ export const getUserAction = (id) => async (dispatch) => {
 
     dispatch({
       type: types.GET_USER_SUCCESS,
-      payload: data,
+      payload: data?.user ?? data,
     });
   } catch (error) {
     dispatch({
@@ -22,7 +22,7 @@ export const getUserAction = (id) => async (dispatch) => {
   }
 };
 
-export const updateUserAction = (id, formData) => async (dispatch) => {
+export const updateUserAction = (id, formData) => async (dispatch, getState) => {
   try {
     const { error, data } = await api.updateUser(id, formData);
 
@@ -30,15 +30,14 @@ export const updateUserAction = (id, formData) => async (dispatch) => {
       throw new Error(error);
     }
 
+    const currentUser = getState().user?.user || {};
     dispatch({
       type: types.GET_USER_SUCCESS,
-      payload: data,
+      payload: { ...currentUser, ...(data?.user ?? data) },
     });
+    return { success: true };
   } catch (error) {
-    dispatch({
-      type: types.GET_USER_FAIL,
-      payload: error.message,
-    });
+    return { success: false, error: error.message };
   }
 };
 

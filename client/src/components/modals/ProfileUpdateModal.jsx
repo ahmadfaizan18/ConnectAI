@@ -1,9 +1,6 @@
-import { Fragment, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { Dialog, Transition } from "@headlessui/react";
-import {
-  getUserAction,
-  updateUserAction,
-} from "../../redux/actions/userActions";
+import { updateUserAction } from "../../redux/actions/userActions";
 import { useDispatch } from "react-redux";
 import ButtonLoadingSpinner from "../loader/ButtonLoadingSpinner";
 import { FiUser, FiMapPin, FiEdit } from "react-icons/fi";
@@ -40,22 +37,35 @@ const ProfileUpdateModal = ({ user, isOpen, onClose }) => {
   const [interests, setInterests] = useState(
     user.interests ? user.interests : ""
   );
+  const [updateError, setUpdateError] = useState(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    setBio(user.bio || "");
+    setLocation(user.location || "");
+    setInterests(user.interests || "");
+    setUpdateError(null);
+  }, [isOpen, user.bio, user.location, user.interests]);
 
   const handleUpdateProfile = async () => {
     setIsUpdating(true);
+    setUpdateError(null);
 
-    const formData = {
+    const profileUpdates = {
       bio,
       location,
       interests,
     };
 
-    await dispatch(updateUserAction(user._id, formData));
-    await dispatch(getUserAction(user._id));
-    setBio("");
-    setLocation("");
-    setInterests("");
+    const result = await dispatch(updateUserAction(user._id, profileUpdates));
     setIsUpdating(false);
+
+    if (!result?.success) {
+      setUpdateError(result?.error || "Unable to update your profile.");
+      return;
+    }
+
     onClose();
   };
 
@@ -100,6 +110,11 @@ const ProfileUpdateModal = ({ user, isOpen, onClose }) => {
                   >
                     Update Profile
                   </Dialog.Title>
+                  {updateError && (
+                    <p className="mt-3 text-sm text-red-600" role="alert">
+                      {updateError}
+                    </p>
+                  )}
 
                   <div className="mt-4">
                     <div className="flex items-center space-x-2">

@@ -71,7 +71,9 @@ const SignUpNew = () => {
     formData.append("name", name);
     formData.append("username", username);
     formData.append("password", password);
-    formData.append("avatar", avatar);
+    if (avatar) {
+      formData.append("avatar", avatar);
+    }
     formData.append("role", "general");
     formData.append("isConsentGiven", isConsentGiven.toString());
 

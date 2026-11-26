@@ -11,15 +11,16 @@ const UserProfile = ({ userData }) => {
   const dispatch = useDispatch();
   const [loading, setLoading] = useState(false);
   const user = useSelector((state) => state.user?.user);
+  const userError = useSelector((state) => state.user?.userError);
   const posts = user?.posts;
+  const profileUserId = userData?._id;
 
   useEffect(() => {
+    if (!profileUserId) return;
+
     setLoading(true);
-    const fetchUser = async () => {
-      await dispatch(getUserAction(userData._id));
-    };
-    fetchUser().then(() => setLoading(false));
-  }, [dispatch, userData._id]);
+    dispatch(getUserAction(profileUserId)).finally(() => setLoading(false));
+  }, [dispatch, profileUserId]);
 
   const MemoizedPostOnProfile = memo(PostOnProfile);
 
@@ -31,9 +32,23 @@ const UserProfile = ({ userData }) => {
 
   return (
     <>
-      {loading || !user || !posts ? (
+      {loading ? (
         <div className="flex justify-center items-center h-screen">
           <CommonLoading />
+        </div>
+      ) : userError ? (
+        <div
+          className="rounded-3xl border border-red-200 bg-white/90 p-6 text-center text-red-700 shadow-soft"
+          role="alert"
+        >
+          Could not load your profile. {userError}
+        </div>
+      ) : !user || !Array.isArray(posts) ? (
+        <div
+          className="rounded-3xl border border-red-200 bg-white/90 p-6 text-center text-red-700 shadow-soft"
+          role="alert"
+        >
+          Profile data is unavailable. Please reload the page.
         </div>
       ) : (
         <>

@@ -2,9 +2,15 @@
 // This replaces lines 369-416 in the file
 
 const User = require("../models/user.model");
+const Post = require("../models/post.model");
+const Community = require("../models/community.model");
 const jwt = require("jsonwebtoken");
 const bcrypt = require("bcrypt");
 const Token = require("../models/token.model");
+const dayjs = require("dayjs");
+const relativeTime = require("dayjs/plugin/relativeTime");
+
+dayjs.extend(relativeTime);
 
 const refreshToken = async (req, res) => {
   try {
@@ -109,8 +115,18 @@ const isBcryptHash = (password) => /^\$2[abyx]/.test(password);
 
 const signin = async (req, res) => {
   try {
-    const { username, password } = req.body;
-    // Sign in logic - look up user by username
+    const { username: submittedUsername, password } = req.body || {};
+    const username =
+      typeof submittedUsername === "string"
+        ? submittedUsername.trim().toLowerCase()
+        : "";
+
+    if (!username || typeof password !== "string" || !password) {
+      return res.status(400).json({
+        message: "Username and password are required",
+      });
+    }
+
     const existingUser = await User.findOne({ username });
     if (!existingUser) {
       return res.status(401).json({
@@ -118,43 +134,28 @@ const signin = async (req, res) => {
       });
     }
 
-    // Backward-compatible password check:
-    // 1. If stored password is bcrypt hash, use bcrypt.compare()
-    // 2. If stored password is plaintext, compare directly
-    // 3. On successful plaintext auth, replace with bcrypt hash
+    // Accept legacy plaintext passwords once and migrate them to bcrypt.
     let passwordValid = false;
 
-    const isHash = isBcryptHash(existingUser.password);
-    console.log("Signin: isBcryptHash result", isHash);
-    console.log("Signin: stored password field present", !!existingUser.password);
-    console.log("Signin: stored password field length", existingUser.password ? existingUser.password.length : 0);
-
-    if (isHash) {
-      // New: stored password is already hashed
-      console.log("Signin: executing bcrypt comparison path");
+    if (isBcryptHash(existingUser.password)) {
       passwordValid = await bcrypt.compare(password, existingUser.password);
-      console.log("Signin: bcrypt.compare result", passwordValid);
     } else {
-      // Legacy: stored password is plaintext
-      console.log("Signin: executing plaintext comparison path");
       passwordValid = password === existingUser.password;
-      console.log("Signin: plaintext comparison result", passwordValid);
       // On successful authentication, migrate to bcrypt hash
       if (passwordValid) {
         try {
-          const salt = await bcrypt.genSalt(10);
-          existingUser.password = await bcrypt.hash(password, salt);
-          await existingUser.save();
-        } catch (err) {
-          console.error("Password migration failed:", err);
-          // Continue with login even if migration fails;
-          // the user will be re-prompted on next attempt
+          const hashedPassword = await bcrypt.hash(password, 10);
+          await User.updateOne(
+            { _id: existingUser._id },
+            { $set: { password: hashedPassword } }
+          );
+        } catch (migrationError) {
+          console.error("Password migration failed:", migrationError);
         }
       }
     }
 
     if (!passwordValid) {
-      console.log("Signin: password validation failed — returning 401");
       return res.status(401).json({
         message: "Invalid credentials",
       });
@@ -185,8 +186,11 @@ const signin = async (req, res) => {
     });
     await tokenRecord.save();
 
-    // Step 4: Return both tokens
+    const user = existingUser.toObject();
+    delete user.password;
+
     res.status(200).json({
+      user,
       accessToken,
       refreshToken,
       accessTokenUpdatedAt: new Date().toLocaleString(),
@@ -214,16 +218,59 @@ const logout = async (req, res) => {
 
 const getUser = async (req, res) => {
   try {
-    const user = await User.findById(req.user.id).select("-password");
+    const userId = req.userId;
+    if (req.params.id !== String(userId)) {
+      return res.status(403).json({ message: "Forbidden" });
+    }
+
+    const user = await User.findById(userId)
+      .select("-password -email")
+      .lean();
     if (!user) {
       return res.status(404).json({
         message: "User not found",
       });
     }
+
+    const [posts, totalCommunities, postCommunityIds] = await Promise.all([
+      Post.find({ user: userId })
+        .sort({ createdAt: -1 })
+        .populate("community", "name members")
+        .lean(),
+      Community.countDocuments({ members: userId }),
+      Post.distinct("community", { user: userId }),
+    ]);
+
+    const formattedPosts = posts.map((post) => {
+      const community = post.community;
+      const isMember = Boolean(
+        community?.members?.some(
+          (memberId) => String(memberId) === String(userId)
+        )
+      );
+
+      return {
+        ...post,
+        createdAt: dayjs(post.createdAt).fromNow(),
+        community: community
+          ? { _id: community._id, name: community.name }
+          : { name: "Space unavailable" },
+        isMember,
+      };
+    });
+
     res.status(200).json({
-      user,
+      user: {
+        ...user,
+        duration: dayjs(user.createdAt).fromNow(true),
+        totalPosts: posts.length,
+        totalCommunities,
+        totalPostCommunities: postCommunityIds.length,
+        posts: formattedPosts,
+      },
     });
   } catch (err) {
+    console.error("Profile fetch error:", err);
     res.status(500).json({
       message: "Internal server error",
     });
@@ -232,16 +279,43 @@ const getUser = async (req, res) => {
 
 const updateInfo = async (req, res) => {
   try {
-    const { name } = req.body;
+    if (req.params.id !== String(req.userId)) {
+      return res.status(403).json({ message: "Forbidden" });
+    }
+
+    const allowedFields = ["name", "bio", "location", "interests"];
+    const updates = {};
+    for (const field of allowedFields) {
+      if (Object.prototype.hasOwnProperty.call(req.body || {}, field)) {
+        if (typeof req.body[field] !== "string") {
+          return res.status(400).json({
+            message: `${field} must be a string`,
+          });
+        }
+        updates[field] = req.body[field].trim();
+      }
+    }
+
+    if (Object.keys(updates).length === 0) {
+      return res.status(400).json({ message: "No profile fields to update" });
+    }
+
     const user = await User.findByIdAndUpdate(
-      req.user.id,
-      { name },
-      { new: true }
-    ).select("-password");
+      req.userId,
+      { $set: updates },
+      { new: true, runValidators: true }
+    )
+      .select("-password -email")
+      .lean();
+    if (!user) {
+      return res.status(404).json({ message: "User not found" });
+    }
+
     res.status(200).json({
       user,
     });
   } catch (err) {
+    console.error("Profile update error:", err);
     res.status(500).json({
       message: "Internal server error",
     });
@@ -278,7 +352,7 @@ const resetPassword = async (req, res) => {
 
 const addUser = async (req, res) => {
   try {
-    const { username, password, name, avatar } = req.body;
+    const { username, password, name, avatar } = req.body || {};
     // Check if user already exists
     const existingUser = await User.findOne({ username });
     if (existingUser) {
@@ -291,7 +365,8 @@ const addUser = async (req, res) => {
       username,
       password,
       name: name || "",
-      avatar: avatar || null,
+      avatar: req.fileUrl || (avatar && avatar !== "null" ? avatar : null),
+      avatarPublicId: req.filePublicId,
       role: "general",
     });
     await user.save();
@@ -305,6 +380,19 @@ const addUser = async (req, res) => {
       },
     });
   } catch (err) {
+    console.error("Signup error:", err);
+    if (err.code === 11000) {
+      const duplicateField = Object.keys(err.keyPattern || {})[0];
+      const fieldName = duplicateField === "username" ? "Username" : "Account";
+      return res.status(409).json({
+        errors: [`${fieldName} is already in use`],
+      });
+    }
+    if (err.name === "ValidationError") {
+      return res.status(400).json({
+        errors: Object.values(err.errors).map((validationError) => validationError.message),
+      });
+    }
     res.status(500).json({
       message: "Internal server error",
     });
