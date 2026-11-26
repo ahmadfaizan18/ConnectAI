@@ -41,6 +41,25 @@ export const createPostAction = (formData) => async (dispatch) => {
   }
 };
 
+export const createPersonalPostAction = (formData) => async (dispatch) => {
+  const { error, data } = await api.createPersonalPost(formData);
+  if (error) {
+    dispatch({
+      type: types.CREATE_PERSONAL_POST_FAIL,
+      payload: error,
+      meta: { requiresAuth: true },
+    });
+    return { success: false, error };
+  }
+
+  dispatch({
+    type: types.CREATE_PERSONAL_POST_SUCCESS,
+    payload: data,
+    meta: { requiresAuth: true },
+  });
+  return { success: true, post: data };
+};
+
 const dispatchCreatePostSuccess = (dispatch, type, payload) => {
   dispatch({
     type,
@@ -522,4 +541,11 @@ export const getPublicPostsAction = (publicUserId) => async (dispatch) => {
       },
     });
   }
+};
+
+export const clearPublicPostsAction = () => (dispatch) => {
+  dispatch({
+    type: types.CLEAR_PUBLIC_POSTS,
+    meta: { requiresAuth: true },
+  });
 };

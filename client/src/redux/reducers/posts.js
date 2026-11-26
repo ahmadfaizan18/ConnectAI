@@ -54,8 +54,22 @@ const postsReducer = (state = initialState, action) => {
         isPostInappropriate: false,
       };
 
+    case types.CREATE_PERSONAL_POST_SUCCESS: {
+      const alreadyInFeed = state.posts.some((post) => post._id === payload._id);
+      return {
+        ...state,
+        posts: [
+          payload,
+          ...state.posts.filter((post) => post._id !== payload._id),
+        ],
+        totalPosts: alreadyInFeed ? state.totalPosts : state.totalPosts + 1,
+        postError: null,
+      };
+    }
+
     case types.CREATE_POST_FAIL:
     case types.CONFIRM_POST_FAIL:
+    case types.CREATE_PERSONAL_POST_FAIL:
       return {
         ...state,
         postError: payload,
@@ -293,7 +307,13 @@ const postsReducer = (state = initialState, action) => {
     case types.GET_PUBLIC_POSTS_FAIL:
       return {
         ...state,
+        publicPosts: [],
         postError: payload,
+      };
+    case types.CLEAR_PUBLIC_POSTS:
+      return {
+        ...state,
+        publicPosts: [],
       };
     case types.INCREASE_SAVED_BY_COUNT:
       return {

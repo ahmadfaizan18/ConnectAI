@@ -4,11 +4,11 @@ import {
   clearPostsAction,
 } from "../../redux/actions/postActions";
 import { useSelector, useDispatch } from "react-redux";
-import Post from "../post/Post";
+import UserPostCard from "../post/UserPostCard";
+import PersonalPostForm from "../form/PersonalPostForm";
 import CommonLoading from "../loader/CommonLoading";
-import Home from "../../assets/home.jpg";
 
-const MemoizedPost = memo(Post);
+const MemoizedPost = memo(UserPostCard);
 
 const LoadMoreButton = ({ onClick, isLoading }) => (
   <button
@@ -65,13 +65,12 @@ const MainSection = ({ userData }) => {
         <p className="text-xs font-bold uppercase tracking-[0.24em] text-primary-600">
           ConnectAI Feed
         </p>
-        <h1 className="mt-2 text-2xl font-black text-ink-900">
-          Ideas from your spaces
-        </h1>
+        <h1 className="mt-2 text-2xl font-black text-ink-900">Posts from your people</h1>
         <p className="mt-2 text-sm text-ink-500">
-          Follow the latest posts from communities you have joined.
+          Create a post for your followers, and see posts from people you follow.
         </p>
       </div>
+      <PersonalPostForm />
       <div>{memoizedPosts}</div>
 
       {posts.length > 0 && posts.length < totalPosts && (
@@ -83,14 +82,10 @@ const MainSection = ({ userData }) => {
 
       {posts.length === 0 && (
         <div className="flex flex-col items-center justify-center rounded-3xl border border-dashed border-primary-200 bg-white/80 p-8 text-center text-ink-700 shadow-soft">
-          <p className="py-5 text-lg font-black text-ink-900">
-            Your feed is ready for a first signal.
-          </p>
+          <p className="py-5 text-lg font-black text-ink-900">No posts in your feed yet.</p>
           <p className="mb-4 max-w-md text-sm text-ink-500">
-            Join a space and share a post to start shaping your ConnectAI
-            network.
+            Share your first post, or follow someone to see their posts here.
           </p>
-          <img className="max-w-sm rounded-3xl" loading="lazy" src={Home} alt="Empty ConnectAI feed" />
         </div>
       )}
     </>

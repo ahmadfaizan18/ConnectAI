@@ -5,6 +5,11 @@ const { deleteByPublicId } = require("../config/cloudinary");
 
 const postSchema = new Schema(
   {
+    postType: {
+      type: String,
+      enum: ["community", "text", "photo"],
+      default: "community",
+    },
     content: {
       type: String,
       trim: true,
@@ -22,7 +27,6 @@ const postSchema = new Schema(
     community: {
       type: Schema.Types.ObjectId,
       ref: "Community",
-      required: true,
     },
     user: {
       type: Schema.Types.ObjectId,

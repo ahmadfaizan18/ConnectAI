@@ -235,10 +235,14 @@ const getUser = async (req, res) => {
     const [posts, totalCommunities, postCommunityIds] = await Promise.all([
       Post.find({ user: userId })
         .sort({ createdAt: -1 })
+        .populate("user", "name avatar username")
         .populate("community", "name members")
         .lean(),
       Community.countDocuments({ members: userId }),
-      Post.distinct("community", { user: userId }),
+      Post.distinct("community", {
+        user: userId,
+        community: { $exists: true, $ne: null },
+      }),
     ]);
 
     const formattedPosts = posts.map((post) => {

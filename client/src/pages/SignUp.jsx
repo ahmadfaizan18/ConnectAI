@@ -321,21 +321,6 @@ const SignUpNew = () => {
           >
             Sign Up
           </button>
-
-          <div className="mt-6 flex items-center justify-center">
-            <Link
-              to={"/signin"}
-              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
-            >
-              Sign In
-            </Link>
-            <Link
-              to={"/signup"}
-              className="text-center w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
-            >
-              Sign Up
-            </Link>
-          </div>
         </form>
       </div>
     </section>

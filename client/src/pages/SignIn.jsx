@@ -90,7 +90,7 @@ const SignIn = () => {
             </Link>
             <Link
               to="/signup"
-              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-medium text-ink-500"
+              className="w-1/3 border-b-2 border-ink-200 pb-4 text-center font-medium text-ink-500"
             >
               Sign Up
             </Link>

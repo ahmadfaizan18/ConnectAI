@@ -1,24 +1,31 @@
 import { useEffect, useState } from "react";
-import Post from "../post/Post";
+import UserPostCard from "../post/UserPostCard";
 import { useSelector, useDispatch } from "react-redux";
-import { getPublicPostsAction } from "../../redux/actions/postActions";
+import {
+  clearPublicPostsAction,
+  getPublicPostsAction,
+} from "../../redux/actions/postActions";
 import CommonLoading from "../loader/CommonLoading";
 
 const PublicPost = ({ publicUserId }) => {
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [loadedUserId, setLoadedUserId] = useState(null);
   const dispatch = useDispatch();
   const publicPosts = useSelector((state) => state.posts?.publicPosts);
 
   useEffect(() => {
     const getPublicPosts = async () => {
       setLoading(true);
+      setLoadedUserId(null);
+      dispatch(clearPublicPostsAction());
       await dispatch(getPublicPostsAction(publicUserId));
       setLoading(false);
+      setLoadedUserId(publicUserId);
     };
     getPublicPosts();
   }, [dispatch, publicUserId]);
 
-  if (loading) {
+  if (loading || loadedUserId !== publicUserId) {
     return (
       <div className="flex mt-5 justify-center items-center">
         <CommonLoading />
@@ -36,7 +43,7 @@ const PublicPost = ({ publicUserId }) => {
       ) : (
         <div className="">
           {publicPosts?.map((post) => (
-            <Post key={post._id} post={post} />
+            <UserPostCard key={post._id} post={post} />
           ))}
         </div>
       )}

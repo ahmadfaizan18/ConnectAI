@@ -56,7 +56,7 @@ const PublicProfile = () => {
     setFollowLoading(false);
   };
 
-  if (!userProfile) {
+  if (!userProfile || String(userProfile.userId) !== String(publicUserId)) {
     return (
       <div className="col-span-2 flex items-center justify-center">
         <CommonLoading />
@@ -276,7 +276,7 @@ const PublicProfile = () => {
           )}
         </div>
       </div>
-      {isUserFollowing && <PublicPost publicUserId={publicUserId} />}
+      {isFollowing && <PublicPost publicUserId={publicUserId} />}
     </div>
   );
 };

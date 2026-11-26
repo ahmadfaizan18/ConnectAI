@@ -2,6 +2,7 @@ import { useEffect, useState, memo } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { getUserAction } from "../../redux/actions/userActions";
 import PostOnProfile from "../post/PostOnProfile";
+import UserPostCard from "../post/UserPostCard";
 import OwnProfileCard from "./OwnProfileCard";
 import CommonLoading from "../loader/CommonLoading";
 import OwnInfoCard from "./OwnInfoCard";
@@ -26,9 +27,13 @@ const UserProfile = ({ userData }) => {
 
   let postToShow;
 
-  postToShow = posts?.map((post) => (
-    <MemoizedPostOnProfile key={post._id} post={post} />
-  ));
+  postToShow = posts?.map((post) =>
+    post.postType === "text" || post.postType === "photo" ? (
+      <UserPostCard key={post._id} post={post} />
+    ) : (
+      <MemoizedPostOnProfile key={post._id} post={post} />
+    )
+  );
 
   return (
     <>
@@ -70,7 +75,7 @@ const UserProfile = ({ userData }) => {
                 Your profile is waiting for its first idea.
               </p>
               <p className="mb-4 max-w-md text-sm text-ink-500">
-                Share a post in one of your spaces and it will appear here.
+                Share a text post or photo and it will appear here.
               </p>
               <img
                 className="max-w-sm rounded-3xl"

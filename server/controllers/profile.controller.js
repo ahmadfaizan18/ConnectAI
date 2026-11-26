@@ -138,6 +138,7 @@ const getPublicUser = async (req, res) => {
       postsLast30Days.length > 0 ? postsLast30Days[0].total : 0;
 
     const responseData = {
+      userId: String(user._id),
       name: user.name,
       username: user.username,
       avatar: user.avatar,

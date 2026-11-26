@@ -24,6 +24,20 @@ export const createPost = async (formData) => {
   }
 };
 
+export const createPersonalPost = async (formData) => {
+  try {
+    const { data } = await API.post("/posts/personal", formData, {
+      headers: { "Content-Type": "multipart/form-data" },
+    });
+    return { error: null, data };
+  } catch (error) {
+    if (error.response?.status === 403 && error.response.data?.type === "inappropriateContent") {
+      return { error: "This post was blocked because its text was flagged.", data: null };
+    }
+    return handleApiError(error);
+  }
+};
+
 export const confirmPost = async (confirmationToken) => {
   try {
     const { data } = await API.post(`/posts/confirm/${confirmationToken}`);

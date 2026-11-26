@@ -58,6 +58,55 @@ const createPost = async (req, res) => {
   }
 };
 
+const createPersonalPost = async (req, res) => {
+  const postType = req.body?.postType;
+  const content =
+    typeof req.body?.content === "string" ? req.body.content.trim() : "";
+
+  if (!["text", "photo"].includes(postType)) {
+    if (req.filePublicId) await deleteByPublicId(req.filePublicId, "image");
+    return res.status(400).json({ message: "Choose a text or photo post." });
+  }
+
+  if (postType === "text" && (!content || req.fileUrl)) {
+    if (req.filePublicId) await deleteByPublicId(req.filePublicId, "image");
+    return res.status(400).json({
+      message: "Text posts need text and cannot include a photo.",
+    });
+  }
+
+  if (postType === "photo" && !req.fileUrl) {
+    return res.status(400).json({ message: "Choose a photo to post." });
+  }
+
+  if (content.length > 3000) {
+    if (req.filePublicId) await deleteByPublicId(req.filePublicId, "image");
+    return res
+      .status(400)
+      .json({ message: "Post text cannot exceed 3000 characters." });
+  }
+
+  try {
+    const post = await new Post({
+      postType,
+      content,
+      user: req.userId,
+      fileUrl: req.fileUrl || null,
+      fileType: req.fileType || null,
+      filePublicId: req.filePublicId || null,
+    }).save();
+
+    const populatedPost = await Post.findById(post._id)
+      .populate("user", "name avatar username")
+      .lean();
+    populatedPost.createdAt = dayjs(populatedPost.createdAt).fromNow();
+    return res.status(201).json(populatedPost);
+  } catch (error) {
+    if (req.filePublicId) await deleteByPublicId(req.filePublicId, "image");
+    return res.status(500).json({ message: "Could not create your post." });
+  }
+};
+
 const confirmPost = async (req, res) => {
   try {
     const { confirmationToken } = req.params;
@@ -155,6 +204,21 @@ const getPost = async (req, res) => {
       return res.status(404).json({ message: "Post not found" });
     }
 
+    if (["text", "photo"].includes(post.postType)) {
+      const isOwner = String(post.user?._id || post.user) === String(userId);
+      const isFollower =
+        isOwner ||
+        (await Relationship.exists({
+          follower: userId,
+          following: post.user?._id || post.user,
+        }));
+      if (!isFollower) {
+        return res
+          .status(403)
+          .json({ message: "Follow this user to view the post." });
+      }
+    }
+
     const comments = await findCommentsByPostId(postId);
 
     post.comments = formatComments(comments);
@@ -200,26 +264,27 @@ const findReportByPostAndUser = async (postId, userId) =>
 const getPosts = async (req, res) => {
   try {
     const userId = req.userId;
-    const { limit = 10, skip = 0 } = req.query;
+    const limit = Math.min(
+      Math.max(parseInt(req.query.limit, 10) || 10, 1),
+      50
+    );
+    const skip = Math.max(parseInt(req.query.skip, 10) || 0, 0);
+    const followedUserIds = await Relationship.find({ follower: userId }).distinct(
+      "following"
+    );
+    const authors = [...followedUserIds, userId];
+    const personalPostFilter = {
+      postType: { $in: ["text", "photo"] },
+      user: { $in: authors },
+    };
 
-    const communities = await Community.find({
-      members: userId,
-    });
-
-    const communityIds = communities.map((community) => community._id);
-
-    const posts = await Post.find({
-      community: {
-        $in: communityIds,
-      },
-    })
+    const posts = await Post.find(personalPostFilter)
       .sort({
         createdAt: -1,
       })
       .populate("user", "name avatar username")
-      .populate("community", "name")
-      .skip(parseInt(skip))
-      .limit(parseInt(limit))
+      .skip(skip)
+      .limit(limit)
       .lean();
 
     const formattedPosts = posts.map((post) => ({
@@ -227,11 +292,7 @@ const getPosts = async (req, res) => {
       createdAt: dayjs(post.createdAt).fromNow(),
     }));
 
-    const totalPosts = await Post.countDocuments({
-      community: {
-        $in: communityIds,
-      },
-    });
+    const totalPosts = await Post.countDocuments(personalPostFilter);
 
     res.status(200).json({
       formattedPosts,
@@ -611,45 +672,36 @@ const getSavedPosts = async (req, res) => {
   }
 };
 
-/**
- * Retrieves up to 10 posts of the public user that are posted in the communities
- * that both the public user and the current user are members of.
- *
- * @route GET /posts/:publicUserId/userPosts
- *
- * @param req.userId - The id of the current user.
- *
- * @param {string} req.params.publicUserId - The id of the public user whose posts to retrieve.
- */
+/** Retrieves a user's personal posts only for that user and their followers. */
 const getPublicPosts = async (req, res) => {
   try {
     const publicUserId = req.params.publicUserId;
     const currentUserId = req.userId;
 
-    const isFollowing = await Relationship.exists({
-      follower: currentUserId,
-      following: publicUserId,
-    });
+    const isOwner = String(currentUserId) === String(publicUserId);
+    const isFollowing =
+      isOwner ||
+      (await Relationship.exists({
+        follower: currentUserId,
+        following: publicUserId,
+      }));
     if (!isFollowing) {
-      return null;
+      return res
+        .status(403)
+        .json({ message: "Follow this user to view their posts." });
     }
 
-    const commonCommunityIds = await Community.find({
-      members: { $all: [currentUserId, publicUserId] },
-    }).distinct("_id");
-
     const publicPosts = await Post.find({
-      community: { $in: commonCommunityIds },
       user: publicUserId,
+      postType: { $in: ["text", "photo"] },
     })
       .populate("user", "_id name avatar username")
-      .populate("community", "_id name")
       .sort("-createdAt")
       .limit(10)
-      .exec();
+      .lean();
 
     const formattedPosts = publicPosts.map((post) => ({
-      ...post.toObject(),
+      ...post,
       createdAt: dayjs(post.createdAt).fromNow(),
     }));
 
@@ -663,6 +715,7 @@ module.exports = {
   getPost,
   getPosts,
   createPost,
+  createPersonalPost,
   getCommunityPosts,
   deletePost,
   rejectPost,
