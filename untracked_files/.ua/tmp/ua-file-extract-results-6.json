@@ -1,0 +1,1817 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 23,
+  "filesSkipped": [
+    "classifier_server/requirements.txt",
+    "client/public/site.webmanifest"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 23,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 19,
+      "failed": 0,
+      "skipped": 4
+    }
+  },
+  "results": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 72,
+      "nonEmptyLines": 66,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "description",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "title",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "labels",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "body",
+          "level": 1,
+          "line": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "FIX_REFRESH.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "FIX_REFRESH.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 63,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "FIX_TOKEN.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 60,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "classifier_server/Readme.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 95,
+      "nonEmptyLines": 67,
+      "sections": [
+        {
+          "heading": "Classifier API Server",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Prerequisites",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Installation",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "Usage",
+          "level": 2,
+          "line": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "classifier_server/classifier_api.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "initialize_classifier",
+          "startLine": 32,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "get_classifier",
+          "startLine": 46,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "index",
+          "startLine": 56,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "classify",
+          "startLine": 66,
+          "endLine": 110,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "initialize_classifier",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "get_classifier",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "index",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "classify",
+          "line": 65,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "initialize_classifier",
+          "callee": "pipeline",
+          "lineNumber": 35
+        },
+        {
+          "caller": "initialize_classifier",
+          "callee": "print",
+          "lineNumber": 41
+        },
+        {
+          "caller": "initialize_classifier",
+          "callee": "print",
+          "lineNumber": 43
+        },
+        {
+          "caller": "get_classifier",
+          "callee": "initialize_classifier",
+          "lineNumber": 51
+        },
+        {
+          "caller": "index",
+          "callee": "jsonify",
+          "lineNumber": 57
+        },
+        {
+          "caller": "classify",
+          "callee": "ValueError",
+          "lineNumber": 71
+        },
+        {
+          "caller": "classify",
+          "callee": "get_classifier",
+          "lineNumber": 75
+        },
+        {
+          "caller": "classify",
+          "callee": "classifier",
+          "lineNumber": 76
+        },
+        {
+          "caller": "classify",
+          "callee": "zip",
+          "lineNumber": 89
+        },
+        {
+          "caller": "classify",
+          "callee": "label.capitalize().replace",
+          "lineNumber": 91
+        },
+        {
+          "caller": "classify",
+          "callee": "label.capitalize",
+          "lineNumber": 91
+        },
+        {
+          "caller": "classify",
+          "callee": "returnData[\"response\"][\"categories\"].append",
+          "lineNumber": 95
+        },
+        {
+          "caller": "classify",
+          "callee": "sorted",
+          "lineNumber": 99
+        },
+        {
+          "caller": "classify",
+          "callee": "jsonify",
+          "lineNumber": 103
+        },
+        {
+          "caller": "classify",
+          "callee": "jsonify",
+          "lineNumber": 105
+        },
+        {
+          "caller": "classify",
+          "callee": "str",
+          "lineNumber": 108
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/.env.example",
+      "language": "config",
+      "fileCategory": "config",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "definitions": [
+        {
+          "name": "REACT_APP_API_URL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 1,
+          "endLine": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 1
+      }
+    },
+    {
+      "path": "client/package.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 65,
+      "nonEmptyLines": 65,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "private",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "proxy",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "dependencies",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "scripts",
+          "level": 1,
+          "line": 34
+        },
+        {
+          "heading": "eslintConfig",
+          "level": 1,
+          "line": 40
+        },
+        {
+          "heading": "browserslist",
+          "level": 1,
+          "line": 46
+        },
+        {
+          "heading": "devDependencies",
+          "level": 1,
+          "line": 58
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "client/postcss.config.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 6,
+      "nonEmptyLines": 6,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/App.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 54,
+      "functions": [
+        {
+          "name": "App",
+          "startLine": 22,
+          "endLine": 62,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "App",
+          "callee": "useSelector",
+          "lineNumber": 23
+        },
+        {
+          "caller": "App",
+          "callee": "JSON.parse",
+          "lineNumber": 24
+        },
+        {
+          "caller": "App",
+          "callee": "localStorage.getItem",
+          "lineNumber": 25
+        },
+        {
+          "caller": "App",
+          "callee": "privateRoutes.map",
+          "lineNumber": 32
+        },
+        {
+          "caller": "App",
+          "callee": "publicRoutes.map",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/AppContainer.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 76,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "ErrorComponent",
+          "startLine": 11,
+          "endLine": 18,
+          "params": []
+        },
+        {
+          "name": "AppContainer",
+          "startLine": 20,
+          "endLine": 74,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AppContainer",
+          "callee": "useLocation",
+          "lineNumber": 21
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "useState",
+          "lineNumber": 22
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "useState",
+          "lineNumber": 23
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "useState",
+          "lineNumber": 24
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "useEffect",
+          "lineNumber": 26
+        },
+        {
+          "caller": "checkServerStatus",
+          "callee": "axios.get",
+          "lineNumber": 29
+        },
+        {
+          "caller": "checkServerStatus",
+          "callee": "setError",
+          "lineNumber": 31
+        },
+        {
+          "caller": "checkServerStatus",
+          "callee": "setLoading",
+          "lineNumber": 33
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "checkServerStatus",
+          "lineNumber": 37
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "useEffect",
+          "lineNumber": 43
+        },
+        {
+          "caller": "initializeStore",
+          "callee": "createAppStore",
+          "lineNumber": 46
+        },
+        {
+          "caller": "initializeStore",
+          "callee": "setStore",
+          "lineNumber": 47
+        },
+        {
+          "caller": "initializeStore",
+          "callee": "setError",
+          "lineNumber": 49
+        },
+        {
+          "caller": "initializeStore",
+          "callee": "setLoading",
+          "lineNumber": 51
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "initializeStore",
+          "lineNumber": 55
+        },
+        {
+          "caller": "AppContainer",
+          "callee": "getTitleFromRoute",
+          "lineNumber": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/PrivateRoute.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "PrivateRoute",
+          "startLine": 19,
+          "endLine": 75,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PrivateRoute",
+          "callee": "useMemo",
+          "lineNumber": 20
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "useLocation",
+          "lineNumber": 26
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "useNavigate",
+          "lineNumber": 27
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "useDispatch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "localStorage.getItem",
+          "lineNumber": 29
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "JSON.parse",
+          "lineNumber": 30
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "useEffect",
+          "lineNumber": 34
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "isAuthenticated",
+          "lineNumber": 35
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "dispatch",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "setInitialAuthState",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "noRightbarRoutes.some",
+          "lineNumber": 40
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "regex.test",
+          "lineNumber": 41
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "useState",
+          "lineNumber": 44
+        },
+        {
+          "caller": "toggleLeftbar",
+          "callee": "setShowLeftbar",
+          "lineNumber": 47
+        },
+        {
+          "caller": "PrivateRoute",
+          "callee": "isAuthenticated",
+          "lineNumber": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/admin/CommunityManagement.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 204,
+      "nonEmptyLines": 190,
+      "functions": [
+        {
+          "name": "CommunityManagement",
+          "startLine": 11,
+          "endLine": 202,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommunityManagement",
+          "callee": "useDispatch",
+          "lineNumber": 12
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useSelector",
+          "lineNumber": 13
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useSelector",
+          "lineNumber": 14
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useSelector",
+          "lineNumber": 15
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useEffect",
+          "lineNumber": 17
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "dispatch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "getCommunitiesAction",
+          "lineNumber": 18
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "dispatch",
+          "lineNumber": 19
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "getModeratorsAction",
+          "lineNumber": 19
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 22
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 23
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 24
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 25
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 26
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useState",
+          "lineNumber": 27
+        },
+        {
+          "caller": "handleCommunitySelect",
+          "callee": "setSelectedCommunity",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleCommunitySelect",
+          "callee": "setIsChangingCommunity",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleCommunitySelect",
+          "callee": "dispatch",
+          "lineNumber": 32
+        },
+        {
+          "caller": "handleCommunitySelect",
+          "callee": "getCommunityAction",
+          "lineNumber": 32
+        },
+        {
+          "caller": "handleCommunitySelect",
+          "callee": "setIsChangingCommunity",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "useEffect",
+          "lineNumber": 36
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "setSelectedCommunityData",
+          "lineNumber": 37
+        },
+        {
+          "caller": "handleModeratorSelect",
+          "callee": "setSelectedModerator",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "setIsUpdating",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "dispatch",
+          "lineNumber": 46
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "removeModeratorAction",
+          "lineNumber": 47
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "dispatch",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "getCommunityAction",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "dispatch",
+          "lineNumber": 50
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "addModeratorAction",
+          "lineNumber": 50
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "dispatch",
+          "lineNumber": 51
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "getModeratorsAction",
+          "lineNumber": 51
+        },
+        {
+          "caller": "handleRemoveModerator",
+          "callee": "setIsUpdating",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "setIsUpdating",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "dispatch",
+          "lineNumber": 56
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "addModeratorAction",
+          "lineNumber": 56
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "dispatch",
+          "lineNumber": 57
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "getCommunityAction",
+          "lineNumber": 57
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "dispatch",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "getModeratorsAction",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "setNewModerator",
+          "lineNumber": 59
+        },
+        {
+          "caller": "handleAddModerator",
+          "callee": "setIsUpdating",
+          "lineNumber": 60
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "communities.map",
+          "lineNumber": 75
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "handleCommunitySelect",
+          "lineNumber": 81
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "selectedCommunityData.moderators?.map",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "handleModeratorSelect",
+          "lineNumber": 134
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "handleRemoveModerator",
+          "lineNumber": 142
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "setNewModerator",
+          "lineNumber": 158
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "moderators?.map",
+          "lineNumber": 161
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "selectedCommunityData.moderators?.find",
+          "lineNumber": 171
+        },
+        {
+          "caller": "CommunityManagement",
+          "callee": "selectedCommunityData.moderators?.find",
+          "lineNumber": 178
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/admin/Logs.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 172,
+      "nonEmptyLines": 159,
+      "functions": [
+        {
+          "name": "Logs",
+          "startLine": 12,
+          "endLine": 170,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Logs",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "Logs",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "Logs",
+          "callee": "useDispatch",
+          "lineNumber": 16
+        },
+        {
+          "caller": "Logs",
+          "callee": "useSelector",
+          "lineNumber": 17
+        },
+        {
+          "caller": "fetchLogs",
+          "callee": "setLoading",
+          "lineNumber": 21
+        },
+        {
+          "caller": "fetchLogs",
+          "callee": "dispatch",
+          "lineNumber": 22
+        },
+        {
+          "caller": "fetchLogs",
+          "callee": "getLogsAction",
+          "lineNumber": 22
+        },
+        {
+          "caller": "fetchLogs",
+          "callee": "setLoading",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleCleanup",
+          "callee": "setClearing",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleCleanup",
+          "callee": "dispatch",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleCleanup",
+          "callee": "deleteLogsAction",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleCleanup",
+          "callee": "setClearing",
+          "lineNumber": 33
+        },
+        {
+          "caller": "handleRefresh",
+          "callee": "setLoading",
+          "lineNumber": 39
+        },
+        {
+          "caller": "handleRefresh",
+          "callee": "fetchLogs",
+          "lineNumber": 40
+        },
+        {
+          "caller": "Logs",
+          "callee": "useEffect",
+          "lineNumber": 44
+        },
+        {
+          "caller": "Logs",
+          "callee": "fetchLogs",
+          "lineNumber": 45
+        },
+        {
+          "caller": "Logs",
+          "callee": "logs.map",
+          "lineNumber": 104
+        },
+        {
+          "caller": "Logs",
+          "callee": "Object.entries(log.contextData).map",
+          "lineNumber": 144
+        },
+        {
+          "caller": "Logs",
+          "callee": "Object.entries",
+          "lineNumber": 144
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/admin/Settings.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 138,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "Settings",
+          "startLine": 8,
+          "endLine": 136,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Settings",
+          "callee": "useDispatch",
+          "lineNumber": 9
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 10
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 11
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "Settings",
+          "callee": "useSelector",
+          "lineNumber": 13
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 16
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Settings",
+          "callee": "useState",
+          "lineNumber": 22
+        },
+        {
+          "caller": "Settings",
+          "callee": "useEffect",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Settings",
+          "callee": "dispatch",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Settings",
+          "callee": "getServicePreferencesAction",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Settings",
+          "callee": "useEffect",
+          "lineNumber": 28
+        },
+        {
+          "caller": "Settings",
+          "callee": "setUsePerspectiveAPI",
+          "lineNumber": 30
+        },
+        {
+          "caller": "Settings",
+          "callee": "setCategoryFilteringServiceProvider",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Settings",
+          "callee": "setCategoryFilteringRequestTimeout",
+          "lineNumber": 34
+        },
+        {
+          "caller": "Settings",
+          "callee": "setIsLoading",
+          "lineNumber": 37
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setIsUpdating",
+          "lineNumber": 42
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setIsSuccess",
+          "lineNumber": 43
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "dispatch",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "updateServicePreferencesAction",
+          "lineNumber": 46
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setIsSuccess",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setTimeout",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setIsSuccess",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleUpdate",
+          "callee": "setIsUpdating",
+          "lineNumber": 57
+        },
+        {
+          "caller": "Settings",
+          "callee": "setUsePerspectiveAPI",
+          "lineNumber": 84
+        },
+        {
+          "caller": "Settings",
+          "callee": "setCategoryFilteringServiceProvider",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Settings",
+          "callee": "setCategoryFilteringRequestTimeout",
+          "lineNumber": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/admin/Tab.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 91,
+      "functions": [
+        {
+          "name": "Tab",
+          "startLine": 10,
+          "endLine": 93,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Tab",
+          "callee": "useNavigate",
+          "lineNumber": 11
+        },
+        {
+          "caller": "Tab",
+          "callee": "useDispatch",
+          "lineNumber": 12
+        },
+        {
+          "caller": "Tab",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "setLoggingOut",
+          "lineNumber": 16
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "dispatch(logoutAction()).then",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "dispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "logoutAction",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "navigate",
+          "lineNumber": 18
+        },
+        {
+          "caller": "handleLogout",
+          "callee": "setLoggingOut",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Tab",
+          "callee": "handleTabClick",
+          "lineNumber": 33
+        },
+        {
+          "caller": "Tab",
+          "callee": "handleTabClick",
+          "lineNumber": 46
+        },
+        {
+          "caller": "Tab",
+          "callee": "handleTabClick",
+          "lineNumber": 59
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/brand/ConnectAILogo.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "ConnectAILogo",
+          "startLine": 1,
+          "endLine": 19,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/community/CommunityCard.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "CommunityCard",
+          "startLine": 5,
+          "endLine": 48,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommunityCard",
+          "callee": "useState",
+          "lineNumber": 6
+        },
+        {
+          "caller": "toggleJoinModal",
+          "callee": "setJoinModalVisibility",
+          "lineNumber": 9
+        },
+        {
+          "caller": "CommunityCard",
+          "callee": "toggleJoinModal",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CommunityCard",
+          "callee": "toggleJoinModal",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/community/FollowingUsersPosts.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "FollowingUsersPosts",
+          "startLine": 10,
+          "endLine": 59,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "useSelector",
+          "lineNumber": 13
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "useState",
+          "lineNumber": 17
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "useEffect",
+          "lineNumber": 19
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "setIsLoading",
+          "lineNumber": 21
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "dispatch",
+          "lineNumber": 23
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "getFollowingUsersPostsAction",
+          "lineNumber": 23
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "setIsLoading",
+          "lineNumber": 25
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "fetchInitialPosts",
+          "lineNumber": 27
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "useMemo",
+          "lineNumber": 30
+        },
+        {
+          "caller": "FollowingUsersPosts",
+          "callee": "followingUsersPosts.map",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/community/JoinedCommunityCard.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "JoinedCommunityCard",
+          "startLine": 3,
+          "endLine": 25,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/community/MainSection.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 146,
+      "nonEmptyLines": 131,
+      "functions": [
+        {
+          "name": "MainSection",
+          "startLine": 14,
+          "endLine": 144,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MainSection",
+          "callee": "useDispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 17
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 18
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 20
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 25
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 26
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 29
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useEffect",
+          "lineNumber": 31
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "dispatch(getComPostsAction(communityData._id, LIMIT, 0)).finally",
+          "lineNumber": 34
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "dispatch",
+          "lineNumber": 34
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "getComPostsAction",
+          "lineNumber": 34
+        },
+        {
+          "caller": "fetchInitialPosts",
+          "callee": "setIsLoading",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MainSection",
+          "callee": "fetchInitialPosts",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch",
+          "lineNumber": 43
+        },
+        {
+          "caller": "MainSection",
+          "callee": "clearCommunityPostsAction",
+          "lineNumber": 43
+        },
+        {
+          "caller": "handleLoadMore",
+          "callee": "setIsLoadMoreLoading",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleLoadMore",
+          "callee": "dispatch(\r\n        getComPostsAction(communityData._id, LIMIT, communityPosts.length)\r\n      ).finally",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleLoadMore",
+          "callee": "dispatch",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleLoadMore",
+          "callee": "getComPostsAction",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleLoadMore",
+          "callee": "setIsLoadMoreLoading",
+          "lineNumber": 57
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useMemo",
+          "lineNumber": 62
+        },
+        {
+          "caller": "MainSection",
+          "callee": "communityPosts?.map",
+          "lineNumber": 63
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setActiveTab",
+          "lineNumber": 96
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setActiveTab",
+          "lineNumber": 106
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/community/Rightbar.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 113,
+      "functions": [
+        {
+          "name": "Rightbar",
+          "startLine": 15,
+          "endLine": 127,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Rightbar",
+          "callee": "useState",
+          "lineNumber": 16
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useDispatch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useParams",
+          "lineNumber": 19
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useCallback",
+          "lineNumber": 21
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "setShowLeaveModal",
+          "lineNumber": 22
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useEffect",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "dispatch",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "getCommunityAction",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useSelector",
+          "lineNumber": 29
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useSelector",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useMemo",
+          "lineNumber": 35
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useBannerLoading",
+          "lineNumber": 40
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "useIsModeratorUpdated",
+          "lineNumber": 41
+        },
+        {
+          "caller": "Rightbar",
+          "callee": "rules.map",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/form/CommentForm.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 82,
+      "functions": [
+        {
+          "name": "CommentForm",
+          "startLine": 12,
+          "endLine": 91,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommentForm",
+          "callee": "useDispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "useState",
+          "lineNumber": 17
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "e.preventDefault",
+          "lineNumber": 21
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 28
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "addCommentAction",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "getPostAction",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "getOwnPostAction",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 33
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setContent",
+          "lineNumber": 34
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 36
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "getComPostsAction",
+          "lineNumber": 36
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 38
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "useSelector",
+          "lineNumber": 42
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "useEffect",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "setShowInappropriateContentModal",
+          "lineNumber": 48
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "setShowInappropriateContentModal",
+          "lineNumber": 56
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "dispatch",
+          "lineNumber": 57
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "clearCommentFailAction",
+          "lineNumber": 57
+        },
+        {
+          "caller": "CommentForm",
+          "callee": "setContent",
+          "lineNumber": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

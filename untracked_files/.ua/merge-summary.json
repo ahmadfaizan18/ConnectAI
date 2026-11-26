@@ -1,0 +1,19 @@
+{
+  "mergeTimestamp": "2026-11-23T13:48:08.698Z",
+  "totalBatches": 13,
+  "totalNodes": 500,
+  "totalEdges": 296,
+  "nodeTypes": {
+    "service": 1,
+    "function": 293,
+    "file": 188,
+    "class": 2,
+    "document": 7,
+    "config": 8,
+    "table": 1
+  },
+  "edgeTypes": {
+    "imports": 1,
+    "contains": 295
+  }
+}

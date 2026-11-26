@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": "server/.env.example",
+      "summary": "Configuration file server/.env.example",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/admin_tool.sh",
+      "type": "file",
+      "name": "admin_tool.sh",
+      "filePath": "server/admin_tool.sh",
+      "summary": "Script file server/admin_tool.sh",
+      "tags": [
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "server/package.json",
+      "summary": "Configuration file server/package.json",
+      "tags": [
+        "configuration",
+        "javascript",
+        "build"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

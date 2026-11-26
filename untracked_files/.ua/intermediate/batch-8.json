@@ -1,0 +1,787 @@
+{
+  "nodes": [
+    {
+      "id": "function:client/src/components/post/CommentSidebar.jsx:CommentSidebar",
+      "type": "function",
+      "name": "CommentSidebar",
+      "filePath": "client/src/components/post/CommentSidebar.jsx",
+      "lineRange": [
+        4,
+        76
+      ],
+      "summary": "Function CommentSidebar",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/CommentSidebar.jsx",
+      "type": "file",
+      "name": "CommentSidebar.jsx",
+      "filePath": "client/src/components/post/CommentSidebar.jsx",
+      "summary": "Source code file client/src/components/post/CommentSidebar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/post/Like.jsx:Like",
+      "type": "function",
+      "name": "Like",
+      "filePath": "client/src/components/post/Like.jsx",
+      "lineRange": [
+        9,
+        66
+      ],
+      "summary": "Function Like",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/Like.jsx",
+      "type": "file",
+      "name": "Like.jsx",
+      "filePath": "client/src/components/post/Like.jsx",
+      "summary": "Source code file client/src/components/post/Like.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/post/Post.jsx:Post",
+      "type": "function",
+      "name": "Post",
+      "filePath": "client/src/components/post/Post.jsx",
+      "lineRange": [
+        14,
+        147
+      ],
+      "summary": "Function Post",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/Post.jsx",
+      "type": "file",
+      "name": "Post.jsx",
+      "filePath": "client/src/components/post/Post.jsx",
+      "summary": "Source code file client/src/components/post/Post.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/post/PostOnProfile.jsx:PostOnProfile",
+      "type": "function",
+      "name": "PostOnProfile",
+      "filePath": "client/src/components/post/PostOnProfile.jsx",
+      "lineRange": [
+        4,
+        70
+      ],
+      "summary": "Function PostOnProfile",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/PostOnProfile.jsx",
+      "type": "file",
+      "name": "PostOnProfile.jsx",
+      "filePath": "client/src/components/post/PostOnProfile.jsx",
+      "summary": "Source code file client/src/components/post/PostOnProfile.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/post/PostView.jsx:PostView",
+      "type": "function",
+      "name": "PostView",
+      "filePath": "client/src/components/post/PostView.jsx",
+      "lineRange": [
+        19,
+        207
+      ],
+      "summary": "Function PostView",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/PostView.jsx",
+      "type": "file",
+      "name": "PostView.jsx",
+      "filePath": "client/src/components/post/PostView.jsx",
+      "summary": "Source code file client/src/components/post/PostView.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/components/post/Save.jsx:Save",
+      "type": "function",
+      "name": "Save",
+      "filePath": "client/src/components/post/Save.jsx",
+      "lineRange": [
+        15,
+        78
+      ],
+      "summary": "Function Save",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/Save.jsx",
+      "type": "file",
+      "name": "Save.jsx",
+      "filePath": "client/src/components/post/Save.jsx",
+      "summary": "Source code file client/src/components/post/Save.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/post/SavedPost.jsx:SavedPost",
+      "type": "function",
+      "name": "SavedPost",
+      "filePath": "client/src/components/post/SavedPost.jsx",
+      "lineRange": [
+        6,
+        90
+      ],
+      "summary": "Function SavedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/post/SavedPost.jsx",
+      "type": "file",
+      "name": "SavedPost.jsx",
+      "filePath": "client/src/components/post/SavedPost.jsx",
+      "summary": "Source code file client/src/components/post/SavedPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/profile/BlockedDevicesLocations.jsx:BlockedDevicesLocations",
+      "type": "function",
+      "name": "BlockedDevicesLocations",
+      "filePath": "client/src/components/profile/BlockedDevicesLocations.jsx",
+      "lineRange": [
+        10,
+        103
+      ],
+      "summary": "Function BlockedDevicesLocations",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/profile/BlockedDevicesLocations.jsx",
+      "type": "file",
+      "name": "BlockedDevicesLocations.jsx",
+      "filePath": "client/src/components/profile/BlockedDevicesLocations.jsx",
+      "summary": "Source code file client/src/components/profile/BlockedDevicesLocations.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/profile/OwnInfoCard.jsx:OwnInfoCard",
+      "type": "function",
+      "name": "OwnInfoCard",
+      "filePath": "client/src/components/profile/OwnInfoCard.jsx",
+      "lineRange": [
+        1,
+        47
+      ],
+      "summary": "Function OwnInfoCard",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/profile/OwnInfoCard.jsx",
+      "type": "file",
+      "name": "OwnInfoCard.jsx",
+      "filePath": "client/src/components/profile/OwnInfoCard.jsx",
+      "summary": "Source code file client/src/components/profile/OwnInfoCard.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/profile/OwnProfileCard.jsx:OwnProfileCard",
+      "type": "function",
+      "name": "OwnProfileCard",
+      "filePath": "client/src/components/profile/OwnProfileCard.jsx",
+      "lineRange": [
+        8,
+        113
+      ],
+      "summary": "Function OwnProfileCard",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/profile/OwnProfileCard.jsx",
+      "type": "file",
+      "name": "OwnProfileCard.jsx",
+      "filePath": "client/src/components/profile/OwnProfileCard.jsx",
+      "summary": "Source code file client/src/components/profile/OwnProfileCard.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/profile/PrimaryDevicesLocations.jsx:PrimaryDevicesLocations",
+      "type": "function",
+      "name": "PrimaryDevicesLocations",
+      "filePath": "client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "lineRange": [
+        1,
+        34
+      ],
+      "summary": "Function PrimaryDevicesLocations",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "type": "file",
+      "name": "PrimaryDevicesLocations.jsx",
+      "filePath": "client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "summary": "Source code file client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/profile/PublicPost.jsx:PublicPost",
+      "type": "function",
+      "name": "PublicPost",
+      "filePath": "client/src/components/profile/PublicPost.jsx",
+      "lineRange": [
+        7,
+        45
+      ],
+      "summary": "Function PublicPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/profile/PublicPost.jsx",
+      "type": "file",
+      "name": "PublicPost.jsx",
+      "filePath": "client/src/components/profile/PublicPost.jsx",
+      "summary": "Source code file client/src/components/profile/PublicPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/profile/PublicProfileCard.jsx:PublicProfileCard",
+      "type": "function",
+      "name": "PublicProfileCard",
+      "filePath": "client/src/components/profile/PublicProfileCard.jsx",
+      "lineRange": [
+        4,
+        39
+      ],
+      "summary": "Function PublicProfileCard",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/profile/PublicProfileCard.jsx",
+      "type": "file",
+      "name": "PublicProfileCard.jsx",
+      "filePath": "client/src/components/profile/PublicProfileCard.jsx",
+      "summary": "Source code file client/src/components/profile/PublicProfileCard.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/profile/TrustedDevicesLocations.jsx:TrustedDevicesLocations",
+      "type": "function",
+      "name": "TrustedDevicesLocations",
+      "filePath": "client/src/components/profile/TrustedDevicesLocations.jsx",
+      "lineRange": [
+        11,
+        129
+      ],
+      "summary": "Function TrustedDevicesLocations",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/profile/TrustedDevicesLocations.jsx",
+      "type": "file",
+      "name": "TrustedDevicesLocations.jsx",
+      "filePath": "client/src/components/profile/TrustedDevicesLocations.jsx",
+      "summary": "Source code file client/src/components/profile/TrustedDevicesLocations.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/profile/UserProfile.jsx:UserProfile",
+      "type": "function",
+      "name": "UserProfile",
+      "filePath": "client/src/components/profile/UserProfile.jsx",
+      "lineRange": [
+        10,
+        73
+      ],
+      "summary": "Function UserProfile",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/profile/UserProfile.jsx",
+      "type": "file",
+      "name": "UserProfile.jsx",
+      "filePath": "client/src/components/profile/UserProfile.jsx",
+      "summary": "Source code file client/src/components/profile/UserProfile.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/shared/CurrentTime.jsx:CurrentTime",
+      "type": "function",
+      "name": "CurrentTime",
+      "filePath": "client/src/components/shared/CurrentTime.jsx",
+      "lineRange": [
+        3,
+        30
+      ],
+      "summary": "Function CurrentTime",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/shared/CurrentTime.jsx",
+      "type": "file",
+      "name": "CurrentTime.jsx",
+      "filePath": "client/src/components/shared/CurrentTime.jsx",
+      "summary": "Source code file client/src/components/shared/CurrentTime.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/shared/Leftbar.jsx:Leftbar",
+      "type": "function",
+      "name": "Leftbar",
+      "filePath": "client/src/components/shared/Leftbar.jsx",
+      "lineRange": [
+        14,
+        130
+      ],
+      "summary": "Function Leftbar",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/shared/Leftbar.jsx",
+      "type": "file",
+      "name": "Leftbar.jsx",
+      "filePath": "client/src/components/shared/Leftbar.jsx",
+      "summary": "Source code file client/src/components/shared/Leftbar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/shared/Navbar.jsx:Navbar",
+      "type": "function",
+      "name": "Navbar",
+      "filePath": "client/src/components/shared/Navbar.jsx",
+      "lineRange": [
+        13,
+        132
+      ],
+      "summary": "Function Navbar",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/shared/Navbar.jsx",
+      "type": "file",
+      "name": "Navbar.jsx",
+      "filePath": "client/src/components/shared/Navbar.jsx",
+      "summary": "Source code file client/src/components/shared/Navbar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/shared/Rightbar.jsx:Rightbar",
+      "type": "function",
+      "name": "Rightbar",
+      "filePath": "client/src/components/shared/Rightbar.jsx",
+      "lineRange": [
+        14,
+        202
+      ],
+      "summary": "Function Rightbar",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/shared/Rightbar.jsx",
+      "type": "file",
+      "name": "Rightbar.jsx",
+      "filePath": "client/src/components/shared/Rightbar.jsx",
+      "summary": "Source code file client/src/components/shared/Rightbar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/components/shared/Search.jsx:Search",
+      "type": "function",
+      "name": "Search",
+      "filePath": "client/src/components/shared/Search.jsx",
+      "lineRange": [
+        11,
+        261
+      ],
+      "summary": "Function Search",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/components/shared/Search.jsx",
+      "type": "file",
+      "name": "Search.jsx",
+      "filePath": "client/src/components/shared/Search.jsx",
+      "summary": "Source code file client/src/components/shared/Search.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/components/shared/Tooltip.jsx",
+      "type": "file",
+      "name": "Tooltip.jsx",
+      "filePath": "client/src/components/shared/Tooltip.jsx",
+      "summary": "Source code file client/src/components/shared/Tooltip.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/hooks/useCommunityData.js:useBannerLoading",
+      "type": "function",
+      "name": "useBannerLoading",
+      "filePath": "client/src/hooks/useCommunityData.js",
+      "lineRange": [
+        3,
+        18
+      ],
+      "summary": "Function useBannerLoading",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/hooks/useCommunityData.js:useIsModeratorUpdated",
+      "type": "function",
+      "name": "useIsModeratorUpdated",
+      "filePath": "client/src/hooks/useCommunityData.js",
+      "lineRange": [
+        20,
+        30
+      ],
+      "summary": "Function useIsModeratorUpdated",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/hooks/useCommunityData.js",
+      "type": "file",
+      "name": "useCommunityData.js",
+      "filePath": "client/src/hooks/useCommunityData.js",
+      "summary": "Source code file client/src/hooks/useCommunityData.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/index.css",
+      "type": "file",
+      "name": "index.css",
+      "filePath": "client/src/index.css",
+      "summary": "Markup file client/src/index.css",
+      "tags": [
+        "markup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "client/src/index.jsx",
+      "summary": "Source code file client/src/index.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/middlewares/tokenMiddleware.js:tokenMiddleware",
+      "type": "function",
+      "name": "tokenMiddleware",
+      "filePath": "client/src/middlewares/tokenMiddleware.js",
+      "lineRange": [
+        4,
+        27
+      ],
+      "summary": "Function tokenMiddleware",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/middlewares/tokenMiddleware.js",
+      "type": "file",
+      "name": "tokenMiddleware.js",
+      "filePath": "client/src/middlewares/tokenMiddleware.js",
+      "summary": "Source code file client/src/middlewares/tokenMiddleware.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:client/src/components/post/CommentSidebar.jsx",
+      "target": "function:client/src/components/post/CommentSidebar.jsx:CommentSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/Like.jsx",
+      "target": "function:client/src/components/post/Like.jsx:Like",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/Post.jsx",
+      "target": "function:client/src/components/post/Post.jsx:Post",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/PostOnProfile.jsx",
+      "target": "function:client/src/components/post/PostOnProfile.jsx:PostOnProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/PostView.jsx",
+      "target": "function:client/src/components/post/PostView.jsx:PostView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/Save.jsx",
+      "target": "function:client/src/components/post/Save.jsx:Save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/post/SavedPost.jsx",
+      "target": "function:client/src/components/post/SavedPost.jsx:SavedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/BlockedDevicesLocations.jsx",
+      "target": "function:client/src/components/profile/BlockedDevicesLocations.jsx:BlockedDevicesLocations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/OwnInfoCard.jsx",
+      "target": "function:client/src/components/profile/OwnInfoCard.jsx:OwnInfoCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/OwnProfileCard.jsx",
+      "target": "function:client/src/components/profile/OwnProfileCard.jsx:OwnProfileCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "target": "function:client/src/components/profile/PrimaryDevicesLocations.jsx:PrimaryDevicesLocations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/PublicPost.jsx",
+      "target": "function:client/src/components/profile/PublicPost.jsx:PublicPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/PublicProfileCard.jsx",
+      "target": "function:client/src/components/profile/PublicProfileCard.jsx:PublicProfileCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/TrustedDevicesLocations.jsx",
+      "target": "function:client/src/components/profile/TrustedDevicesLocations.jsx:TrustedDevicesLocations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/profile/UserProfile.jsx",
+      "target": "function:client/src/components/profile/UserProfile.jsx:UserProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/shared/CurrentTime.jsx",
+      "target": "function:client/src/components/shared/CurrentTime.jsx:CurrentTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/shared/Leftbar.jsx",
+      "target": "function:client/src/components/shared/Leftbar.jsx:Leftbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/shared/Navbar.jsx",
+      "target": "function:client/src/components/shared/Navbar.jsx:Navbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/shared/Rightbar.jsx",
+      "target": "function:client/src/components/shared/Rightbar.jsx:Rightbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/shared/Search.jsx",
+      "target": "function:client/src/components/shared/Search.jsx:Search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/hooks/useCommunityData.js",
+      "target": "function:client/src/hooks/useCommunityData.js:useBannerLoading",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/hooks/useCommunityData.js",
+      "target": "function:client/src/hooks/useCommunityData.js:useIsModeratorUpdated",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/middlewares/tokenMiddleware.js",
+      "target": "function:client/src/middlewares/tokenMiddleware.js:tokenMiddleware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

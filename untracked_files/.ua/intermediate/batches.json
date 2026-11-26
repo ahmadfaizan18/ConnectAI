@@ -1,0 +1,2029 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 205,
+  "totalBatches": 13,
+  "exportsByPath": {
+    "FIX_REFRESH.js": [],
+    "FIX_REFRESH.py": [],
+    "FIX_TOKEN.py": [],
+    "classifier_server/classifier_api.py": [
+      "initialize_classifier",
+      "get_classifier",
+      "index",
+      "classify"
+    ],
+    "client/postcss.config.js": [],
+    "client/public/site.webmanifest": [],
+    "client/src/App.jsx": [],
+    "client/src/AppContainer.jsx": [],
+    "client/src/PrivateRoute.jsx": [],
+    "client/src/components/admin/CommunityManagement.jsx": [],
+    "client/src/components/admin/Logs.jsx": [],
+    "client/src/components/admin/Settings.jsx": [],
+    "client/src/components/admin/Tab.jsx": [],
+    "client/src/components/brand/ConnectAILogo.jsx": [],
+    "client/src/components/community/CommunityCard.jsx": [],
+    "client/src/components/community/FollowingUsersPosts.jsx": [],
+    "client/src/components/community/JoinedCommunityCard.jsx": [],
+    "client/src/components/community/MainSection.jsx": [],
+    "client/src/components/community/Rightbar.jsx": [],
+    "client/src/components/form/CommentForm.jsx": [],
+    "client/src/components/form/PostForm.jsx": [],
+    "client/src/components/home/MainSection.jsx": [],
+    "client/src/components/loader/ButtonLoadingSpinner.jsx": [],
+    "client/src/components/loader/CommonLoading.jsx": [],
+    "client/src/components/loader/FallbackLoading.jsx": [],
+    "client/src/components/modals/BanUserModal.jsx": [],
+    "client/src/components/modals/ContextAuthModal.jsx": [],
+    "client/src/components/modals/DeleteModal.jsx": [],
+    "client/src/components/modals/EligibilityDetectionFailModal.jsx": [],
+    "client/src/components/modals/InappropriatePostModal.jsx": [],
+    "client/src/components/modals/JoinModal.jsx": [],
+    "client/src/components/modals/LeaveModal.jsx": [],
+    "client/src/components/modals/ProfileUpdateModal.jsx": [],
+    "client/src/components/modals/ReportPostModal.jsx": [],
+    "client/src/components/modals/TopicConflictModal.jsx": [],
+    "client/src/components/modals/UnbanUserModal.jsx": [],
+    "client/src/components/moderator/BannerMembersList.jsx": [],
+    "client/src/components/moderator/MainSection.jsx": [],
+    "client/src/components/moderator/MembersList.jsx": [],
+    "client/src/components/moderator/ModeratorProfile.jsx": [],
+    "client/src/components/moderator/ModeratorsList.jsx": [],
+    "client/src/components/moderator/ReportedPost.jsx": [],
+    "client/src/components/moderator/ReportedPosts.jsx": [],
+    "client/src/components/moderator/Rightbar.jsx": [],
+    "client/src/components/moderator/ViewReportedPost.jsx": [],
+    "client/src/components/post/CommentSidebar.jsx": [],
+    "client/src/components/post/Like.jsx": [],
+    "client/src/components/post/Post.jsx": [],
+    "client/src/components/post/PostOnProfile.jsx": [],
+    "client/src/components/post/PostView.jsx": [],
+    "client/src/components/post/Save.jsx": [],
+    "client/src/components/post/SavedPost.jsx": [],
+    "client/src/components/profile/BlockedDevicesLocations.jsx": [],
+    "client/src/components/profile/OwnInfoCard.jsx": [],
+    "client/src/components/profile/OwnProfileCard.jsx": [],
+    "client/src/components/profile/PrimaryDevicesLocations.jsx": [],
+    "client/src/components/profile/PublicPost.jsx": [],
+    "client/src/components/profile/PublicProfileCard.jsx": [],
+    "client/src/components/profile/TrustedDevicesLocations.jsx": [],
+    "client/src/components/profile/UserProfile.jsx": [],
+    "client/src/components/shared/CurrentTime.jsx": [],
+    "client/src/components/shared/Leftbar.jsx": [],
+    "client/src/components/shared/Navbar.jsx": [],
+    "client/src/components/shared/Rightbar.jsx": [],
+    "client/src/components/shared/Search.jsx": [],
+    "client/src/components/shared/Tooltip.jsx": [],
+    "client/src/hooks/useCommunityData.js": [
+      "useBannerLoading",
+      "useIsModeratorUpdated"
+    ],
+    "client/src/index.jsx": [],
+    "client/src/middlewares/tokenMiddleware.js": [
+      "tokenMiddleware"
+    ],
+    "client/src/pages/AccessDenied.jsx": [],
+    "client/src/pages/AdminPanel.jsx": [],
+    "client/src/pages/AdminSignIn.jsx": [],
+    "client/src/pages/AllCommunities.jsx": [],
+    "client/src/pages/BlockDevice.jsx": [],
+    "client/src/pages/CommunityHome.jsx": [],
+    "client/src/pages/DevicesLocations.jsx": [],
+    "client/src/pages/EmailVerifiedMessage.jsx": [],
+    "client/src/pages/Following.jsx": [],
+    "client/src/pages/ForgotPassword.jsx": [],
+    "client/src/pages/Home.jsx": [],
+    "client/src/pages/LoginVerified.jsx": [],
+    "client/src/pages/Moderator.jsx": [],
+    "client/src/pages/MyCommunities.jsx": [],
+    "client/src/pages/NotFound.jsx": [],
+    "client/src/pages/OwnPost.jsx": [],
+    "client/src/pages/Post.jsx": [],
+    "client/src/pages/Profile.jsx": [],
+    "client/src/pages/PublicProfile.jsx": [],
+    "client/src/pages/ReportedPost.jsx": [],
+    "client/src/pages/ResetPassword.jsx": [],
+    "client/src/pages/Saved.jsx": [],
+    "client/src/pages/SignIn.jsx": [],
+    "client/src/pages/SignUp.jsx": [],
+    "client/src/pages/VerifyEmail.jsx": [],
+    "client/src/redux/actions/adminActions.js": [
+      "signInAction",
+      "logoutAction",
+      "getLogsAction",
+      "deleteLogsAction",
+      "getServicePreferencesAction",
+      "updateServicePreferencesAction",
+      "getCommunitiesAction",
+      "getCommunityAction",
+      "getModeratorsAction",
+      "addModeratorAction",
+      "removeModeratorAction"
+    ],
+    "client/src/redux/actions/authActions.js": [
+      "initializeAuth",
+      "setAccessToken",
+      "setRefreshToken",
+      "setUserData",
+      "setInitialAuthState",
+      "clearMessage",
+      "logoutAction",
+      "signUpAction",
+      "signInAction",
+      "getModProfileAction",
+      "getContextAuthDataAction",
+      "getTrustedContextAuthDataAction",
+      "getUserPreferencesAction",
+      "getBlockedAuthContextDataAction",
+      "deleteContextAuthDataAction",
+      "blockContextAuthDataAction",
+      "unblockContextAuthDataAction",
+      "forgotPasswordAction",
+      "resetPasswordAction"
+    ],
+    "client/src/redux/actions/communityActions.js": [
+      "getCommunityAction",
+      "getJoinedCommunitiesAction",
+      "getNotJoinedCommunitiesAction",
+      "joinCommunityAction",
+      "leaveCommunityAction",
+      "reportPostAction",
+      "getReportedPostsAction",
+      "removeReportedPostAction",
+      "getComMembersAction",
+      "getComModsAction",
+      "banUserAction",
+      "unbanUserAction",
+      "joinCommunityAndFetchData",
+      "leaveFetchData"
+    ],
+    "client/src/redux/actions/postActions.js": [
+      "createPostAction",
+      "clearCreatePostFail",
+      "confirmPostAction",
+      "rejectPostAction",
+      "getPostAction",
+      "clearPostAction",
+      "clearPostsAction",
+      "getPostsAction",
+      "getOwnPostAction",
+      "getComPostsAction",
+      "clearCommunityPostsAction",
+      "getFollowingUsersPostsAction",
+      "deletePostAction",
+      "likePostAction",
+      "unlikePostAction",
+      "addCommentAction",
+      "clearCommentFailAction",
+      "savePostAction",
+      "unsavePostAction",
+      "getSavedPostsAction",
+      "increaseSavedByCount",
+      "decreaseSavedByCount",
+      "getPublicPostsAction"
+    ],
+    "client/src/redux/actions/refreshTokenAction.js": [
+      "refreshTokenAction"
+    ],
+    "client/src/redux/actions/userActions.js": [
+      "getUserAction",
+      "updateUserAction",
+      "getPublicUsersAction",
+      "getPublicUserAction",
+      "followUserAction",
+      "unfollowUserAction",
+      "getFollowingUsersAction",
+      "followUserAndFetchData"
+    ],
+    "client/src/redux/api/adminAPI.js": [
+      "signIn",
+      "getServicePreferences",
+      "updateServicePreferences",
+      "getLogs",
+      "deleteLogs",
+      "getCommunities",
+      "getCommunity",
+      "getModerators",
+      "addModerator",
+      "removeModerator"
+    ],
+    "client/src/redux/api/authAPI.js": [
+      "signIn",
+      "signUp",
+      "logout",
+      "forgotPassword",
+      "resetPassword",
+      "getModProfile",
+      "getContextAuthData",
+      "getTrustedContextAuthData",
+      "getBlockedAuthContextData",
+      "getUserPreferences",
+      "deleteContextAuthData",
+      "blockContextAuthData",
+      "unblockContextAuthData"
+    ],
+    "client/src/redux/api/communityAPI.js": [
+      "getCommunity",
+      "getJoinedCommunities",
+      "getNotJoinedCommunities",
+      "joinCommunity",
+      "leaveCommunity",
+      "reportPost",
+      "getReportedPosts",
+      "removeReportedPost",
+      "getCommunityMembers",
+      "getCommunityMods",
+      "banUser",
+      "unbanUser"
+    ],
+    "client/src/redux/api/postAPI.js": [
+      "createPost",
+      "confirmPost",
+      "rejectPost",
+      "getPost",
+      "getPosts",
+      "getComPosts",
+      "deletePost",
+      "likePost",
+      "unlikePost",
+      "addComment",
+      "savePost",
+      "unsavePost",
+      "getSavedPosts",
+      "getPublicPosts",
+      "getFollowingUsersPosts"
+    ],
+    "client/src/redux/api/userAPI.js": [
+      "getUser",
+      "updateUser",
+      "getPublicUsers",
+      "getPublicUser",
+      "followUser",
+      "unfollowUser",
+      "getFollowingUsers"
+    ],
+    "client/src/redux/api/utils.js": [
+      "API",
+      "ADMIN_API",
+      "COMMUNITY_API",
+      "handleApiError"
+    ],
+    "client/src/redux/constants/adminConstants.js": [
+      "SIGN_IN_SUCCESS",
+      "SIGN_IN_FAIL",
+      "LOGOUT_SUCCESS",
+      "GET_SERVICE_PREFERENCES_SUCCESS",
+      "GET_SERVICE_PREFERENCES_FAIL",
+      "UPDATE_SERVICE_PREFERENCES_SUCCESS",
+      "UPDATE_SERVICE_PREFERENCES_FAIL",
+      "GET_LOGS_SUCCESS",
+      "GET_LOGS_FAIL",
+      "DELETE_LOGS_SUCCESS",
+      "DELETE_LOGS_FAIL",
+      "GET_COMMUNITIES_SUCCESS",
+      "GET_COMMUNITIES_FAIL",
+      "GET_COMMUNITY_SUCCESS",
+      "GET_COMMUNITY_FAIL",
+      "GET_MODERATORS_SUCCESS",
+      "GET_MODERATORS_FAIL",
+      "ADD_MODERATOR_SUCCESS",
+      "ADD_MODERATOR_FAIL",
+      "REMOVE_MODERATOR_SUCCESS",
+      "REMOVE_MODERATOR_FAIL"
+    ],
+    "client/src/redux/constants/authConstants.js": [
+      "SIGNUP_SUCCESS",
+      "SIGNUP_FAIL",
+      "SIGNIN_SUCCESS",
+      "SIGNIN_FAIL",
+      "LOGOUT",
+      "REFRESH_TOKEN_SUCCESS",
+      "REFRESH_TOKEN_FAIL",
+      "GET_MOD_PROFILE_SUCCESS",
+      "GET_MOD_PROFILE_FAIL",
+      "GET_CONTEXT_AUTH_DATA_SUCCESS",
+      "GET_CONTEXT_AUTH_DATA_FAIL",
+      "GET_TRUSTED_AUTH_CONTEXT_DATA_SUCCESS",
+      "GET_TRUSTED_AUTH_CONTEXT_DATA_FAIL",
+      "GET_BLOCKED_AUTH_CONTEXT_DATA_SUCCESS",
+      "GET_BLOCKED_AUTH_CONTEXT_DATA_FAIL",
+      "DELETE_CONTEXT_AUTH_DATA_FAIL",
+      "BLOCK_CONTEXT_AUTH_DATA_FAIL",
+      "UNBLOCK_CONTEXT_AUTH_DATA_FAIL",
+      "GET_USER_PREFERENCES_SUCCESS",
+      "GET_USER_PREFERENCES_FAIL",
+      "ERROR_MESSAGE",
+      "SIGNUP_SUCCESS_MESSAGE",
+      "CLEAR_MESSAGE",
+      "SET_ACCESS_TOKEN",
+      "SET_REFRESH_TOKEN",
+      "SET_USER_DATA"
+    ],
+    "client/src/redux/constants/communityConstants.js": [
+      "GET_COMMUNITY_SUCCESS",
+      "GET_COMMUNITY_FAIL",
+      "GET_JOINED_COMMUNITIES_SUCCESS",
+      "GET_JOINED_COMMUNITIES_FAIL",
+      "GET_NOT_JOINED_COMMUNITIES_SUCCESS",
+      "GET_NOT_JOINED_COMMUNITIES_FAIL",
+      "JOIN_COMMUNITY_SUCCESS",
+      "JOIN_COMMUNITY_FAIL",
+      "LEAVE_COMMUNITY_SUCCESS",
+      "LEAVE_COMMUNITY_FAIL",
+      "REPORT_POST_SUCCESS",
+      "REPORT_POST_FAIL",
+      "GET_REPORTED_POSTS_SUCCESS",
+      "GET_REPORTED_POSTS_FAIL",
+      "DELETE_REPORTED_POST_SUCCESS",
+      "DELETE_REPORTED_POST_FAIL",
+      "GET_COMMUNITY_MEMBERS_SUCCESS",
+      "GET_COMMUNITY_MEMBERS_FAIL",
+      "GET_COMMUNITY_MODS_SUCCESS",
+      "GET_COMMUNITY_MODS_FAIL",
+      "BAN_USER_SUCCESS",
+      "BAN_USER_FAIL",
+      "UNBAN_USER_FAIL"
+    ],
+    "client/src/redux/constants/postConstants.js": [
+      "CREATE_POST_SUCCESS",
+      "CREATE_POST_FAIL",
+      "CREATE_POST_FAIL_INAPPROPRIATE",
+      "CREATE_POST_FAIL_DETECT_CATEGORY",
+      "CREATE_POST_FAIL_CATEGORY_MISMATCH",
+      "CLEAR_CREATE_POST_FAIL",
+      "CONFIRM_POST_SUCCESS",
+      "CONFIRM_POST_FAIL",
+      "REJECT_POST_SUCCESS",
+      "REJECT_POST_FAIL",
+      "GET_POST_SUCCESS",
+      "GET_POST_FAIL",
+      "GET_OWN_POST_SUCCESS",
+      "GET_OWN_POST_FAIL",
+      "GET_POSTS_SUCCESS",
+      "GET_POSTS_FAIL",
+      "CLEAR_POST",
+      "CLEAR_POSTS",
+      "CLEAR_COMMUNITY_POSTS",
+      "GET_COMMUNITY_POSTS_SUCCESS",
+      "GET_COMMUNITY_POSTS_FAIL",
+      "DELETE_POST_SUCCESS",
+      "DELETE_POST_FAIL",
+      "UPDATE_POST_SUCCESS",
+      "UPDATE_POST_FAIL",
+      "LIKE_POST_SUCCESS",
+      "LIKE_POST_FAIL",
+      "UNLIKE_POST_SUCCESS",
+      "UNLIKE_POST_FAIL",
+      "SAVE_POST_SUCCESS",
+      "SAVE_POST_FAIL",
+      "UNSAVE_POST_SUCCESS",
+      "UNSAVE_POST_FAIL",
+      "GET_SAVED_POSTS_SUCCESS",
+      "GET_SAVED_POSTS_FAIL",
+      "ADD_COMMENT_FAIL",
+      "ADD_COMMENT_FAIL_INAPPROPRIATE",
+      "CLEAR_COMMENT_FAIL",
+      "GET_PUBLIC_POSTS_SUCCESS",
+      "GET_PUBLIC_POSTS_FAIL",
+      "GET_FOLLOWING_USERS_POSTS_SUCCESS",
+      "GET_FOLLOWING_USERS_POSTS_FAIL",
+      "INCREASE_SAVED_BY_COUNT",
+      "DECREASE_SAVED_BY_COUNT"
+    ],
+    "client/src/redux/constants/userConstants.js": [
+      "GET_USER_SUCCESS",
+      "GET_USER_FAIL",
+      "GET_PUBLIC_USERS_SUCCESS",
+      "GET_PUBLIC_USERS_FAIL",
+      "GET_PUBLIC_USER_PROFILE_SUCCESS",
+      "GET_PUBLIC_USER_PROFILE_FAIL",
+      "CHANGE_FOLLOW_STATUS_SUCCESS",
+      "CHANGE_FOLLOW_STATUS_FAIL",
+      "GET_FOLLOWING_USERS_SUCCESS",
+      "GET_FOLLOWING_USERS_FAIL"
+    ],
+    "client/src/redux/reducers/admin.js": [],
+    "client/src/redux/reducers/auth.js": [],
+    "client/src/redux/reducers/community.js": [],
+    "client/src/redux/reducers/index.js": [],
+    "client/src/redux/reducers/moderation.js": [],
+    "client/src/redux/reducers/posts.js": [],
+    "client/src/redux/reducers/user.js": [],
+    "client/src/redux/store.js": [],
+    "client/src/routes.js": [
+      "privateRoutes",
+      "publicRoutes"
+    ],
+    "client/src/utils/authUtils.js": [
+      "isValidToken"
+    ],
+    "client/src/utils/docTitle.js": [
+      "getTitleFromRoute"
+    ],
+    "client/tailwind.config.js": [],
+    "server/app.js": [],
+    "server/config/cloudinary.js": [],
+    "server/config/database.js": [],
+    "server/config/passport.js": [],
+    "server/controllers/admin.controller.js": [],
+    "server/controllers/auth.controller.js": [],
+    "server/controllers/community.controller.js": [],
+    "server/controllers/post.controller.js": [],
+    "server/controllers/profile.controller.js": [],
+    "server/controllers/search.controller.js": [],
+    "server/controllers/user.controller.js": [],
+    "server/middlewares/auth/adminAuth.js": [],
+    "server/middlewares/auth/decodeToken.js": [],
+    "server/middlewares/limiter/limiter.js": [],
+    "server/middlewares/logger/logInfo.js": [],
+    "server/middlewares/post/fileUpload.js": [],
+    "server/middlewares/post/postConfirmation.js": [],
+    "server/middlewares/post/userInputValidator.js": [],
+    "server/middlewares/users/avatarUpload.js": [],
+    "server/middlewares/users/usersValidator.js": [],
+    "server/middlewares/users/verifyEmail.js": [],
+    "server/middlewares/users/verifyLogin.js": [],
+    "server/models/admin.model.js": [],
+    "server/models/comment.model.js": [],
+    "server/models/community.model.js": [],
+    "server/models/config.model.js": [],
+    "server/models/context.model.js": [],
+    "server/models/email.model.js": [],
+    "server/models/log.model.js": [],
+    "server/models/pendingPost.model.js": [],
+    "server/models/post.model.js": [],
+    "server/models/preference.model.js": [],
+    "server/models/relationship.model.js": [],
+    "server/models/report.model.js": [],
+    "server/models/rule.model.js": [],
+    "server/models/suspiciousLogin.model.js": [],
+    "server/models/token.admin.model.js": [],
+    "server/models/token.model.js": [],
+    "server/models/user.model.js": [],
+    "server/routes/admin.route.js": [],
+    "server/routes/community.route.js": [],
+    "server/routes/context-auth.route.js": [],
+    "server/routes/post.route.js": [],
+    "server/routes/user.route.js": [],
+    "server/scripts/add-community.js": [],
+    "server/scripts/add-moderator.js": [],
+    "server/scripts/add-rules.js": [],
+    "server/scripts/backfill-media-storage.js": [],
+    "server/scripts/backfill-usernames.js": [],
+    "server/scripts/create-admin.js": [],
+    "server/scripts/remove-moderator.js": [],
+    "server/services/analyzeContent.js": [],
+    "server/services/apiServices.js": [],
+    "server/services/categoryFilterService.js": [],
+    "server/services/manageClassifier.js": [],
+    "server/services/processPost.js": [],
+    "server/utils/confirmationToken.js": [],
+    "server/utils/contextData.js": [],
+    "server/utils/email.js": [],
+    "server/utils/emailTemplates.js": [],
+    "server/utils/encryption.js": [],
+    "server/utils/timeConverter.js": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "classifier_server/Dockerfile",
+          "language": "dockerfile",
+          "sizeLines": 16,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        "classifier_server/Dockerfile": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "IMPLEMENTATION_PLAN.md",
+          "language": "markdown",
+          "sizeLines": 349,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 236,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "REVISED_IMPLEMENTATION_PLAN.md",
+          "language": "markdown",
+          "sizeLines": 547,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "output.txt",
+          "language": "txt",
+          "sizeLines": 0,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "IMPLEMENTATION_PLAN.md": [],
+        "README.md": [],
+        "REVISED_IMPLEMENTATION_PLAN.md": [],
+        "output.txt": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "client/public/index.html",
+          "language": "html",
+          "sizeLines": 38,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "client/public/manifest.json",
+          "language": "json",
+          "sizeLines": 25,
+          "fileCategory": "config"
+        },
+        {
+          "path": "client/public/robots.txt",
+          "language": "txt",
+          "sizeLines": 3,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "client/public/index.html": [],
+        "client/public/manifest.json": [],
+        "client/public/robots.txt": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": "server/.env.example",
+          "language": "config",
+          "sizeLines": 31,
+          "fileCategory": "config"
+        },
+        {
+          "path": "server/admin_tool.sh",
+          "language": "shell",
+          "sizeLines": 54,
+          "fileCategory": "script"
+        },
+        {
+          "path": "server/package.json",
+          "language": "json",
+          "sizeLines": 47,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "server/.env.example": [],
+        "server/admin_tool.sh": [],
+        "server/package.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 5,
+      "files": [
+        {
+          "path": "server/data/communities.json",
+          "language": "json",
+          "sizeLines": 52,
+          "fileCategory": "config"
+        },
+        {
+          "path": "server/data/community-classifier.csv",
+          "language": "csv",
+          "sizeLines": 17,
+          "fileCategory": "data"
+        },
+        {
+          "path": "server/data/moderationRules.json",
+          "language": "json",
+          "sizeLines": 42,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "server/data/communities.json": [],
+        "server/data/community-classifier.csv": [],
+        "server/data/moderationRules.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 6,
+      "files": [
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+          "language": "yaml",
+          "sizeLines": 72,
+          "fileCategory": "config"
+        },
+        {
+          "path": "FIX_REFRESH.js",
+          "language": "javascript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "FIX_REFRESH.py",
+          "language": "python",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": "FIX_TOKEN.py",
+          "language": "python",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": "classifier_server/Readme.md",
+          "language": "markdown",
+          "sizeLines": 94,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "classifier_server/classifier_api.py",
+          "language": "python",
+          "sizeLines": 115,
+          "fileCategory": "code"
+        },
+        {
+          "path": "classifier_server/requirements.txt",
+          "language": "txt",
+          "sizeLines": 3,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "client/.env.example",
+          "language": "config",
+          "sizeLines": 0,
+          "fileCategory": "config"
+        },
+        {
+          "path": "client/package.json",
+          "language": "json",
+          "sizeLines": 65,
+          "fileCategory": "config"
+        },
+        {
+          "path": "client/postcss.config.js",
+          "language": "javascript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/public/site.webmanifest",
+          "language": "webmanifest",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/App.jsx",
+          "language": "javascript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/AppContainer.jsx",
+          "language": "javascript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/PrivateRoute.jsx",
+          "language": "javascript",
+          "sizeLines": 77,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/admin/CommunityManagement.jsx",
+          "language": "javascript",
+          "sizeLines": 204,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/admin/Logs.jsx",
+          "language": "javascript",
+          "sizeLines": 172,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/admin/Settings.jsx",
+          "language": "javascript",
+          "sizeLines": 138,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/admin/Tab.jsx",
+          "language": "javascript",
+          "sizeLines": 95,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/brand/ConnectAILogo.jsx",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/community/CommunityCard.jsx",
+          "language": "javascript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/community/FollowingUsersPosts.jsx",
+          "language": "javascript",
+          "sizeLines": 61,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/community/JoinedCommunityCard.jsx",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/community/MainSection.jsx",
+          "language": "javascript",
+          "sizeLines": 146,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/community/Rightbar.jsx",
+          "language": "javascript",
+          "sizeLines": 129,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/form/CommentForm.jsx",
+          "language": "javascript",
+          "sizeLines": 93,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".github/ISSUE_TEMPLATE/bug_report.yml": [],
+        "FIX_REFRESH.js": [],
+        "FIX_REFRESH.py": [],
+        "FIX_TOKEN.py": [],
+        "classifier_server/Readme.md": [],
+        "classifier_server/classifier_api.py": [],
+        "classifier_server/requirements.txt": [],
+        "client/.env.example": [],
+        "client/package.json": [],
+        "client/postcss.config.js": [],
+        "client/public/site.webmanifest": [],
+        "client/src/App.jsx": [],
+        "client/src/AppContainer.jsx": [],
+        "client/src/PrivateRoute.jsx": [],
+        "client/src/components/admin/CommunityManagement.jsx": [],
+        "client/src/components/admin/Logs.jsx": [],
+        "client/src/components/admin/Settings.jsx": [],
+        "client/src/components/admin/Tab.jsx": [],
+        "client/src/components/brand/ConnectAILogo.jsx": [],
+        "client/src/components/community/CommunityCard.jsx": [],
+        "client/src/components/community/FollowingUsersPosts.jsx": [],
+        "client/src/components/community/JoinedCommunityCard.jsx": [],
+        "client/src/components/community/MainSection.jsx": [],
+        "client/src/components/community/Rightbar.jsx": [],
+        "client/src/components/form/CommentForm.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 7,
+      "files": [
+        {
+          "path": "client/src/components/form/PostForm.jsx",
+          "language": "javascript",
+          "sizeLines": 247,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/home/MainSection.jsx",
+          "language": "javascript",
+          "sizeLines": 100,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/loader/CommonLoading.jsx",
+          "language": "javascript",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/loader/FallbackLoading.jsx",
+          "language": "javascript",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/BanUserModal.jsx",
+          "language": "javascript",
+          "sizeLines": 90,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/ContextAuthModal.jsx",
+          "language": "javascript",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/DeleteModal.jsx",
+          "language": "javascript",
+          "sizeLines": 115,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+          "language": "javascript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/InappropriatePostModal.jsx",
+          "language": "javascript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/JoinModal.jsx",
+          "language": "javascript",
+          "sizeLines": 124,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/LeaveModal.jsx",
+          "language": "javascript",
+          "sizeLines": 85,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/ProfileUpdateModal.jsx",
+          "language": "javascript",
+          "sizeLines": 211,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/ReportPostModal.jsx",
+          "language": "javascript",
+          "sizeLines": 105,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/TopicConflictModal.jsx",
+          "language": "javascript",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/modals/UnbanUserModal.jsx",
+          "language": "javascript",
+          "sizeLines": 87,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/BannerMembersList.jsx",
+          "language": "javascript",
+          "sizeLines": 95,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/MainSection.jsx",
+          "language": "javascript",
+          "sizeLines": 61,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/MembersList.jsx",
+          "language": "javascript",
+          "sizeLines": 101,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/ModeratorProfile.jsx",
+          "language": "javascript",
+          "sizeLines": 37,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/ModeratorsList.jsx",
+          "language": "javascript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/ReportedPost.jsx",
+          "language": "javascript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/ReportedPosts.jsx",
+          "language": "javascript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/Rightbar.jsx",
+          "language": "javascript",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/moderator/ViewReportedPost.jsx",
+          "language": "javascript",
+          "sizeLines": 88,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "client/src/components/form/PostForm.jsx": [],
+        "client/src/components/home/MainSection.jsx": [],
+        "client/src/components/loader/ButtonLoadingSpinner.jsx": [],
+        "client/src/components/loader/CommonLoading.jsx": [],
+        "client/src/components/loader/FallbackLoading.jsx": [],
+        "client/src/components/modals/BanUserModal.jsx": [],
+        "client/src/components/modals/ContextAuthModal.jsx": [],
+        "client/src/components/modals/DeleteModal.jsx": [],
+        "client/src/components/modals/EligibilityDetectionFailModal.jsx": [],
+        "client/src/components/modals/InappropriatePostModal.jsx": [],
+        "client/src/components/modals/JoinModal.jsx": [],
+        "client/src/components/modals/LeaveModal.jsx": [],
+        "client/src/components/modals/ProfileUpdateModal.jsx": [],
+        "client/src/components/modals/ReportPostModal.jsx": [],
+        "client/src/components/modals/TopicConflictModal.jsx": [],
+        "client/src/components/modals/UnbanUserModal.jsx": [],
+        "client/src/components/moderator/BannerMembersList.jsx": [],
+        "client/src/components/moderator/MainSection.jsx": [],
+        "client/src/components/moderator/MembersList.jsx": [],
+        "client/src/components/moderator/ModeratorProfile.jsx": [],
+        "client/src/components/moderator/ModeratorsList.jsx": [],
+        "client/src/components/moderator/ReportedPost.jsx": [],
+        "client/src/components/moderator/ReportedPosts.jsx": [],
+        "client/src/components/moderator/Rightbar.jsx": [],
+        "client/src/components/moderator/ViewReportedPost.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 8,
+      "files": [
+        {
+          "path": "client/src/components/post/CommentSidebar.jsx",
+          "language": "javascript",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/Like.jsx",
+          "language": "javascript",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/Post.jsx",
+          "language": "javascript",
+          "sizeLines": 149,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/PostOnProfile.jsx",
+          "language": "javascript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/PostView.jsx",
+          "language": "javascript",
+          "sizeLines": 209,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/Save.jsx",
+          "language": "javascript",
+          "sizeLines": 80,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/post/SavedPost.jsx",
+          "language": "javascript",
+          "sizeLines": 92,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/BlockedDevicesLocations.jsx",
+          "language": "javascript",
+          "sizeLines": 105,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/OwnInfoCard.jsx",
+          "language": "javascript",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/OwnProfileCard.jsx",
+          "language": "javascript",
+          "sizeLines": 115,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/PrimaryDevicesLocations.jsx",
+          "language": "javascript",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/PublicPost.jsx",
+          "language": "javascript",
+          "sizeLines": 47,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/PublicProfileCard.jsx",
+          "language": "javascript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/TrustedDevicesLocations.jsx",
+          "language": "javascript",
+          "sizeLines": 131,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/profile/UserProfile.jsx",
+          "language": "javascript",
+          "sizeLines": 75,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/CurrentTime.jsx",
+          "language": "javascript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/Leftbar.jsx",
+          "language": "javascript",
+          "sizeLines": 132,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/Navbar.jsx",
+          "language": "javascript",
+          "sizeLines": 134,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/Rightbar.jsx",
+          "language": "javascript",
+          "sizeLines": 204,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/Search.jsx",
+          "language": "javascript",
+          "sizeLines": 263,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/components/shared/Tooltip.jsx",
+          "language": "javascript",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/hooks/useCommunityData.js",
+          "language": "javascript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/index.css",
+          "language": "css",
+          "sizeLines": 175,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "client/src/index.jsx",
+          "language": "javascript",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/middlewares/tokenMiddleware.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "client/src/components/post/CommentSidebar.jsx": [],
+        "client/src/components/post/Like.jsx": [],
+        "client/src/components/post/Post.jsx": [],
+        "client/src/components/post/PostOnProfile.jsx": [],
+        "client/src/components/post/PostView.jsx": [],
+        "client/src/components/post/Save.jsx": [],
+        "client/src/components/post/SavedPost.jsx": [],
+        "client/src/components/profile/BlockedDevicesLocations.jsx": [],
+        "client/src/components/profile/OwnInfoCard.jsx": [],
+        "client/src/components/profile/OwnProfileCard.jsx": [],
+        "client/src/components/profile/PrimaryDevicesLocations.jsx": [],
+        "client/src/components/profile/PublicPost.jsx": [],
+        "client/src/components/profile/PublicProfileCard.jsx": [],
+        "client/src/components/profile/TrustedDevicesLocations.jsx": [],
+        "client/src/components/profile/UserProfile.jsx": [],
+        "client/src/components/shared/CurrentTime.jsx": [],
+        "client/src/components/shared/Leftbar.jsx": [],
+        "client/src/components/shared/Navbar.jsx": [],
+        "client/src/components/shared/Rightbar.jsx": [],
+        "client/src/components/shared/Search.jsx": [],
+        "client/src/components/shared/Tooltip.jsx": [],
+        "client/src/hooks/useCommunityData.js": [],
+        "client/src/index.css": [],
+        "client/src/index.jsx": [],
+        "client/src/middlewares/tokenMiddleware.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 9,
+      "files": [
+        {
+          "path": "client/src/pages/AccessDenied.jsx",
+          "language": "javascript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/AdminPanel.jsx",
+          "language": "javascript",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/AdminSignIn.jsx",
+          "language": "javascript",
+          "sizeLines": 101,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/AllCommunities.jsx",
+          "language": "javascript",
+          "sizeLines": 48,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/BlockDevice.jsx",
+          "language": "javascript",
+          "sizeLines": 96,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/CommunityHome.jsx",
+          "language": "javascript",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/DevicesLocations.jsx",
+          "language": "javascript",
+          "sizeLines": 75,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/EmailVerifiedMessage.jsx",
+          "language": "javascript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Following.jsx",
+          "language": "javascript",
+          "sizeLines": 54,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/ForgotPassword.jsx",
+          "language": "javascript",
+          "sizeLines": 142,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Home.jsx",
+          "language": "javascript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/LoginVerified.jsx",
+          "language": "javascript",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Moderator.jsx",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/MyCommunities.jsx",
+          "language": "javascript",
+          "sizeLines": 58,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/NotFound.jsx",
+          "language": "javascript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/OwnPost.jsx",
+          "language": "javascript",
+          "sizeLines": 52,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Post.jsx",
+          "language": "javascript",
+          "sizeLines": 57,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Profile.jsx",
+          "language": "javascript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/PublicProfile.jsx",
+          "language": "javascript",
+          "sizeLines": 284,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/ReportedPost.jsx",
+          "language": "javascript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/ResetPassword.jsx",
+          "language": "javascript",
+          "sizeLines": 142,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/Saved.jsx",
+          "language": "javascript",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/SignIn.jsx",
+          "language": "javascript",
+          "sizeLines": 192,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/SignUp.jsx",
+          "language": "javascript",
+          "sizeLines": 341,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/pages/VerifyEmail.jsx",
+          "language": "javascript",
+          "sizeLines": 114,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "client/src/pages/AccessDenied.jsx": [],
+        "client/src/pages/AdminPanel.jsx": [],
+        "client/src/pages/AdminSignIn.jsx": [],
+        "client/src/pages/AllCommunities.jsx": [],
+        "client/src/pages/BlockDevice.jsx": [],
+        "client/src/pages/CommunityHome.jsx": [],
+        "client/src/pages/DevicesLocations.jsx": [],
+        "client/src/pages/EmailVerifiedMessage.jsx": [],
+        "client/src/pages/Following.jsx": [],
+        "client/src/pages/ForgotPassword.jsx": [],
+        "client/src/pages/Home.jsx": [],
+        "client/src/pages/LoginVerified.jsx": [],
+        "client/src/pages/Moderator.jsx": [],
+        "client/src/pages/MyCommunities.jsx": [],
+        "client/src/pages/NotFound.jsx": [],
+        "client/src/pages/OwnPost.jsx": [],
+        "client/src/pages/Post.jsx": [],
+        "client/src/pages/Profile.jsx": [],
+        "client/src/pages/PublicProfile.jsx": [],
+        "client/src/pages/ReportedPost.jsx": [],
+        "client/src/pages/ResetPassword.jsx": [],
+        "client/src/pages/Saved.jsx": [],
+        "client/src/pages/SignIn.jsx": [],
+        "client/src/pages/SignUp.jsx": [],
+        "client/src/pages/VerifyEmail.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 10,
+      "files": [
+        {
+          "path": "client/src/redux/actions/adminActions.js",
+          "language": "javascript",
+          "sizeLines": 191,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/actions/authActions.js",
+          "language": "javascript",
+          "sizeLines": 270,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/actions/communityActions.js",
+          "language": "javascript",
+          "sizeLines": 319,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/actions/postActions.js",
+          "language": "javascript",
+          "sizeLines": 525,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/actions/refreshTokenAction.js",
+          "language": "javascript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/actions/userActions.js",
+          "language": "javascript",
+          "sizeLines": 154,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/adminAPI.js",
+          "language": "javascript",
+          "sizeLines": 91,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/authAPI.js",
+          "language": "javascript",
+          "sizeLines": 149,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/communityAPI.js",
+          "language": "javascript",
+          "sizeLines": 127,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/postAPI.js",
+          "language": "javascript",
+          "sizeLines": 160,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/userAPI.js",
+          "language": "javascript",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/api/utils.js",
+          "language": "javascript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/constants/adminConstants.js",
+          "language": "javascript",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/constants/authConstants.js",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/constants/communityConstants.js",
+          "language": "javascript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/constants/postConstants.js",
+          "language": "javascript",
+          "sizeLines": 47,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/constants/userConstants.js",
+          "language": "javascript",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/admin.js",
+          "language": "javascript",
+          "sizeLines": 153,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/auth.js",
+          "language": "javascript",
+          "sizeLines": 200,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/community.js",
+          "language": "javascript",
+          "sizeLines": 128,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/index.js",
+          "language": "javascript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/moderation.js",
+          "language": "javascript",
+          "sizeLines": 89,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/posts.js",
+          "language": "javascript",
+          "sizeLines": 340,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/reducers/user.js",
+          "language": "javascript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/redux/store.js",
+          "language": "javascript",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "client/src/redux/actions/adminActions.js": [],
+        "client/src/redux/actions/authActions.js": [],
+        "client/src/redux/actions/communityActions.js": [],
+        "client/src/redux/actions/postActions.js": [],
+        "client/src/redux/actions/refreshTokenAction.js": [],
+        "client/src/redux/actions/userActions.js": [],
+        "client/src/redux/api/adminAPI.js": [],
+        "client/src/redux/api/authAPI.js": [],
+        "client/src/redux/api/communityAPI.js": [],
+        "client/src/redux/api/postAPI.js": [],
+        "client/src/redux/api/userAPI.js": [],
+        "client/src/redux/api/utils.js": [],
+        "client/src/redux/constants/adminConstants.js": [],
+        "client/src/redux/constants/authConstants.js": [],
+        "client/src/redux/constants/communityConstants.js": [],
+        "client/src/redux/constants/postConstants.js": [],
+        "client/src/redux/constants/userConstants.js": [],
+        "client/src/redux/reducers/admin.js": [],
+        "client/src/redux/reducers/auth.js": [],
+        "client/src/redux/reducers/community.js": [],
+        "client/src/redux/reducers/index.js": [],
+        "client/src/redux/reducers/moderation.js": [],
+        "client/src/redux/reducers/posts.js": [],
+        "client/src/redux/reducers/user.js": [],
+        "client/src/redux/store.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 11,
+      "files": [
+        {
+          "path": "client/src/routes.js",
+          "language": "javascript",
+          "sizeLines": 124,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/utils/authUtils.js",
+          "language": "javascript",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/src/utils/docTitle.js",
+          "language": "javascript",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": "client/tailwind.config.js",
+          "language": "javascript",
+          "sizeLines": 80,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/app.js",
+          "language": "javascript",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/config/cloudinary.js",
+          "language": "javascript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/config/database.js",
+          "language": "javascript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/config/passport.js",
+          "language": "javascript",
+          "sizeLines": 84,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/admin.controller.js",
+          "language": "javascript",
+          "sizeLines": 299,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/auth.controller.js",
+          "language": "javascript",
+          "sizeLines": 523,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/community.controller.js",
+          "language": "javascript",
+          "sizeLines": 651,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/post.controller.js",
+          "language": "javascript",
+          "sizeLines": 679,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/profile.controller.js",
+          "language": "javascript",
+          "sizeLines": 300,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/search.controller.js",
+          "language": "javascript",
+          "sizeLines": 69,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/controllers/user.controller.js",
+          "language": "javascript",
+          "sizeLines": 312,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/auth/adminAuth.js",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/auth/decodeToken.js",
+          "language": "javascript",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/limiter/limiter.js",
+          "language": "javascript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/logger/logInfo.js",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/post/fileUpload.js",
+          "language": "javascript",
+          "sizeLines": 57,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/post/postConfirmation.js",
+          "language": "javascript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/post/userInputValidator.js",
+          "language": "javascript",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/users/avatarUpload.js",
+          "language": "javascript",
+          "sizeLines": 57,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/users/usersValidator.js",
+          "language": "javascript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/middlewares/users/verifyEmail.js",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "client/src/routes.js": [],
+        "client/src/utils/authUtils.js": [],
+        "client/src/utils/docTitle.js": [],
+        "client/tailwind.config.js": [],
+        "server/app.js": [],
+        "server/config/cloudinary.js": [],
+        "server/config/database.js": [],
+        "server/config/passport.js": [],
+        "server/controllers/admin.controller.js": [],
+        "server/controllers/auth.controller.js": [],
+        "server/controllers/community.controller.js": [],
+        "server/controllers/post.controller.js": [],
+        "server/controllers/profile.controller.js": [],
+        "server/controllers/search.controller.js": [],
+        "server/controllers/user.controller.js": [],
+        "server/middlewares/auth/adminAuth.js": [],
+        "server/middlewares/auth/decodeToken.js": [],
+        "server/middlewares/limiter/limiter.js": [],
+        "server/middlewares/logger/logInfo.js": [],
+        "server/middlewares/post/fileUpload.js": [],
+        "server/middlewares/post/postConfirmation.js": [],
+        "server/middlewares/post/userInputValidator.js": [],
+        "server/middlewares/users/avatarUpload.js": [],
+        "server/middlewares/users/usersValidator.js": [],
+        "server/middlewares/users/verifyEmail.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 12,
+      "files": [
+        {
+          "path": "server/middlewares/users/verifyLogin.js",
+          "language": "javascript",
+          "sizeLines": 125,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/admin.model.js",
+          "language": "javascript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/comment.model.js",
+          "language": "javascript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/community.model.js",
+          "language": "javascript",
+          "sizeLines": 61,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/config.model.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/context.model.js",
+          "language": "javascript",
+          "sizeLines": 74,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/email.model.js",
+          "language": "javascript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/log.model.js",
+          "language": "javascript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/pendingPost.model.js",
+          "language": "javascript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/post.model.js",
+          "language": "javascript",
+          "sizeLines": 80,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/preference.model.js",
+          "language": "javascript",
+          "sizeLines": 18,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/relationship.model.js",
+          "language": "javascript",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/report.model.js",
+          "language": "javascript",
+          "sizeLines": 31,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/rule.model.js",
+          "language": "javascript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/suspiciousLogin.model.js",
+          "language": "javascript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/token.admin.model.js",
+          "language": "javascript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/token.model.js",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/models/user.model.js",
+          "language": "javascript",
+          "sizeLines": 112,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/routes/admin.route.js",
+          "language": "javascript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/routes/community.route.js",
+          "language": "javascript",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/routes/context-auth.route.js",
+          "language": "javascript",
+          "sizeLines": 70,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/routes/post.route.js",
+          "language": "javascript",
+          "sizeLines": 84,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/routes/user.route.js",
+          "language": "javascript",
+          "sizeLines": 77,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/add-community.js",
+          "language": "javascript",
+          "sizeLines": 86,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/add-moderator.js",
+          "language": "javascript",
+          "sizeLines": 156,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "server/middlewares/users/verifyLogin.js": [],
+        "server/models/admin.model.js": [],
+        "server/models/comment.model.js": [],
+        "server/models/community.model.js": [],
+        "server/models/config.model.js": [],
+        "server/models/context.model.js": [],
+        "server/models/email.model.js": [],
+        "server/models/log.model.js": [],
+        "server/models/pendingPost.model.js": [],
+        "server/models/post.model.js": [],
+        "server/models/preference.model.js": [],
+        "server/models/relationship.model.js": [],
+        "server/models/report.model.js": [],
+        "server/models/rule.model.js": [],
+        "server/models/suspiciousLogin.model.js": [],
+        "server/models/token.admin.model.js": [],
+        "server/models/token.model.js": [],
+        "server/models/user.model.js": [],
+        "server/routes/admin.route.js": [],
+        "server/routes/community.route.js": [],
+        "server/routes/context-auth.route.js": [],
+        "server/routes/post.route.js": [],
+        "server/routes/user.route.js": [],
+        "server/scripts/add-community.js": [],
+        "server/scripts/add-moderator.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 13,
+      "files": [
+        {
+          "path": "server/scripts/add-rules.js",
+          "language": "javascript",
+          "sizeLines": 155,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/backfill-media-storage.js",
+          "language": "javascript",
+          "sizeLines": 62,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/backfill-usernames.js",
+          "language": "javascript",
+          "sizeLines": 115,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/create-admin.js",
+          "language": "javascript",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/scripts/remove-moderator.js",
+          "language": "javascript",
+          "sizeLines": 132,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/services/analyzeContent.js",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/services/apiServices.js",
+          "language": "javascript",
+          "sizeLines": 182,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/services/categoryFilterService.js",
+          "language": "javascript",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/services/manageClassifier.js",
+          "language": "javascript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/services/processPost.js",
+          "language": "javascript",
+          "sizeLines": 79,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/confirmationToken.js",
+          "language": "javascript",
+          "sizeLines": 9,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/contextData.js",
+          "language": "javascript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/email.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/emailTemplates.js",
+          "language": "javascript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/encryption.js",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/utils/timeConverter.js",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "server/scripts/add-rules.js": [],
+        "server/scripts/backfill-media-storage.js": [],
+        "server/scripts/backfill-usernames.js": [],
+        "server/scripts/create-admin.js": [],
+        "server/scripts/remove-moderator.js": [],
+        "server/services/analyzeContent.js": [],
+        "server/services/apiServices.js": [],
+        "server/services/categoryFilterService.js": [],
+        "server/services/manageClassifier.js": [],
+        "server/services/processPost.js": [],
+        "server/utils/confirmationToken.js": [],
+        "server/utils/contextData.js": [],
+        "server/utils/email.js": [],
+        "server/utils/emailTemplates.js": [],
+        "server/utils/encryption.js": [],
+        "server/utils/timeConverter.js": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

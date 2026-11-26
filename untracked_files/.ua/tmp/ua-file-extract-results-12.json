@@ -1,0 +1,1013 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 25,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 25,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "server/middlewares/users/verifyLogin.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 125,
+      "nonEmptyLines": 105,
+      "functions": [
+        {
+          "name": "sendLoginVerificationEmail",
+          "startLine": 21,
+          "endLine": 60,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "verifyLogin",
+          "startLine": 62,
+          "endLine": 96,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "blockLogin",
+          "startLine": 98,
+          "endLine": 118,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "sendEmail",
+          "lineNumber": 31
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "verifyLoginHTML",
+          "lineNumber": 34
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "newVerification.save",
+          "lineNumber": 49
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "res.status(401).json",
+          "lineNumber": 51
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "res.status",
+          "lineNumber": 51
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "console.log",
+          "lineNumber": 55
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "res.status(500).json",
+          "lineNumber": 58
+        },
+        {
+          "caller": "sendLoginVerificationEmail",
+          "callee": "res.status",
+          "lineNumber": 58
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "SuspiciousLogin.findById",
+          "lineNumber": 66
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status(400).json",
+          "lineNumber": 69
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status",
+          "lineNumber": 69
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "newContextData.save",
+          "lineNumber": 85
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "SuspiciousLogin.findOneAndUpdate",
+          "lineNumber": 86
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status(200).json",
+          "lineNumber": 92
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status",
+          "lineNumber": 92
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status(500).json",
+          "lineNumber": 94
+        },
+        {
+          "caller": "verifyLogin",
+          "callee": "res.status",
+          "lineNumber": 94
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "SuspiciousLogin.findById",
+          "lineNumber": 102
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status(400).json",
+          "lineNumber": 105
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status",
+          "lineNumber": 105
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "SuspiciousLogin.findOneAndUpdate",
+          "lineNumber": 108
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status(200).json",
+          "lineNumber": 114
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status",
+          "lineNumber": 114
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status(500).json",
+          "lineNumber": 116
+        },
+        {
+          "caller": "blockLogin",
+          "callee": "res.status",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/admin.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 52,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/comment.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/community.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 53,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/config.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 25,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/context.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 72,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/email.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 26,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/log.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 23,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/pendingPost.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 67,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/post.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 72,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/preference.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/relationship.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/report.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/rule.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 12,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/suspiciousLogin.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 62,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/token.admin.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/token.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 22,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/models/user.model.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 112,
+      "nonEmptyLines": 102,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/routes/admin.route.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 35,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/routes/community.route.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 41,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/routes/context-auth.route.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 59,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/routes/post.route.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 72,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/routes/user.route.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/add-community.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "connectDB",
+          "startLine": 12,
+          "endLine": 84,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "connectDB",
+          "callee": "mongoose.connect",
+          "lineNumber": 14
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 19
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur.green().bold",
+          "lineNumber": 19
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur.green",
+          "lineNumber": 19
+        },
+        {
+          "caller": "connectDB",
+          "callee": "ModerationRule.find",
+          "lineNumber": 21
+        },
+        {
+          "caller": "connectDB",
+          "callee": "existingRules.map",
+          "lineNumber": 23
+        },
+        {
+          "caller": "connectDB",
+          "callee": "rules.filter",
+          "lineNumber": 25
+        },
+        {
+          "caller": "connectDB",
+          "callee": "existingRuleNames.includes",
+          "lineNumber": 26
+        },
+        {
+          "caller": "connectDB",
+          "callee": "ModerationRule.insertMany",
+          "lineNumber": 31
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 32
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .green()\r\n          .bold",
+          "lineNumber": 33
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .green",
+          "lineNumber": 33
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n              .yellow()\r\n              .bold",
+          "lineNumber": 36
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n              .yellow",
+          "lineNumber": 36
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 42
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .yellow()\r\n          .bold",
+          "lineNumber": 43
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .yellow",
+          "lineNumber": 43
+        },
+        {
+          "caller": "connectDB",
+          "callee": "Community.find",
+          "lineNumber": 51
+        },
+        {
+          "caller": "connectDB",
+          "callee": "existingCommunities.map",
+          "lineNumber": 53
+        },
+        {
+          "caller": "connectDB",
+          "callee": "communities.filter",
+          "lineNumber": 55
+        },
+        {
+          "caller": "connectDB",
+          "callee": "existingCommunityNames.includes",
+          "lineNumber": 56
+        },
+        {
+          "caller": "connectDB",
+          "callee": "Community.insertMany",
+          "lineNumber": 61
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 62
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .green()\r\n          .bold",
+          "lineNumber": 63
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .green",
+          "lineNumber": 63
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n              .yellow()\r\n              .bold",
+          "lineNumber": 66
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n              .yellow",
+          "lineNumber": 66
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 72
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .yellow()\r\n          .bold",
+          "lineNumber": 73
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur\r\n          .yellow",
+          "lineNumber": 73
+        },
+        {
+          "caller": "connectDB",
+          "callee": "mongoose.connection.close",
+          "lineNumber": 79
+        },
+        {
+          "caller": "connectDB",
+          "callee": "LOG",
+          "lineNumber": 81
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur.red().bold",
+          "lineNumber": 81
+        },
+        {
+          "caller": "connectDB",
+          "callee": "kleur.red",
+          "lineNumber": 81
+        },
+        {
+          "caller": "connectDB",
+          "callee": "process.exit",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/add-moderator.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 139,
+      "functions": [
+        {
+          "name": "start",
+          "startLine": 28,
+          "endLine": 124,
+          "params": []
+        },
+        {
+          "name": "promptUserInput",
+          "startLine": 126,
+          "endLine": 139,
+          "params": [
+            "promptText",
+            "options"
+          ]
+        },
+        {
+          "name": "promptUserChoice",
+          "startLine": 141,
+          "endLine": 156,
+          "params": [
+            "prompt",
+            "choices"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "start",
+          "callee": "User.find",
+          "lineNumber": 30
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 33
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.yellow().bold",
+          "lineNumber": 33
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.yellow",
+          "lineNumber": 33
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 34
+        },
+        {
+          "caller": "start",
+          "callee": "promptUserChoice",
+          "lineNumber": 37
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .cyan()\r\n        .bold",
+          "lineNumber": 38
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .cyan",
+          "lineNumber": 38
+        },
+        {
+          "caller": "start",
+          "callee": "moderators.map",
+          "lineNumber": 42
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 47
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 47
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 47
+        },
+        {
+          "caller": "start",
+          "callee": "Community.find",
+          "lineNumber": 51
+        },
+        {
+          "caller": "start",
+          "callee": "communities.map",
+          "lineNumber": 52
+        },
+        {
+          "caller": "start",
+          "callee": "promptUserInput",
+          "lineNumber": 54
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .cyan()\r\n        .bold",
+          "lineNumber": 55
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .cyan",
+          "lineNumber": 55
+        },
+        {
+          "caller": "start",
+          "callee": "Community.findOne",
+          "lineNumber": 64
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 67
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n          .yellow()\r\n          .bold",
+          "lineNumber": 68
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n          .yellow",
+          "lineNumber": 68
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 75
+        },
+        {
+          "caller": "start",
+          "callee": "chosenCommunity.moderators.includes",
+          "lineNumber": 80
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 82
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n          .yellow()\r\n          .bold",
+          "lineNumber": 83
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n          .yellow",
+          "lineNumber": 83
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.white",
+          "lineNumber": 86
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.white",
+          "lineNumber": 88
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 94
+        },
+        {
+          "caller": "start",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 96
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 106
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .green()\r\n        .bold",
+          "lineNumber": 107
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .green",
+          "lineNumber": 107
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.white",
+          "lineNumber": 110
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.white",
+          "lineNumber": 112
+        },
+        {
+          "caller": "start",
+          "callee": "rl.close",
+          "lineNumber": 118
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 119
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 121
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 121
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 121
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 122
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "LOG",
+          "lineNumber": 129
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.cyan().bold",
+          "lineNumber": 129
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.cyan",
+          "lineNumber": 129
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "options.forEach",
+          "lineNumber": 130
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "LOG",
+          "lineNumber": 131
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.cyan().bold",
+          "lineNumber": 131
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.cyan",
+          "lineNumber": 131
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "rl.question",
+          "lineNumber": 134
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "parseInt",
+          "lineNumber": 135
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "resolve",
+          "lineNumber": 136
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "rl.question",
+          "lineNumber": 143
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "choices.join",
+          "lineNumber": 143
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "parseInt",
+          "lineNumber": 144
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "isNaN",
+          "lineNumber": 146
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "reject",
+          "lineNumber": 150
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "kleur.red().bold",
+          "lineNumber": 150
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "kleur.red",
+          "lineNumber": 150
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "resolve",
+          "lineNumber": 152
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "choices[choiceIndex].split",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    }
+  ]
+}

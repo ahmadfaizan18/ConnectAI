@@ -1,0 +1,29 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "server/.env.example",
+      "language": "config",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/admin_tool.sh",
+      "language": "shell",
+      "sizeLines": 54,
+      "fileCategory": "script"
+    },
+    {
+      "path": "server/package.json",
+      "language": "json",
+      "sizeLines": 47,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "server/.env.example": [],
+    "server/admin_tool.sh": [],
+    "server/package.json": []
+  },
+  "neighborMap": {}
+}

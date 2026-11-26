@@ -1,0 +1,909 @@
+{
+  "nodes": [
+    {
+      "id": "function:server/scripts/add-rules.js:promptCommunityName",
+      "type": "function",
+      "name": "promptCommunityName",
+      "filePath": "server/scripts/add-rules.js",
+      "lineRange": [
+        38,
+        62
+      ],
+      "summary": "Function promptCommunityName",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/add-rules.js:promptConfirmation",
+      "type": "function",
+      "name": "promptConfirmation",
+      "filePath": "server/scripts/add-rules.js",
+      "lineRange": [
+        64,
+        95
+      ],
+      "summary": "Function promptConfirmation",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/add-rules.js:addRulesToCommunity",
+      "type": "function",
+      "name": "addRulesToCommunity",
+      "filePath": "server/scripts/add-rules.js",
+      "lineRange": [
+        97,
+        140
+      ],
+      "summary": "Function addRulesToCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/add-rules.js:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "server/scripts/add-rules.js",
+      "lineRange": [
+        142,
+        153
+      ],
+      "summary": "Function main",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/add-rules.js",
+      "type": "file",
+      "name": "add-rules.js",
+      "filePath": "server/scripts/add-rules.js",
+      "summary": "Source code file server/scripts/add-rules.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/backfill-media-storage.js:backfillMediaStorage",
+      "type": "function",
+      "name": "backfillMediaStorage",
+      "filePath": "server/scripts/backfill-media-storage.js",
+      "lineRange": [
+        24,
+        59
+      ],
+      "summary": "Function backfillMediaStorage",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/backfill-media-storage.js",
+      "type": "file",
+      "name": "backfill-media-storage.js",
+      "filePath": "server/scripts/backfill-media-storage.js",
+      "summary": "Source code file server/scripts/backfill-media-storage.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/backfill-usernames.js:sanitizeBase",
+      "type": "function",
+      "name": "sanitizeBase",
+      "filePath": "server/scripts/backfill-usernames.js",
+      "lineRange": [
+        20,
+        40
+      ],
+      "summary": "Function sanitizeBase",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/backfill-usernames.js:backfillUsernames",
+      "type": "function",
+      "name": "backfillUsernames",
+      "filePath": "server/scripts/backfill-usernames.js",
+      "lineRange": [
+        42,
+        89
+      ],
+      "summary": "Function backfillUsernames",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/backfill-usernames.js:assignUniqueUsername",
+      "type": "function",
+      "name": "assignUniqueUsername",
+      "filePath": "server/scripts/backfill-usernames.js",
+      "lineRange": [
+        91,
+        115
+      ],
+      "summary": "Function assignUniqueUsername",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/backfill-usernames.js",
+      "type": "file",
+      "name": "backfill-usernames.js",
+      "filePath": "server/scripts/backfill-usernames.js",
+      "summary": "Source code file server/scripts/backfill-usernames.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/create-admin.js:createAdmin",
+      "type": "function",
+      "name": "createAdmin",
+      "filePath": "server/scripts/create-admin.js",
+      "lineRange": [
+        19,
+        42
+      ],
+      "summary": "Function createAdmin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/create-admin.js",
+      "type": "file",
+      "name": "create-admin.js",
+      "filePath": "server/scripts/create-admin.js",
+      "summary": "Source code file server/scripts/create-admin.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/remove-moderator.js:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "server/scripts/remove-moderator.js",
+      "lineRange": [
+        30,
+        91
+      ],
+      "summary": "Function start",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/remove-moderator.js:promptUserInput",
+      "type": "function",
+      "name": "promptUserInput",
+      "filePath": "server/scripts/remove-moderator.js",
+      "lineRange": [
+        93,
+        115
+      ],
+      "summary": "Function promptUserInput",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/remove-moderator.js:promptUserChoice",
+      "type": "function",
+      "name": "promptUserChoice",
+      "filePath": "server/scripts/remove-moderator.js",
+      "lineRange": [
+        117,
+        132
+      ],
+      "summary": "Function promptUserChoice",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/remove-moderator.js",
+      "type": "file",
+      "name": "remove-moderator.js",
+      "filePath": "server/scripts/remove-moderator.js",
+      "summary": "Source code file server/scripts/remove-moderator.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/analyzeContent.js:analyzeTextWithPerspectiveAPI",
+      "type": "function",
+      "name": "analyzeTextWithPerspectiveAPI",
+      "filePath": "server/services/analyzeContent.js",
+      "lineRange": [
+        5,
+        62
+      ],
+      "summary": "Function analyzeTextWithPerspectiveAPI",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/analyzeContent.js:analyzeContent",
+      "type": "function",
+      "name": "analyzeContent",
+      "filePath": "server/services/analyzeContent.js",
+      "lineRange": [
+        64,
+        101
+      ],
+      "summary": "Function analyzeContent",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/services/analyzeContent.js",
+      "type": "file",
+      "name": "analyzeContent.js",
+      "filePath": "server/services/analyzeContent.js",
+      "summary": "Source code file server/services/analyzeContent.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/apiServices.js:getCategoriesFromTextRazor",
+      "type": "function",
+      "name": "getCategoriesFromTextRazor",
+      "filePath": "server/services/apiServices.js",
+      "lineRange": [
+        3,
+        56
+      ],
+      "summary": "Function getCategoriesFromTextRazor",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/apiServices.js:getCategoriesFromClassifierAPI",
+      "type": "function",
+      "name": "getCategoriesFromClassifierAPI",
+      "filePath": "server/services/apiServices.js",
+      "lineRange": [
+        58,
+        107
+      ],
+      "summary": "Function getCategoriesFromClassifierAPI",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/apiServices.js:getCategoriesFromInterfaceAPI",
+      "type": "function",
+      "name": "getCategoriesFromInterfaceAPI",
+      "filePath": "server/services/apiServices.js",
+      "lineRange": [
+        109,
+        176
+      ],
+      "summary": "Function getCategoriesFromInterfaceAPI",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/services/apiServices.js",
+      "type": "file",
+      "name": "apiServices.js",
+      "filePath": "server/services/apiServices.js",
+      "summary": "Source code file server/services/apiServices.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/categoryFilterService.js:createCategoryFilterService",
+      "type": "function",
+      "name": "createCategoryFilterService",
+      "filePath": "server/services/categoryFilterService.js",
+      "lineRange": [
+        31,
+        42
+      ],
+      "summary": "Function createCategoryFilterService",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/services/categoryFilterService.js",
+      "type": "file",
+      "name": "categoryFilterService.js",
+      "filePath": "server/services/categoryFilterService.js",
+      "summary": "Source code file server/services/categoryFilterService.js",
+      "tags": [
+        "utility",
+        "component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "type": "class",
+      "name": "TextRazorClassifierManager",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        3,
+        58
+      ],
+      "summary": "Class TextRazorClassifierManager",
+      "tags": [
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.constructor",
+      "type": "function",
+      "name": "constructor",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method constructor",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.create",
+      "type": "function",
+      "name": "create",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method create",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.get",
+      "type": "function",
+      "name": "get",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method get",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.delete",
+      "type": "function",
+      "name": "delete",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method delete",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.handleResponse",
+      "type": "function",
+      "name": "handleResponse",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method handleResponse",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/manageClassifier.js:TextRazorClassifierManager.handleError",
+      "type": "function",
+      "name": "handleError",
+      "filePath": "server/services/manageClassifier.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method handleError",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/services/manageClassifier.js",
+      "type": "file",
+      "name": "manageClassifier.js",
+      "filePath": "server/services/manageClassifier.js",
+      "summary": "Source code file server/services/manageClassifier.js",
+      "tags": [
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/services/processPost.js:processPost",
+      "type": "function",
+      "name": "processPost",
+      "filePath": "server/services/processPost.js",
+      "lineRange": [
+        8,
+        49
+      ],
+      "summary": "Function processPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/services/processPost.js:getSystemPreferences",
+      "type": "function",
+      "name": "getSystemPreferences",
+      "filePath": "server/services/processPost.js",
+      "lineRange": [
+        51,
+        77
+      ],
+      "summary": "Function getSystemPreferences",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/services/processPost.js",
+      "type": "file",
+      "name": "processPost.js",
+      "filePath": "server/services/processPost.js",
+      "summary": "Source code file server/services/processPost.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/utils/confirmationToken.js",
+      "type": "file",
+      "name": "confirmationToken.js",
+      "filePath": "server/utils/confirmationToken.js",
+      "summary": "Source code file server/utils/confirmationToken.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/contextData.js:getCurrentContextData",
+      "type": "function",
+      "name": "getCurrentContextData",
+      "filePath": "server/utils/contextData.js",
+      "lineRange": [
+        2,
+        30
+      ],
+      "summary": "Function getCurrentContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/utils/contextData.js",
+      "type": "file",
+      "name": "contextData.js",
+      "filePath": "server/utils/contextData.js",
+      "summary": "Source code file server/utils/contextData.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/email.js:sendEmail",
+      "type": "function",
+      "name": "sendEmail",
+      "filePath": "server/utils/email.js",
+      "lineRange": [
+        7,
+        26
+      ],
+      "summary": "Function sendEmail",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/utils/email.js",
+      "type": "file",
+      "name": "email.js",
+      "filePath": "server/utils/email.js",
+      "summary": "Source code file server/utils/email.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/emailTemplates.js:verifyEmailHTML",
+      "type": "function",
+      "name": "verifyEmailHTML",
+      "filePath": "server/utils/emailTemplates.js",
+      "lineRange": [
+        1,
+        16
+      ],
+      "summary": "Function verifyEmailHTML",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/emailTemplates.js:verifyLoginHTML",
+      "type": "function",
+      "name": "verifyLoginHTML",
+      "filePath": "server/utils/emailTemplates.js",
+      "lineRange": [
+        18,
+        48
+      ],
+      "summary": "Function verifyLoginHTML",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/emailTemplates.js:resetPasswordHTML",
+      "type": "function",
+      "name": "resetPasswordHTML",
+      "filePath": "server/utils/emailTemplates.js",
+      "lineRange": [
+        50,
+        62
+      ],
+      "summary": "Function resetPasswordHTML",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/utils/emailTemplates.js",
+      "type": "file",
+      "name": "emailTemplates.js",
+      "filePath": "server/utils/emailTemplates.js",
+      "summary": "Source code file server/utils/emailTemplates.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/utils/encryption.js",
+      "type": "file",
+      "name": "encryption.js",
+      "filePath": "server/utils/encryption.js",
+      "summary": "Source code file server/utils/encryption.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/utils/timeConverter.js:formatCreatedAt",
+      "type": "function",
+      "name": "formatCreatedAt",
+      "filePath": "server/utils/timeConverter.js",
+      "lineRange": [
+        9,
+        36
+      ],
+      "summary": "Function formatCreatedAt",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/utils/timeConverter.js",
+      "type": "file",
+      "name": "timeConverter.js",
+      "filePath": "server/utils/timeConverter.js",
+      "summary": "Source code file server/utils/timeConverter.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/scripts/add-rules.js",
+      "target": "function:server/scripts/add-rules.js:promptCommunityName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-rules.js",
+      "target": "function:server/scripts/add-rules.js:promptConfirmation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-rules.js",
+      "target": "function:server/scripts/add-rules.js:addRulesToCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-rules.js",
+      "target": "function:server/scripts/add-rules.js:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/backfill-media-storage.js",
+      "target": "function:server/scripts/backfill-media-storage.js:backfillMediaStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/backfill-usernames.js",
+      "target": "function:server/scripts/backfill-usernames.js:sanitizeBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/backfill-usernames.js",
+      "target": "function:server/scripts/backfill-usernames.js:backfillUsernames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/backfill-usernames.js",
+      "target": "function:server/scripts/backfill-usernames.js:assignUniqueUsername",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/create-admin.js",
+      "target": "function:server/scripts/create-admin.js:createAdmin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/remove-moderator.js",
+      "target": "function:server/scripts/remove-moderator.js:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/remove-moderator.js",
+      "target": "function:server/scripts/remove-moderator.js:promptUserInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/remove-moderator.js",
+      "target": "function:server/scripts/remove-moderator.js:promptUserChoice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/analyzeContent.js",
+      "target": "function:server/services/analyzeContent.js:analyzeTextWithPerspectiveAPI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/analyzeContent.js",
+      "target": "function:server/services/analyzeContent.js:analyzeContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/apiServices.js",
+      "target": "function:server/services/apiServices.js:getCategoriesFromTextRazor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/apiServices.js",
+      "target": "function:server/services/apiServices.js:getCategoriesFromClassifierAPI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/apiServices.js",
+      "target": "function:server/services/apiServices.js:getCategoriesFromInterfaceAPI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/categoryFilterService.js",
+      "target": "function:server/services/categoryFilterService.js:createCategoryFilterService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/manageClassifier.js",
+      "target": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.create",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.get",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.delete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.handleResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/services/manageClassifier.js:TextRazorClassifierManager",
+      "target": "function:server/services/manageClassifier.js:TextRazorClassifierManager.handleError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/processPost.js",
+      "target": "function:server/services/processPost.js:processPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/services/processPost.js",
+      "target": "function:server/services/processPost.js:getSystemPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/contextData.js",
+      "target": "function:server/utils/contextData.js:getCurrentContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/email.js",
+      "target": "function:server/utils/email.js:sendEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/emailTemplates.js",
+      "target": "function:server/utils/emailTemplates.js:verifyEmailHTML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/emailTemplates.js",
+      "target": "function:server/utils/emailTemplates.js:verifyLoginHTML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/emailTemplates.js",
+      "target": "function:server/utils/emailTemplates.js:resetPasswordHTML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/utils/timeConverter.js",
+      "target": "function:server/utils/timeConverter.js:formatCreatedAt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

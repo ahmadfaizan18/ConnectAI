@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "file:client/public/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "client/public/index.html",
+      "summary": "Markup file client/public/index.html",
+      "tags": [
+        "markup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/public/manifest.json",
+      "type": "config",
+      "name": "manifest.json",
+      "filePath": "client/public/manifest.json",
+      "summary": "Configuration file client/public/manifest.json",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/public/robots.txt",
+      "type": "document",
+      "name": "robots.txt",
+      "filePath": "client/public/robots.txt",
+      "summary": "Documentation client/public/robots.txt",
+      "tags": [
+        "documentation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

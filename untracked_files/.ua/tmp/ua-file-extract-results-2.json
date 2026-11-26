@@ -1,0 +1,859 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [
+    "output.txt"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 3,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 3
+    }
+  },
+  "results": [
+    {
+      "path": "IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 350,
+      "nonEmptyLines": 282,
+      "sections": [
+        {
+          "heading": "Implementation Plan: Username-Based Authentication",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Current Architecture",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Signup Flow",
+          "level": 3,
+          "line": 5
+        },
+        {
+          "heading": "Signin Flow",
+          "level": 3,
+          "line": 14
+        },
+        {
+          "heading": "Email Verification",
+          "level": 3,
+          "line": 28
+        },
+        {
+          "heading": "Password Reset",
+          "level": 3,
+          "line": 32
+        },
+        {
+          "heading": "JWT Authentication",
+          "level": 3,
+          "line": 36
+        },
+        {
+          "heading": "User Model",
+          "level": 3,
+          "line": 40
+        },
+        {
+          "heading": "2. Current Email Dependencies",
+          "level": 2,
+          "line": 48
+        },
+        {
+          "heading": "3. Proposed Architecture",
+          "level": 2,
+          "line": 66
+        },
+        {
+          "heading": "Signup Flow (Username + Password Only)",
+          "level": 3,
+          "line": 68
+        },
+        {
+          "heading": "Signin Flow (Username + Password)",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Email Verification Removal",
+          "level": 3,
+          "line": 85
+        },
+        {
+          "heading": "Password Recovery",
+          "level": 3,
+          "line": 91
+        },
+        {
+          "heading": "JWT & Passport Changes",
+          "level": 3,
+          "line": 96
+        },
+        {
+          "heading": "Context-Based Authentication",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "4. Files That Need Changes",
+          "level": 2,
+          "line": 107
+        },
+        {
+          "heading": "5. Database Implications",
+          "level": 2,
+          "line": 130
+        },
+        {
+          "heading": "User Schema Changes",
+          "level": 3,
+          "line": 132
+        },
+        {
+          "heading": "Email Model",
+          "level": 3,
+          "line": 141
+        },
+        {
+          "heading": "Context Model",
+          "level": 3,
+          "line": 146
+        },
+        {
+          "heading": "Token Model",
+          "level": 3,
+          "line": 150
+        },
+        {
+          "heading": "6. Security Considerations",
+          "level": 2,
+          "line": 155
+        },
+        {
+          "heading": "Password Security",
+          "level": 3,
+          "line": 157
+        },
+        {
+          "heading": "Username Validation",
+          "level": 3,
+          "line": 162
+        },
+        {
+          "heading": "JWT Authentication",
+          "level": 3,
+          "line": 166
+        },
+        {
+          "heading": "Context-Based Authentication",
+          "level": 3,
+          "line": 171
+        },
+        {
+          "heading": "Suspicious Login Detection",
+          "level": 3,
+          "line": 176
+        },
+        {
+          "heading": "Backward Compatibility",
+          "level": 3,
+          "line": 180
+        },
+        {
+          "heading": "7. Password Recovery Options",
+          "level": 2,
+          "line": 187
+        },
+        {
+          "heading": "Current Email-Based Flow Limitations",
+          "level": 3,
+          "line": 189
+        },
+        {
+          "heading": "Options for Password Recovery Without Email",
+          "level": 3,
+          "line": 194
+        },
+        {
+          "heading": "Recommended Approach",
+          "level": 3,
+          "line": 217
+        },
+        {
+          "heading": "8. Testing Plan",
+          "level": 2,
+          "line": 230
+        },
+        {
+          "heading": "Signup Tests",
+          "level": 3,
+          "line": 232
+        },
+        {
+          "heading": "Signin Tests",
+          "level": 3,
+          "line": 240
+        },
+        {
+          "heading": "Authentication Tests",
+          "level": 3,
+          "line": 247
+        },
+        {
+          "heading": "Password Recovery Tests",
+          "level": 3,
+          "line": 253
+        },
+        {
+          "heading": "Negative Tests",
+          "level": 3,
+          "line": 260
+        },
+        {
+          "heading": "9. Implementation Sequence",
+          "level": 2,
+          "line": 268
+        },
+        {
+          "heading": "Phase 1: Backend Model & Validator Changes",
+          "level": 3,
+          "line": 270
+        },
+        {
+          "heading": "Phase 2: Auth Controller & Signin Changes",
+          "level": 3,
+          "line": 275
+        },
+        {
+          "heading": "Phase 3: Route Changes",
+          "level": 3,
+          "line": 280
+        },
+        {
+          "heading": "Phase 4: Passport JWT Strategy",
+          "level": 3,
+          "line": 286
+        },
+        {
+          "heading": "Phase 5: Frontend Changes",
+          "level": 3,
+          "line": 290
+        },
+        {
+          "heading": "Phase 6: Email Verification Removal",
+          "level": 3,
+          "line": 301
+        },
+        {
+          "heading": "Phase 7: Password Recovery Changes",
+          "level": 3,
+          "line": 306
+        },
+        {
+          "heading": "Phase 8: Full Integration Testing",
+          "level": 3,
+          "line": 313
+        },
+        {
+          "heading": "Phase 9: Documentation & Deployment",
+          "level": 3,
+          "line": 318
+        },
+        {
+          "heading": "Summary of Changes by Category",
+          "level": 2,
+          "line": 325
+        },
+        {
+          "heading": "Removed (Email Verification)",
+          "level": 3,
+          "line": 327
+        },
+        {
+          "heading": "Modified (Username-Based)",
+          "level": 3,
+          "line": 334
+        },
+        {
+          "heading": "Preserved (Security Features)",
+          "level": 3,
+          "line": 342
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 53
+      }
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 236,
+      "nonEmptyLines": 171,
+      "sections": [
+        {
+          "heading": "ConnectAI",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Live Demo",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Preview",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "Sign In",
+          "level": 3,
+          "line": 14
+        },
+        {
+          "heading": "Home Feed",
+          "level": 3,
+          "line": 18
+        },
+        {
+          "heading": "Profile",
+          "level": 3,
+          "line": 22
+        },
+        {
+          "heading": "Features",
+          "level": 2,
+          "line": 26
+        },
+        {
+          "heading": "Recent Engineering Work",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "Username-Based User Discovery",
+          "level": 3,
+          "line": 46
+        },
+        {
+          "heading": "Backend Security Hardening",
+          "level": 3,
+          "line": 57
+        },
+        {
+          "heading": "Deployment",
+          "level": 2,
+          "line": 67
+        },
+        {
+          "heading": "Tech Stack",
+          "level": 2,
+          "line": 80
+        },
+        {
+          "heading": "Frontend",
+          "level": 3,
+          "line": 82
+        },
+        {
+          "heading": "Backend",
+          "level": 3,
+          "line": 89
+        },
+        {
+          "heading": "AI / NLP",
+          "level": 3,
+          "line": 98
+        },
+        {
+          "heading": "Other",
+          "level": 3,
+          "line": 106
+        },
+        {
+          "heading": "Architecture",
+          "level": 2,
+          "line": 112
+        },
+        {
+          "heading": "Running Locally",
+          "level": 2,
+          "line": 133
+        },
+        {
+          "heading": "Prerequisites",
+          "level": 3,
+          "line": 135
+        },
+        {
+          "heading": "1. Clone the Repository",
+          "level": 3,
+          "line": 140
+        },
+        {
+          "heading": "2. Install Frontend Dependencies",
+          "level": 3,
+          "line": 147
+        },
+        {
+          "heading": "3. Install Backend Dependencies",
+          "level": 3,
+          "line": 154
+        },
+        {
+          "heading": "4. Configure Environment Variables",
+          "level": 3,
+          "line": 161
+        },
+        {
+          "heading": "5. Start the Backend",
+          "level": 3,
+          "line": 167
+        },
+        {
+          "heading": "6. Start the Frontend",
+          "level": 3,
+          "line": 176
+        },
+        {
+          "heading": "Project Structure",
+          "level": 2,
+          "line": 191
+        },
+        {
+          "heading": "Development Roadmap",
+          "level": 2,
+          "line": 202
+        },
+        {
+          "heading": "Open Source Attribution",
+          "level": 2,
+          "line": 220
+        },
+        {
+          "heading": "License",
+          "level": 2,
+          "line": 232
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 29
+      }
+    },
+    {
+      "path": "REVISED_IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 548,
+      "nonEmptyLines": 440,
+      "sections": [
+        {
+          "heading": "Revised Implementation Plan: Username-Based Authentication",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Email Schema - Revised Approach",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Current State",
+          "level": 3,
+          "line": 5
+        },
+        {
+          "heading": "Revised Requirement",
+          "level": 3,
+          "line": 9
+        },
+        {
+          "heading": "Migration Strategy",
+          "level": 3,
+          "line": 12
+        },
+        {
+          "heading": "Why This Approach",
+          "level": 3,
+          "line": 21
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 27
+        },
+        {
+          "heading": "2. Email Verification - Revised Approach",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "Critical Constraint",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "Current Behavior",
+          "level": 3,
+          "line": 37
+        },
+        {
+          "heading": "Revised Behavior",
+          "level": 3,
+          "line": 42
+        },
+        {
+          "heading": "Compatibility with Existing Accounts",
+          "level": 3,
+          "line": 51
+        },
+        {
+          "heading": "Signin Flow Adjustment",
+          "level": 3,
+          "line": 56
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 62
+        },
+        {
+          "heading": "3. JWT Architecture - Revised Approach",
+          "level": 2,
+          "line": 67
+        },
+        {
+          "heading": "Current Behavior",
+          "level": 3,
+          "line": 69
+        },
+        {
+          "heading": "Revised Approach",
+          "level": 3,
+          "line": 74
+        },
+        {
+          "heading": "Why User ID is Better",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Implementation",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "Token Payload Comparison",
+          "level": 3,
+          "line": 92
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 105
+        },
+        {
+          "heading": "4. Context-Based Authentication - Revised Approach",
+          "level": 2,
+          "line": 113
+        },
+        {
+          "heading": "Requirement",
+          "level": 3,
+          "line": 115
+        },
+        {
+          "heading": "Current Behavior",
+          "level": 3,
+          "line": 118
+        },
+        {
+          "heading": "Revised Behavior for Accounts Without Email",
+          "level": 3,
+          "line": 124
+        },
+        {
+          "heading": "Recommended Approach",
+          "level": 3,
+          "line": 135
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 142
+        },
+        {
+          "heading": "5. Password Recovery - Revised Approach",
+          "level": 2,
+          "line": 152
+        },
+        {
+          "heading": "Requirement",
+          "level": 3,
+          "line": 154
+        },
+        {
+          "heading": "Current Behavior",
+          "level": 3,
+          "line": 157
+        },
+        {
+          "heading": "Revised Behavior",
+          "level": 3,
+          "line": 161
+        },
+        {
+          "heading": "Limitation for Accounts Without Email",
+          "level": 3,
+          "line": 174
+        },
+        {
+          "heading": "Important Distinction",
+          "level": 3,
+          "line": 181
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 185
+        },
+        {
+          "heading": "6. Signup Fields - Revised Approach",
+          "level": 2,
+          "line": 195
+        },
+        {
+          "heading": "Current Signup Fields",
+          "level": 3,
+          "line": 197
+        },
+        {
+          "heading": "Requirement",
+          "level": 3,
+          "line": 200
+        },
+        {
+          "heading": "Analysis",
+          "level": 3,
+          "line": 203
+        },
+        {
+          "heading": "Options",
+          "level": 3,
+          "line": 208
+        },
+        {
+          "heading": "Recommendation",
+          "level": 3,
+          "line": 225
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 235
+        },
+        {
+          "heading": "7. Username Validation - Revised Approach",
+          "level": 2,
+          "line": 240
+        },
+        {
+          "heading": "Current Validation",
+          "level": 3,
+          "line": 242
+        },
+        {
+          "heading": "Database Indexes",
+          "level": 3,
+          "line": 263
+        },
+        {
+          "heading": "Issues to Address",
+          "level": 3,
+          "line": 267
+        },
+        {
+          "heading": "Migration Considerations",
+          "level": 3,
+          "line": 272
+        },
+        {
+          "heading": "Important: Normalization",
+          "level": 3,
+          "line": 277
+        },
+        {
+          "heading": "Decision Point",
+          "level": 3,
+          "line": 285
+        },
+        {
+          "heading": "8. Existing Users - Revised Approach",
+          "level": 2,
+          "line": 290
+        },
+        {
+          "heading": "How Existing Accounts with Email Work After Changes",
+          "level": 3,
+          "line": 292
+        },
+        {
+          "heading": "Signin",
+          "level": 4,
+          "line": 294
+        },
+        {
+          "heading": "JWT Authentication",
+          "level": 4,
+          "line": 301
+        },
+        {
+          "heading": "Password Reset",
+          "level": 4,
+          "line": 310
+        },
+        {
+          "heading": "Context-Based Authentication",
+          "level": 4,
+          "line": 318
+        },
+        {
+          "heading": "Avatar Uploads",
+          "level": 4,
+          "line": 327
+        },
+        {
+          "heading": "Role Assignment",
+          "level": 4,
+          "line": 331
+        },
+        {
+          "heading": "Backward Compatibility Summary",
+          "level": 3,
+          "line": 336
+        },
+        {
+          "heading": "9. Scope Control - Revised Approach",
+          "level": 2,
+          "line": 349
+        },
+        {
+          "heading": "Files That Must Be Modified (minimum required)",
+          "level": 3,
+          "line": 351
+        },
+        {
+          "heading": "Files That Should NOT Be Modified (preserve existing behavior)",
+          "level": 3,
+          "line": 395
+        },
+        {
+          "heading": "Files Touched But Not Modified (review only)",
+          "level": 3,
+          "line": 405
+        },
+        {
+          "heading": "Dependencies NOT to Change",
+          "level": 3,
+          "line": 409
+        },
+        {
+          "heading": "Behavior NOT to Change (explicitly)",
+          "level": 3,
+          "line": 415
+        },
+        {
+          "heading": "Summary of Decisions Requiring Approval",
+          "level": 2,
+          "line": 427
+        },
+        {
+          "heading": "Revised Implementation Sequence (Updated)",
+          "level": 2,
+          "line": 441
+        },
+        {
+          "heading": "Phase 1: Model & Validator Changes",
+          "level": 3,
+          "line": 443
+        },
+        {
+          "heading": "Phase 2: Auth Controller & Signin",
+          "level": 3,
+          "line": 452
+        },
+        {
+          "heading": "Phase 3: Route Changes",
+          "level": 3,
+          "line": 459
+        },
+        {
+          "heading": "Phase 4: Passport JWT Strategy",
+          "level": 3,
+          "line": 465
+        },
+        {
+          "heading": "Phase 5: Frontend Changes",
+          "level": 3,
+          "line": 472
+        },
+        {
+          "heading": "Phase 6: Email Verification Removal",
+          "level": 3,
+          "line": 486
+        },
+        {
+          "heading": "Phase 7: Password Recovery",
+          "level": 3,
+          "line": 493
+        },
+        {
+          "heading": "Phase 8: Full Integration Testing",
+          "level": 3,
+          "line": 506
+        },
+        {
+          "heading": "Phase 9: Documentation & Deployment",
+          "level": 3,
+          "line": 515
+        },
+        {
+          "heading": "Revised File Change Table",
+          "level": 2,
+          "line": 522
+        },
+        {
+          "heading": "Files NOT Modified (preserve behavior)",
+          "level": 3,
+          "line": 538
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 76
+      }
+    }
+  ]
+}

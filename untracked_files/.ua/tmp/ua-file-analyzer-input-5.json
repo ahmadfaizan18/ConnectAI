@@ -1,0 +1,29 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "server/data/communities.json",
+      "language": "json",
+      "sizeLines": 52,
+      "fileCategory": "config"
+    },
+    {
+      "path": "server/data/community-classifier.csv",
+      "language": "csv",
+      "sizeLines": 17,
+      "fileCategory": "data"
+    },
+    {
+      "path": "server/data/moderationRules.json",
+      "language": "json",
+      "sizeLines": 42,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "server/data/communities.json": [],
+    "server/data/community-classifier.csv": [],
+    "server/data/moderationRules.json": []
+  },
+  "neighborMap": {}
+}

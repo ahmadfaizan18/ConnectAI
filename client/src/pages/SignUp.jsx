@@ -13,7 +13,6 @@ const SignUpNew = () => {
   const [loadingText, setLoadingText] = useState("");
   const [name, setName] = useState("");
   const [username, setUsername] = useState("");
-  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [avatar, setAvatar] = useState(null);
   const [avatarError, setAvatarError] = useState(null);
@@ -31,19 +30,11 @@ const SignUpNew = () => {
     setUsername(e.target.value);
   };
 
-  const handleEmailChange = (e) => {
-    setEmail(e.target.value);
-
-    if (e.target.value.includes("mod.socialecho.com")) {
-      setIsModerator(true);
-    } else {
-      setIsModerator(false);
-    }
-  };
-
   const handlePasswordChange = (e) => {
     setPassword(e.target.value);
   };
+
+  // Email field removed from signup - signup uses username and password only
 
   const handleAvatarChange = (e) => {
     const file = e.target.files[0];
@@ -79,7 +70,6 @@ const SignUpNew = () => {
     const formData = new FormData();
     formData.append("name", name);
     formData.append("username", username);
-    formData.append("email", email);
     formData.append("password", password);
     formData.append("avatar", avatar);
     formData.append("role", "general");
@@ -91,7 +81,7 @@ const SignUpNew = () => {
       );
     }, 5000);
 
-    await dispatch(signUpAction(formData, navigate, isConsentGiven, email));
+    await dispatch(signUpAction(formData, navigate, isConsentGiven));
     setLoading(false);
     setIsConsentGiven(false);
     clearTimeout(timeout);
@@ -142,21 +132,22 @@ const SignUpNew = () => {
                 </button>
               </div>
             ))}
-
           <div className="mt-6 flex items-center justify-center">
             <Link
               to={"/signin"}
-              className="w-1/3 border-b border-ink-200 pb-4 text-center font-medium text-ink-500"
+              className="w-1/3 border-b-2 border-ink-200 pb-4 text-center font-medium text-ink-500"
             >
               Sign In
             </Link>
             <Link
               to={"/signup"}
-              className="text-cente w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
+              className="text-center w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
             >
               Sign Up
             </Link>
           </div>
+
+          {/* Full name (optional) */}
           <div className="relative mt-8 flex items-center">
             <span className="absolute">
               <svg
@@ -182,10 +173,11 @@ const SignUpNew = () => {
               onChange={handleNameChange}
               className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
               placeholder="Full name"
-              required
               autoComplete="off"
             />
           </div>
+
+          {/* Username (required) */}
           <div className="relative mt-4 flex items-center">
             <span className="absolute">
               <svg
@@ -218,6 +210,8 @@ const SignUpNew = () => {
           <p className="mt-2 text-xs text-ink-400">
             3-20 characters: lowercase letters, numbers, and underscores
           </p>
+
+          {/* Profile photo upload (optional) */}
           <label
             htmlFor="avatar"
             className="mx-auto mt-6 flex cursor-pointer items-center rounded-xl border-2 border-dashed border-primary-200 bg-primary-50/40 px-3 py-3 text-center transition hover:border-primary-400"
@@ -258,6 +252,7 @@ const SignUpNew = () => {
             </div>
           )}
 
+          {/* Password (required) */}
           <div className="relative mt-6 flex items-center">
             <span className="absolute">
               <svg
@@ -276,17 +271,19 @@ const SignUpNew = () => {
               </svg>
             </span>
             <input
-              id="email"
-              name="email"
-              value={email}
-              onChange={handleEmailChange}
-              type="email"
+              id="password"
+              name="password"
+              type="password"
+              value={password}
+              onChange={handlePasswordChange}
               className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
-              placeholder="Email address"
+              placeholder="Password"
               required
               autoComplete="off"
             />
           </div>
+
+          {/* Confirm password */}
           <div className="relative mt-4 flex items-center">
             <span className="absolute">
               <svg
@@ -300,62 +297,46 @@ const SignUpNew = () => {
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                 />
               </svg>
             </span>
             <input
-              id="password"
-              name="password"
+              id="confirm-password"
+              name="confirm-password"
               type="password"
               value={password}
-              onChange={handlePasswordChange}
-              className="block w-full rounded-xl border border-ink-200 bg-white px-10 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
-              placeholder="Password"
+              className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
+              placeholder="Confirm Password"
               required
-              autoComplete="new-password"
+              autoComplete="off"
             />
           </div>
-          <div className="mt-6">
-            <button
-              disabled={loading}
-              type="submit"
-              className={`w-full transform rounded-xl bg-ink-900 px-6 py-3 text-sm font-bold tracking-wide text-white transition-colors duration-300 hover:bg-primary-700 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-50 ${
-                loading ? "cursor-not-allowed opacity-50" : ""
-              }`}
+
+          <button
+            type="submit"
+            className="mt-6 w-full rounded-xl bg-primary-600 py-3 px-4 text-white font-bold text-sm hover:bg-primary-700 transition-colors"
+          >
+            Sign Up
+          </button>
+
+          <div className="mt-6 flex items-center justify-center">
+            <Link
+              to={"/signin"}
+              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
             >
-              {loading ? (
-                <ButtonLoadingSpinner loadingText={loadingText} />
-              ) : (
-                <span>Sign Up</span>
-              )}
-            </button>
-
-            <div onClick={() => setIsModalOpen(true)} className="mt-6">
-              {isConsentGiven && !isModerator ? (
-                <p className="mt-2 cursor-pointer rounded-lg border border-green-500 px-4 py-3 text-center text-sm font-semibold text-green-600">
-                  Trusted device protection is enabled
-                </p>
-              ) : (
-                <p className="mt-2 cursor-pointer rounded-lg border px-4 py-3 text-center text-sm font-semibold">
-                  Trusted device protection is disabled
-                </p>
-              )}
-            </div>
-
-            <div>
-              <ContextAuthModal
-                isModalOpen={isModalOpen}
-                setIsModalOpen={setIsModalOpen}
-                setIsConsentGiven={setIsConsentGiven}
-                isModerator={isModerator}
-              />
-            </div>
+              Sign In
+            </Link>
+            <Link
+              to={"/signup"}
+              className="text-center w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
+            >
+              Sign Up
+            </Link>
           </div>
         </form>
       </div>
     </section>
   );
 };
-
 export default SignUpNew;

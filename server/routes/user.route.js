@@ -54,8 +54,7 @@ router.post(
   avatarUpload,
   addUserValidator,
   addUserValidatorHandler,
-  addUser,
-  sendVerificationEmail
+  addUser
 );
 router.post("/refresh-token", refreshToken);
 router.post(
@@ -63,8 +62,7 @@ router.post(
   signUpSignInLimiter,
   requestIp.mw(),
   useragent.express(),
-  signin,
-  sendLoginVerificationEmail
+  signin
 );
 router.post("/forgot-password", signUpSignInLimiter, forgotPassword);
 router.post("/reset-password", signUpSignInLimiter, resetPassword);

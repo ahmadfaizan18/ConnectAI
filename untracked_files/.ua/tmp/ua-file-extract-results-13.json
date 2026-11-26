@@ -1,0 +1,1859 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 16,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 16,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 16,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "server/scripts/add-rules.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 155,
+      "nonEmptyLines": 144,
+      "functions": [
+        {
+          "name": "getCommunityNames",
+          "startLine": 19,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "getModerationRules",
+          "startLine": 29,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "promptCommunityName",
+          "startLine": 38,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "promptConfirmation",
+          "startLine": 64,
+          "endLine": 95,
+          "params": [
+            "communityName",
+            "rules"
+          ]
+        },
+        {
+          "name": "addRulesToCommunity",
+          "startLine": 97,
+          "endLine": 140,
+          "params": [
+            "communityName",
+            "rules"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 142,
+          "endLine": 153,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCommunityNames",
+          "callee": "Community.find",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getCommunityNames",
+          "callee": "communities.map",
+          "lineNumber": 22
+        },
+        {
+          "caller": "getCommunityNames",
+          "callee": "LOG",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getCommunityNames",
+          "callee": "kleur.red().bold",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getCommunityNames",
+          "callee": "kleur.red",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getCommunityNames",
+          "callee": "process.exit",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getModerationRules",
+          "callee": "Rule.find",
+          "lineNumber": 31
+        },
+        {
+          "caller": "getModerationRules",
+          "callee": "LOG",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getModerationRules",
+          "callee": "kleur.red().bold",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getModerationRules",
+          "callee": "kleur.red",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getModerationRules",
+          "callee": "process.exit",
+          "lineNumber": 34
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "getCommunityNames",
+          "lineNumber": 39
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "rl.question",
+          "lineNumber": 41
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur\r\n        .white()\r\n        .bold",
+          "lineNumber": 42
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur\r\n        .white",
+          "lineNumber": 42
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "communityNames.join",
+          "lineNumber": 44
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "communityNames.includes",
+          "lineNumber": 46
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "resolve",
+          "lineNumber": 47
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "LOG",
+          "lineNumber": 49
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur\r\n              .red()\r\n              .bold",
+          "lineNumber": 50
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur\r\n              .red",
+          "lineNumber": 50
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur.yellow().bold",
+          "lineNumber": 54
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "kleur.yellow",
+          "lineNumber": 54
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "communityNames.join",
+          "lineNumber": 54
+        },
+        {
+          "caller": "promptCommunityName",
+          "callee": "promptCommunityName",
+          "lineNumber": 57
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "rules.map",
+          "lineNumber": 65
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "rl.question",
+          "lineNumber": 67
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur\r\n        .yellow()\r\n        .bold",
+          "lineNumber": 68
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur\r\n        .yellow",
+          "lineNumber": 68
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "JSON.stringify",
+          "lineNumber": 71
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "answer.toLowerCase",
+          "lineNumber": 80
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "answer.toLowerCase",
+          "lineNumber": 80
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "resolve",
+          "lineNumber": 81
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "LOG",
+          "lineNumber": 83
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.red().bold",
+          "lineNumber": 84
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.red",
+          "lineNumber": 84
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.blue().bold",
+          "lineNumber": 85
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.blue",
+          "lineNumber": 85
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.red().bold",
+          "lineNumber": 86
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.red",
+          "lineNumber": 86
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.blue().bold",
+          "lineNumber": 87
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "kleur.blue",
+          "lineNumber": 87
+        },
+        {
+          "caller": "promptConfirmation",
+          "callee": "promptConfirmation",
+          "lineNumber": 90
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "Community.find",
+          "lineNumber": 100
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "Community.findByIdAndUpdate",
+          "lineNumber": 103
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 114
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "LOG",
+          "lineNumber": 128
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "kleur\r\n          .green()\r\n          .bold",
+          "lineNumber": 129
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "kleur\r\n          .green",
+          "lineNumber": 129
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "LOG",
+          "lineNumber": 137
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "kleur.red().bold",
+          "lineNumber": 137
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "kleur.red",
+          "lineNumber": 137
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "process.exit",
+          "lineNumber": 138
+        },
+        {
+          "caller": "main",
+          "callee": "promptCommunityName",
+          "lineNumber": 143
+        },
+        {
+          "caller": "main",
+          "callee": "getModerationRules",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "promptConfirmation",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "confirmation.toLowerCase",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "addRulesToCommunity",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "LOG",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "kleur.green().bold",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "kleur.green",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "LOG",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "kleur.yellow().bold",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "kleur.yellow",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "process.exit",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/backfill-media-storage.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 63,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "backfillMediaStorage",
+          "startLine": 24,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "escapeRegex",
+          "startLine": 61,
+          "endLine": 63,
+          "params": [
+            "value"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "escapeRegex",
+          "lineNumber": 27
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "User.updateMany",
+          "lineNumber": 29
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "escapeRegex",
+          "lineNumber": 35
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "Post.updateMany",
+          "lineNumber": 37
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "PendingPost.updateMany",
+          "lineNumber": 41
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "console.log",
+          "lineNumber": 46
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "console.log",
+          "lineNumber": 47
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "console.log",
+          "lineNumber": 48
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "console.log",
+          "lineNumber": 51
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "console.log",
+          "lineNumber": 55
+        },
+        {
+          "caller": "backfillMediaStorage",
+          "callee": "mongoose.connection.close",
+          "lineNumber": 57
+        },
+        {
+          "caller": "escapeRegex",
+          "callee": "value.replace",
+          "lineNumber": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/backfill-usernames.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "sanitizeBase",
+          "startLine": 20,
+          "endLine": 40,
+          "params": [
+            "localPart"
+          ]
+        },
+        {
+          "name": "backfillUsernames",
+          "startLine": 42,
+          "endLine": 89,
+          "params": []
+        },
+        {
+          "name": "assignUniqueUsername",
+          "startLine": 91,
+          "endLine": 115,
+          "params": [
+            "user",
+            "base",
+            "usedUsernames"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sanitizeBase",
+          "callee": "localPart\n    .toLowerCase()\n    .replace(/[^a-z0-9_]/g, \"_\")\n    .replace(/_+/g, \"_\")\n    .replace",
+          "lineNumber": 21
+        },
+        {
+          "caller": "sanitizeBase",
+          "callee": "localPart\n    .toLowerCase()\n    .replace(/[^a-z0-9_]/g, \"_\")\n    .replace",
+          "lineNumber": 21
+        },
+        {
+          "caller": "sanitizeBase",
+          "callee": "localPart\n    .toLowerCase()\n    .replace",
+          "lineNumber": 21
+        },
+        {
+          "caller": "sanitizeBase",
+          "callee": "localPart\n    .toLowerCase",
+          "lineNumber": 21
+        },
+        {
+          "caller": "sanitizeBase",
+          "callee": "base.padEnd",
+          "lineNumber": 32
+        },
+        {
+          "caller": "sanitizeBase",
+          "callee": "base.slice",
+          "lineNumber": 36
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "User.find({\n      username: { $exists: true, $ne: null },\n    }).distinct",
+          "lineNumber": 44
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "User.find",
+          "lineNumber": 44
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "existingUsernames.filter",
+          "lineNumber": 48
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "User.find({\n      $or: [\n        { username: { $exists: false } },\n        { username: null },\n        { username: \"\" },\n      ],\n    }).sort",
+          "lineNumber": 50
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "User.find",
+          "lineNumber": 50
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "email.split",
+          "lineNumber": 69
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "sanitizeBase",
+          "lineNumber": 70
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "assignUniqueUsername",
+          "lineNumber": 71
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "console.log",
+          "lineNumber": 75
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "console.log",
+          "lineNumber": 81
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "console.log",
+          "lineNumber": 85
+        },
+        {
+          "caller": "backfillUsernames",
+          "callee": "mongoose.connection.close",
+          "lineNumber": 87
+        },
+        {
+          "caller": "assignUniqueUsername",
+          "callee": "usedUsernames.has",
+          "lineNumber": 96
+        },
+        {
+          "caller": "assignUniqueUsername",
+          "callee": "User.updateOne",
+          "lineNumber": 98
+        },
+        {
+          "caller": "assignUniqueUsername",
+          "callee": "usedUsernames.add",
+          "lineNumber": 102
+        },
+        {
+          "caller": "assignUniqueUsername",
+          "callee": "error.message.includes",
+          "lineNumber": 105
+        },
+        {
+          "caller": "assignUniqueUsername",
+          "callee": "base.slice",
+          "lineNumber": 112
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/create-admin.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "createAdmin",
+          "startLine": 19,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createAdmin",
+          "callee": "prompt",
+          "lineNumber": 27
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "admin.save",
+          "lineNumber": 33
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "console.log",
+          "lineNumber": 34
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "error.message.includes",
+          "lineNumber": 36
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "console.log",
+          "lineNumber": 37
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "console.log",
+          "lineNumber": 38
+        },
+        {
+          "caller": "createAdmin",
+          "callee": "mongoose.connection.close",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/scripts/remove-moderator.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 132,
+      "nonEmptyLines": 116,
+      "functions": [
+        {
+          "name": "start",
+          "startLine": 30,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "promptUserInput",
+          "startLine": 93,
+          "endLine": 115,
+          "params": [
+            "promptText",
+            "options"
+          ]
+        },
+        {
+          "name": "promptUserChoice",
+          "startLine": 117,
+          "endLine": 132,
+          "params": [
+            "prompt",
+            "choices"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "start",
+          "callee": "Community.find",
+          "lineNumber": 32
+        },
+        {
+          "caller": "start",
+          "callee": "communities.map",
+          "lineNumber": 33
+        },
+        {
+          "caller": "start",
+          "callee": "promptUserInput",
+          "lineNumber": 35
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .yellow()\r\n        .bold",
+          "lineNumber": 36
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .yellow",
+          "lineNumber": 36
+        },
+        {
+          "caller": "start",
+          "callee": "Community.findOne",
+          "lineNumber": 43
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 46
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 46
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 46
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 47
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 51
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 51
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 51
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 52
+        },
+        {
+          "caller": "start",
+          "callee": "User.find",
+          "lineNumber": 55
+        },
+        {
+          "caller": "start",
+          "callee": "promptUserChoice",
+          "lineNumber": 60
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .white()\r\n        .bold",
+          "lineNumber": 61
+        },
+        {
+          "caller": "start",
+          "callee": "kleur\r\n        .white",
+          "lineNumber": 61
+        },
+        {
+          "caller": "start",
+          "callee": "moderators.map",
+          "lineNumber": 64
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 70
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 70
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 70
+        },
+        {
+          "caller": "start",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 74
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 84
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.green().bold",
+          "lineNumber": 84
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.green",
+          "lineNumber": 84
+        },
+        {
+          "caller": "start",
+          "callee": "rl.close",
+          "lineNumber": 85
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 86
+        },
+        {
+          "caller": "start",
+          "callee": "LOG",
+          "lineNumber": 88
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red().bold",
+          "lineNumber": 88
+        },
+        {
+          "caller": "start",
+          "callee": "kleur.red",
+          "lineNumber": 88
+        },
+        {
+          "caller": "start",
+          "callee": "process.exit",
+          "lineNumber": 89
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "LOG",
+          "lineNumber": 96
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.yellow().bold",
+          "lineNumber": 96
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.yellow",
+          "lineNumber": 96
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "options.forEach",
+          "lineNumber": 97
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "LOG",
+          "lineNumber": 98
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.yellow().bold",
+          "lineNumber": 98
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.yellow",
+          "lineNumber": 98
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "rl.question",
+          "lineNumber": 101
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "parseInt",
+          "lineNumber": 103
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "isNaN",
+          "lineNumber": 104
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "LOG",
+          "lineNumber": 105
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.red().bold",
+          "lineNumber": 105
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "kleur.red",
+          "lineNumber": 105
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "promptUserInput(promptText, options).then",
+          "lineNumber": 106
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "promptUserInput",
+          "lineNumber": 106
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "resolve",
+          "lineNumber": 108
+        },
+        {
+          "caller": "promptUserInput",
+          "callee": "resolve",
+          "lineNumber": 111
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "rl.question",
+          "lineNumber": 119
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "choices.join",
+          "lineNumber": 119
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "parseInt",
+          "lineNumber": 120
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "isNaN",
+          "lineNumber": 122
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "reject",
+          "lineNumber": 126
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "resolve",
+          "lineNumber": 128
+        },
+        {
+          "caller": "promptUserChoice",
+          "callee": "choices[choiceIndex].split",
+          "lineNumber": 128
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/services/analyzeContent.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 88,
+      "functions": [
+        {
+          "name": "analyzeTextWithPerspectiveAPI",
+          "startLine": 5,
+          "endLine": 62,
+          "params": [
+            "content",
+            "API_KEY",
+            "DISCOVERY_URL",
+            "timeout"
+          ]
+        },
+        {
+          "name": "analyzeContent",
+          "startLine": 64,
+          "endLine": 101,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "analyzeTextWithPerspectiveAPI",
+          "callee": "google.discoverAPI",
+          "lineNumber": 18
+        },
+        {
+          "caller": "analyzeTextWithPerspectiveAPI",
+          "callee": "client.comments.analyze",
+          "lineNumber": 36
+        },
+        {
+          "caller": "analyzeTextWithPerspectiveAPI",
+          "callee": "setTimeout",
+          "lineNumber": 42
+        },
+        {
+          "caller": "analyzeTextWithPerspectiveAPI",
+          "callee": "reject",
+          "lineNumber": 43
+        },
+        {
+          "caller": "analyzeTextWithPerspectiveAPI",
+          "callee": "Promise.race",
+          "lineNumber": 47
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "Config.findOne",
+          "lineNumber": 71
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "next",
+          "lineNumber": 78
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "analyzeTextWithPerspectiveAPI",
+          "lineNumber": 83
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "Object.keys",
+          "lineNumber": 90
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "res.status(403).json",
+          "lineNumber": 92
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "res.status",
+          "lineNumber": 92
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "next",
+          "lineNumber": 94
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "saveLogInfo",
+          "lineNumber": 98
+        },
+        {
+          "caller": "analyzeContent",
+          "callee": "next",
+          "lineNumber": 99
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/services/apiServices.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 182,
+      "nonEmptyLines": 157,
+      "functions": [
+        {
+          "name": "getCategoriesFromTextRazor",
+          "startLine": 3,
+          "endLine": 56,
+          "params": [
+            "content",
+            "timeout"
+          ]
+        },
+        {
+          "name": "getCategoriesFromClassifierAPI",
+          "startLine": 58,
+          "endLine": 107,
+          "params": [
+            "content",
+            "timeout"
+          ]
+        },
+        {
+          "name": "getCategoriesFromInterfaceAPI",
+          "startLine": 109,
+          "endLine": 176,
+          "params": [
+            "content",
+            "timeout"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "axios.CancelToken.source",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "setTimeout",
+          "lineNumber": 14
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "source.cancel",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "axios.post",
+          "lineNumber": 19
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "response.data.response.categories.forEach",
+          "lineNumber": 39
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "axios.isCancel",
+          "lineNumber": 46
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "console.log",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getCategoriesFromTextRazor",
+          "callee": "clearTimeout",
+          "lineNumber": 54
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "axios.CancelToken.source",
+          "lineNumber": 68
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "setTimeout",
+          "lineNumber": 69
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "source.cancel",
+          "lineNumber": 70
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "axios.post",
+          "lineNumber": 74
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "response.data.response.categories.forEach",
+          "lineNumber": 88
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "axios.isCancel",
+          "lineNumber": 97
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "console.log",
+          "lineNumber": 98
+        },
+        {
+          "caller": "getCategoriesFromClassifierAPI",
+          "callee": "clearTimeout",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "axios.CancelToken.source",
+          "lineNumber": 134
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "setTimeout",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "source.cancel",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "axios.post",
+          "lineNumber": 140
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "labels.forEach",
+          "lineNumber": 157
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "axios.isCancel",
+          "lineNumber": 166
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "console.log",
+          "lineNumber": 167
+        },
+        {
+          "caller": "getCategoriesFromInterfaceAPI",
+          "callee": "clearTimeout",
+          "lineNumber": 174
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/services/categoryFilterService.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "createCategoryFilterService",
+          "startLine": 31,
+          "endLine": 42,
+          "params": [
+            "servicePreference"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CategoryFilterService",
+          "startLine": 7,
+          "endLine": 11,
+          "methods": [
+            "getCategories"
+          ],
+          "properties": []
+        },
+        {
+          "name": "TextRazorService",
+          "startLine": 13,
+          "endLine": 17,
+          "methods": [
+            "getCategories"
+          ],
+          "properties": []
+        },
+        {
+          "name": "InterfaceAPIService",
+          "startLine": 19,
+          "endLine": 23,
+          "methods": [
+            "getCategories"
+          ],
+          "properties": []
+        },
+        {
+          "name": "ClassifierAPIService",
+          "startLine": 25,
+          "endLine": 29,
+          "methods": [
+            "getCategories"
+          ],
+          "properties": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCategories",
+          "callee": "getCategoriesFromTextRazor",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getCategories",
+          "callee": "getCategoriesFromInterfaceAPI",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getCategories",
+          "callee": "getCategoriesFromClassifierAPI",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 4
+      }
+    },
+    {
+      "path": "server/services/manageClassifier.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 54,
+      "classes": [
+        {
+          "name": "TextRazorClassifierManager",
+          "startLine": 3,
+          "endLine": 58,
+          "methods": [
+            "constructor",
+            "create",
+            "get",
+            "delete",
+            "handleResponse",
+            "handleError"
+          ],
+          "properties": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "constructor",
+          "callee": "fs.readFileSync",
+          "lineNumber": 6
+        },
+        {
+          "caller": "create",
+          "callee": "axios\r\n      .put(`${this.url}/categories/${this.classifierId}`, this.classifierData, {\r\n        headers: {\r\n          \"X-TextRazor-Key\": this.apiKey,\r\n          \"Content-Type\": \"application/csv\",\r\n        },\r\n      })\r\n      .then(this.handleResponse)\r\n      .catch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "create",
+          "callee": "axios\r\n      .put(`${this.url}/categories/${this.classifierId}`, this.classifierData, {\r\n        headers: {\r\n          \"X-TextRazor-Key\": this.apiKey,\r\n          \"Content-Type\": \"application/csv\",\r\n        },\r\n      })\r\n      .then",
+          "lineNumber": 15
+        },
+        {
+          "caller": "create",
+          "callee": "axios\r\n      .put",
+          "lineNumber": 15
+        },
+        {
+          "caller": "get",
+          "callee": "axios\r\n      .get(\r\n        `${this.url}/categories/${this.classifierId}/_all?limit=20&offset=0`,\r\n        {\r\n          headers: {\r\n            \"X-TextRazor-Key\": this.apiKey,\r\n          },\r\n        }\r\n      )\r\n      .then(this.handleResponse)\r\n      .catch",
+          "lineNumber": 27
+        },
+        {
+          "caller": "get",
+          "callee": "axios\r\n      .get(\r\n        `${this.url}/categories/${this.classifierId}/_all?limit=20&offset=0`,\r\n        {\r\n          headers: {\r\n            \"X-TextRazor-Key\": this.apiKey,\r\n          },\r\n        }\r\n      )\r\n      .then",
+          "lineNumber": 27
+        },
+        {
+          "caller": "get",
+          "callee": "axios\r\n      .get",
+          "lineNumber": 27
+        },
+        {
+          "caller": "delete",
+          "callee": "axios\r\n      .delete(`${this.url}/categories/${this.classifierId}`, {\r\n        headers: {\r\n          \"X-TextRazor-Key\": this.apiKey,\r\n        },\r\n      })\r\n      .then(this.handleResponse)\r\n      .catch",
+          "lineNumber": 41
+        },
+        {
+          "caller": "delete",
+          "callee": "axios\r\n      .delete(`${this.url}/categories/${this.classifierId}`, {\r\n        headers: {\r\n          \"X-TextRazor-Key\": this.apiKey,\r\n        },\r\n      })\r\n      .then",
+          "lineNumber": 41
+        },
+        {
+          "caller": "delete",
+          "callee": "axios\r\n      .delete",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleResponse",
+          "callee": "console.log",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleResponse",
+          "callee": "JSON.stringify",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleError",
+          "callee": "console.error",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "server/services/processPost.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "processPost",
+          "startLine": 8,
+          "endLine": 49,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        },
+        {
+          "name": "getSystemPreferences",
+          "startLine": 51,
+          "endLine": 77,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "processPost",
+          "callee": "getSystemPreferences",
+          "lineNumber": 10
+        },
+        {
+          "caller": "processPost",
+          "callee": "next",
+          "lineNumber": 15
+        },
+        {
+          "caller": "processPost",
+          "callee": "createCategoryFilterService",
+          "lineNumber": 18
+        },
+        {
+          "caller": "processPost",
+          "callee": "categoryFilterService.getCategories",
+          "lineNumber": 20
+        },
+        {
+          "caller": "processPost",
+          "callee": "Object.keys",
+          "lineNumber": 25
+        },
+        {
+          "caller": "processPost",
+          "callee": "Object.keys",
+          "lineNumber": 26
+        },
+        {
+          "caller": "processPost",
+          "callee": "res.status(403).json",
+          "lineNumber": 35
+        },
+        {
+          "caller": "processPost",
+          "callee": "res.status",
+          "lineNumber": 35
+        },
+        {
+          "caller": "processPost",
+          "callee": "next",
+          "lineNumber": 38
+        },
+        {
+          "caller": "processPost",
+          "callee": "next",
+          "lineNumber": 42
+        },
+        {
+          "caller": "processPost",
+          "callee": "saveLogInfo",
+          "lineNumber": 46
+        },
+        {
+          "caller": "processPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 47
+        },
+        {
+          "caller": "processPost",
+          "callee": "res.status",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getSystemPreferences",
+          "callee": "Config.findOne",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/confirmationToken.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 7,
+      "functions": [
+        {
+          "name": "generateConfirmationToken",
+          "startLine": 3,
+          "endLine": 7,
+          "params": [
+            "userId"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "generateConfirmationToken",
+          "callee": "Date.now().toString",
+          "lineNumber": 4
+        },
+        {
+          "caller": "generateConfirmationToken",
+          "callee": "Date.now",
+          "lineNumber": 4
+        },
+        {
+          "caller": "generateConfirmationToken",
+          "callee": "crypto.createHash(\"sha256\").update(tokenData).digest",
+          "lineNumber": 6
+        },
+        {
+          "caller": "generateConfirmationToken",
+          "callee": "crypto.createHash(\"sha256\").update",
+          "lineNumber": 6
+        },
+        {
+          "caller": "generateConfirmationToken",
+          "callee": "crypto.createHash",
+          "lineNumber": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/contextData.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "getCurrentContextData",
+          "startLine": 2,
+          "endLine": 30,
+          "params": [
+            "req"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCurrentContextData",
+          "callee": "geoip.lookup",
+          "lineNumber": 4
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "location.country.toString",
+          "lineNumber": 5
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "location.city.toString",
+          "lineNumber": 6
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.platform.toString",
+          "lineNumber": 11
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.os.toString",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.device.toString",
+          "lineNumber": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/email.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 22,
+      "functions": [
+        {
+          "name": "sendEmail",
+          "startLine": 7,
+          "endLine": 26,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sendEmail",
+          "callee": "resend.emails.send",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/emailTemplates.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "verifyEmailHTML",
+          "startLine": 1,
+          "endLine": 16,
+          "params": [
+            "name",
+            "verificationLink",
+            "verificationCode"
+          ]
+        },
+        {
+          "name": "verifyLoginHTML",
+          "startLine": 18,
+          "endLine": 48,
+          "params": [
+            "name",
+            "verificationLink",
+            "blockLink",
+            "currentContextData"
+          ]
+        },
+        {
+          "name": "resetPasswordHTML",
+          "startLine": 50,
+          "endLine": 62,
+          "params": [
+            "name",
+            "resetLink"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/encryption.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "encryptData",
+          "startLine": 7,
+          "endLine": 11,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "decryptData",
+          "startLine": 13,
+          "endLine": 17,
+          "params": [
+            "encryptedData"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "encryptData",
+          "callee": "CryptoJS.AES.encrypt(data, key, {\r\n    iv: iv,\r\n  }).toString",
+          "lineNumber": 8
+        },
+        {
+          "caller": "encryptData",
+          "callee": "CryptoJS.AES.encrypt",
+          "lineNumber": 8
+        },
+        {
+          "caller": "decryptData",
+          "callee": "CryptoJS.AES.decrypt(encryptedData, key, {\r\n    iv: iv,\r\n  }).toString",
+          "lineNumber": 14
+        },
+        {
+          "caller": "decryptData",
+          "callee": "CryptoJS.AES.decrypt",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/utils/timeConverter.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "formatCreatedAt",
+          "startLine": 9,
+          "endLine": 36,
+          "params": [
+            "createdAt"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatCreatedAt",
+          "callee": "date.toLocaleDateString",
+          "lineNumber": 12
+        },
+        {
+          "caller": "formatCreatedAt",
+          "callee": "date.getDate",
+          "lineNumber": 13
+        },
+        {
+          "caller": "formatCreatedAt",
+          "callee": "date.toLocaleTimeString",
+          "lineNumber": 24
+        },
+        {
+          "caller": "formatCreatedAt",
+          "callee": "dateString.split",
+          "lineNumber": 29
+        },
+        {
+          "caller": "formatCreatedAt",
+          "callee": "date.getFullYear",
+          "lineNumber": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "client/src/components/form/PostForm.jsx",
+      "language": "javascript",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/home/MainSection.jsx",
+      "language": "javascript",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "language": "javascript",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/loader/CommonLoading.jsx",
+      "language": "javascript",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/loader/FallbackLoading.jsx",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/BanUserModal.jsx",
+      "language": "javascript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/ContextAuthModal.jsx",
+      "language": "javascript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/DeleteModal.jsx",
+      "language": "javascript",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "language": "javascript",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/InappropriatePostModal.jsx",
+      "language": "javascript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/JoinModal.jsx",
+      "language": "javascript",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/LeaveModal.jsx",
+      "language": "javascript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/ProfileUpdateModal.jsx",
+      "language": "javascript",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/ReportPostModal.jsx",
+      "language": "javascript",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/TopicConflictModal.jsx",
+      "language": "javascript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/modals/UnbanUserModal.jsx",
+      "language": "javascript",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/BannerMembersList.jsx",
+      "language": "javascript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/MainSection.jsx",
+      "language": "javascript",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/MembersList.jsx",
+      "language": "javascript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/ModeratorProfile.jsx",
+      "language": "javascript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/ModeratorsList.jsx",
+      "language": "javascript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/ReportedPost.jsx",
+      "language": "javascript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/ReportedPosts.jsx",
+      "language": "javascript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/Rightbar.jsx",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/moderator/ViewReportedPost.jsx",
+      "language": "javascript",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "client/src/components/form/PostForm.jsx": [],
+    "client/src/components/home/MainSection.jsx": [],
+    "client/src/components/loader/ButtonLoadingSpinner.jsx": [],
+    "client/src/components/loader/CommonLoading.jsx": [],
+    "client/src/components/loader/FallbackLoading.jsx": [],
+    "client/src/components/modals/BanUserModal.jsx": [],
+    "client/src/components/modals/ContextAuthModal.jsx": [],
+    "client/src/components/modals/DeleteModal.jsx": [],
+    "client/src/components/modals/EligibilityDetectionFailModal.jsx": [],
+    "client/src/components/modals/InappropriatePostModal.jsx": [],
+    "client/src/components/modals/JoinModal.jsx": [],
+    "client/src/components/modals/LeaveModal.jsx": [],
+    "client/src/components/modals/ProfileUpdateModal.jsx": [],
+    "client/src/components/modals/ReportPostModal.jsx": [],
+    "client/src/components/modals/TopicConflictModal.jsx": [],
+    "client/src/components/modals/UnbanUserModal.jsx": [],
+    "client/src/components/moderator/BannerMembersList.jsx": [],
+    "client/src/components/moderator/MainSection.jsx": [],
+    "client/src/components/moderator/MembersList.jsx": [],
+    "client/src/components/moderator/ModeratorProfile.jsx": [],
+    "client/src/components/moderator/ModeratorsList.jsx": [],
+    "client/src/components/moderator/ReportedPost.jsx": [],
+    "client/src/components/moderator/ReportedPosts.jsx": [],
+    "client/src/components/moderator/Rightbar.jsx": [],
+    "client/src/components/moderator/ViewReportedPost.jsx": []
+  },
+  "neighborMap": {}
+}

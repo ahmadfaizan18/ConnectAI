@@ -1,0 +1,36 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "sizeLines": 349,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 236,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "REVISED_IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "sizeLines": 547,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "output.txt",
+      "language": "txt",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "IMPLEMENTATION_PLAN.md": [],
+    "README.md": [],
+    "REVISED_IMPLEMENTATION_PLAN.md": [],
+    "output.txt": []
+  },
+  "neighborMap": {}
+}

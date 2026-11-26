@@ -11,18 +11,21 @@ import ConnectAILogo from "../components/brand/ConnectAILogo";
 const SignIn = () => {
   const [loading, setLoading] = useState(false);
   const [loadingText, setLoadingText] = useState("");
-  const [email, setEmail] = useState("");
+  const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
 
   const dispatch = useDispatch();
   const navigate = useNavigate();
+
+  const signUpError = useSelector((state) => state.auth?.signUpError);
+  const signInError = useSelector((state) => state.auth?.signInError);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
     setLoading(true);
     setLoadingText("Signing in...");
     const formData = new FormData();
-    formData.append("email", email);
+    formData.append("username", username);
     formData.append("password", password);
     const timeout = setTimeout(() => {
       setLoadingText(
@@ -33,9 +36,6 @@ const SignIn = () => {
     setLoading(false);
     clearTimeout(timeout);
   };
-
-  const signInError = useSelector((state) => state.auth?.signInError);
-  const successMessage = useSelector((state) => state.auth?.successMessage);
 
   const handleClearMessage = () => {
     dispatch(clearMessage());
@@ -54,67 +54,45 @@ const SignIn = () => {
             stage for smarter discovery, safer communities, and AI-assisted
             collaboration.
           </p>
-          <div className="mt-8 grid max-w-lg grid-cols-3 gap-3">
-            {["Communities", "Profiles", "Moderation"].map((item) => (
-              <div
-                key={item}
-                className="rounded-2xl border border-white/70 bg-white/80 px-4 py-3 text-sm font-bold text-ink-700 shadow-soft"
-              >
-                {item}
-              </div>
-            ))}
-          </div>
         </div>
 
-        <form className="mx-auto w-full max-w-md rounded-3xl border border-white/70 bg-white/90 p-8 shadow-soft backdrop-blur">
+        <form
+          className="mx-auto w-full max-w-md rounded-3xl border border-white/70 bg-white/90 p-8 shadow-soft backdrop-blur"
+          onSubmit={handleSubmit}
+        >
           <div className="mx-auto flex justify-center">
             <ConnectAILogo />
           </div>
           <p className="mt-6 text-center text-sm font-medium text-ink-500">
             Sign in to your ConnectAI workspace.
           </p>
-          {signInError && (
-            <div
-              className="mt-6 flex items-center justify-between rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-red-700"
-              role="alert"
-            >
-              <div>
-                <span className="block sm:inline">{signInError}</span>
-              </div>
-              <button
-                className="font-bold text-red-700"
-                onClick={handleClearMessage}
+          {signInError &&
+            Array.isArray(signInError) &&
+            signInError.map((err, i) => (
+              <div
+                className="mt-6 flex items-center rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-red-700"
+                role="alert"
+                key={i}
               >
-                <RxCross1 className="h-3 w-3" />
-              </button>
-            </div>
-          )}
-          {successMessage && (
-            <div
-              className="mt-6 flex items-center justify-between rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-emerald-700"
-              role="alert"
-            >
-              <div>
-                <span className="block sm:inline">{successMessage}</span>
+                <span className="ml-2 block sm:inline">{err}</span>
+                <button
+                  className="ml-auto font-bold text-red-700"
+                  onClick={handleClearMessage}
+                >
+                  <RxCross1 className="h-3 w-3" />
+                </button>
               </div>
-              <button
-                className="font-bold text-green-700"
-                onClick={handleClearMessage}
-              >
-                <RxCross1 className="h-3 w-3" />
-              </button>
-            </div>
-          )}
+            ))}
           <div className="mt-6 flex items-center justify-center">
             <Link
               to={"/signin"}
-              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-bold text-ink-900"
+              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-medium text-ink-500"
             >
               Sign In
             </Link>
             <Link
-              to={"/signup"}
-              className="w-1/3 border-b border-ink-200 pb-4 text-center font-medium text-ink-500"
+              to="/signup"
+              className="w-1/3 border-b-2 border-primary-500 pb-4 text-center font-medium text-ink-500"
             >
               Sign Up
             </Link>
@@ -138,17 +116,21 @@ const SignIn = () => {
               </svg>
             </span>
             <input
-              id="email"
-              name="email"
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              id="username"
+              name="username"
+              type="text"
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
               className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
-              placeholder="Email address"
+              placeholder="Username"
               required
               autoComplete="off"
             />
           </div>
+          <p className="mt-2 text-xs text-ink-400">
+            3-20 characters: lowercase letters, numbers, and underscores
+          </p>
+
           <div className="relative mt-4 flex items-center">
             <span className="absolute">
               <svg
@@ -162,7 +144,7 @@ const SignIn = () => {
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                 />
               </svg>
             </span>
@@ -172,12 +154,13 @@ const SignIn = () => {
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="block w-full rounded-xl border border-ink-200 bg-white px-10 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
+              className="block w-full rounded-xl border border-ink-200 bg-white px-11 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
               placeholder="Password"
               required
               autoComplete="off"
             />
           </div>
+
           <div className="mt-6">
             <button
               disabled={loading}
@@ -193,6 +176,7 @@ const SignIn = () => {
               )}
             </button>
           </div>
+
           <div className="mt-4 text-center">
             <Link
               to="/forgot-password"
@@ -202,27 +186,8 @@ const SignIn = () => {
             </Link>
           </div>
         </form>
-        <span className="flex items-center justify-center py-4 text-sm text-ink-600 lg:col-start-2">
-          <a
-            href="https://github.com/nz-m/SocialEcho"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center hover:text-primary-600"
-          >
-            <AiFillGithub className="mr-2 h-5 w-5" />
-            <span>Original project</span>
-          </a>
-          <Link
-            to="/admin"
-            className="ml-8 flex items-center hover:text-primary-600"
-          >
-            <MdOutlineAdminPanelSettings className="mr-2 h-5 w-5" />
-            <span>Admin</span>
-          </Link>
-        </span>
       </div>
     </section>
   );
 };
-
 export default SignIn;

@@ -1,0 +1,24 @@
+{
+  "totalNodes": 500,
+  "totalEdges": 296,
+  "nodeTypeBreakdown": {
+    "service": 1,
+    "function": 293,
+    "file": 188,
+    "class": 2,
+    "document": 7,
+    "config": 8,
+    "table": 1
+  },
+  "edgeTypeBreakdown": {
+    "imports": 1,
+    "contains": 295
+  },
+  "potentialIssues": [
+    {
+      "type": "self_referencing_edges",
+      "message": "1 self-referencing edges found"
+    }
+  ],
+  "danglingEdgeCount": 0
+}

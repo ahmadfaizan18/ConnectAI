@@ -1,0 +1,2195 @@
+{
+  "nodes": [
+    {
+      "id": "file:client/src/routes.js",
+      "type": "file",
+      "name": "routes.js",
+      "filePath": "client/src/routes.js",
+      "summary": "Source code file client/src/routes.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/utils/authUtils.js:isValidToken",
+      "type": "function",
+      "name": "isValidToken",
+      "filePath": "client/src/utils/authUtils.js",
+      "lineRange": [
+        6,
+        21
+      ],
+      "summary": "Function isValidToken",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/utils/authUtils.js",
+      "type": "file",
+      "name": "authUtils.js",
+      "filePath": "client/src/utils/authUtils.js",
+      "summary": "Source code file client/src/utils/authUtils.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/utils/docTitle.js:getTitleFromRoute",
+      "type": "function",
+      "name": "getTitleFromRoute",
+      "filePath": "client/src/utils/docTitle.js",
+      "lineRange": [
+        23,
+        42
+      ],
+      "summary": "Function getTitleFromRoute",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/utils/docTitle.js",
+      "type": "file",
+      "name": "docTitle.js",
+      "filePath": "client/src/utils/docTitle.js",
+      "summary": "Source code file client/src/utils/docTitle.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/tailwind.config.js",
+      "type": "file",
+      "name": "tailwind.config.js",
+      "filePath": "client/tailwind.config.js",
+      "summary": "Source code file client/tailwind.config.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/app.js",
+      "type": "file",
+      "name": "app.js",
+      "filePath": "server/app.js",
+      "summary": "Source code file server/app.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/config/cloudinary.js:uploadFromBuffer",
+      "type": "function",
+      "name": "uploadFromBuffer",
+      "filePath": "server/config/cloudinary.js",
+      "lineRange": [
+        10,
+        26
+      ],
+      "summary": "Function uploadFromBuffer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/config/cloudinary.js:deleteByPublicId",
+      "type": "function",
+      "name": "deleteByPublicId",
+      "filePath": "server/config/cloudinary.js",
+      "lineRange": [
+        28,
+        37
+      ],
+      "summary": "Function deleteByPublicId",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/config/cloudinary.js",
+      "type": "file",
+      "name": "cloudinary.js",
+      "filePath": "server/config/cloudinary.js",
+      "summary": "Source code file server/config/cloudinary.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:server/config/database.js:Database",
+      "type": "class",
+      "name": "Database",
+      "filePath": "server/config/database.js",
+      "lineRange": [
+        3,
+        30
+      ],
+      "summary": "Class Database",
+      "tags": [
+        "component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/config/database.js:Database.constructor",
+      "type": "function",
+      "name": "constructor",
+      "filePath": "server/config/database.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method constructor",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/config/database.js:Database.connect",
+      "type": "function",
+      "name": "connect",
+      "filePath": "server/config/database.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method connect",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/config/database.js:Database.disconnect",
+      "type": "function",
+      "name": "disconnect",
+      "filePath": "server/config/database.js",
+      "lineRange": [
+        0,
+        0
+      ],
+      "summary": "Method disconnect",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/config/database.js",
+      "type": "file",
+      "name": "database.js",
+      "filePath": "server/config/database.js",
+      "summary": "Source code file server/config/database.js",
+      "tags": [
+        "component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/config/passport.js",
+      "type": "file",
+      "name": "passport.js",
+      "filePath": "server/config/passport.js",
+      "summary": "Source code file server/config/passport.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:retrieveLogInfo",
+      "type": "function",
+      "name": "retrieveLogInfo",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        15,
+        76
+      ],
+      "summary": "Function retrieveLogInfo",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:signin",
+      "type": "function",
+      "name": "signin",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        93,
+        145
+      ],
+      "summary": "Function signin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:retrieveServicePreference",
+      "type": "function",
+      "name": "retrieveServicePreference",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        150,
+        164
+      ],
+      "summary": "Function retrieveServicePreference",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:updateServicePreference",
+      "type": "function",
+      "name": "updateServicePreference",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        169,
+        191
+      ],
+      "summary": "Function updateServicePreference",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:getCommunity",
+      "type": "function",
+      "name": "getCommunity",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        202,
+        225
+      ],
+      "summary": "Function getCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:getModerators",
+      "type": "function",
+      "name": "getModerators",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        227,
+        236
+      ],
+      "summary": "Function getModerators",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:addModerator",
+      "type": "function",
+      "name": "addModerator",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        237,
+        258
+      ],
+      "summary": "Function addModerator",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/admin.controller.js:removeModerator",
+      "type": "function",
+      "name": "removeModerator",
+      "filePath": "server/controllers/admin.controller.js",
+      "lineRange": [
+        260,
+        286
+      ],
+      "summary": "Function removeModerator",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/admin.controller.js",
+      "type": "file",
+      "name": "admin.controller.js",
+      "filePath": "server/controllers/admin.controller.js",
+      "summary": "Source code file server/controllers/admin.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getCurrentContextData",
+      "type": "function",
+      "name": "getCurrentContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        15,
+        53
+      ],
+      "summary": "Function getCurrentContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getOldSuspiciousContextData",
+      "type": "function",
+      "name": "getOldSuspiciousContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        70,
+        81
+      ],
+      "summary": "Function getOldSuspiciousContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:addNewSuspiciousLogin",
+      "type": "function",
+      "name": "addNewSuspiciousLogin",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        83,
+        98
+      ],
+      "summary": "Function addNewSuspiciousLogin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:verifyContextData",
+      "type": "function",
+      "name": "verifyContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        100,
+        272
+      ],
+      "summary": "Function verifyContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:addContextData",
+      "type": "function",
+      "name": "addContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        274,
+        327
+      ],
+      "summary": "Function addContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getAuthContextData",
+      "type": "function",
+      "name": "getAuthContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        332,
+        358
+      ],
+      "summary": "Function getAuthContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getTrustedAuthContextData",
+      "type": "function",
+      "name": "getTrustedAuthContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        363,
+        392
+      ],
+      "summary": "Function getTrustedAuthContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getBlockedAuthContextData",
+      "type": "function",
+      "name": "getBlockedAuthContextData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        397,
+        426
+      ],
+      "summary": "Function getBlockedAuthContextData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:getUserPreferences",
+      "type": "function",
+      "name": "getUserPreferences",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        431,
+        445
+      ],
+      "summary": "Function getUserPreferences",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:deleteContextAuthData",
+      "type": "function",
+      "name": "deleteContextAuthData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        450,
+        464
+      ],
+      "summary": "Function deleteContextAuthData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:blockContextAuthData",
+      "type": "function",
+      "name": "blockContextAuthData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        469,
+        487
+      ],
+      "summary": "Function blockContextAuthData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/auth.controller.js:unblockContextAuthData",
+      "type": "function",
+      "name": "unblockContextAuthData",
+      "filePath": "server/controllers/auth.controller.js",
+      "lineRange": [
+        492,
+        510
+      ],
+      "summary": "Function unblockContextAuthData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/auth.controller.js",
+      "type": "file",
+      "name": "auth.controller.js",
+      "filePath": "server/controllers/auth.controller.js",
+      "summary": "Source code file server/controllers/auth.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getCommunities",
+      "type": "function",
+      "name": "getCommunities",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        10,
+        19
+      ],
+      "summary": "Function getCommunities",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getCommunity",
+      "type": "function",
+      "name": "getCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        21,
+        34
+      ],
+      "summary": "Function getCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:createCommunity",
+      "type": "function",
+      "name": "createCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        36,
+        46
+      ],
+      "summary": "Function createCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:addRules",
+      "type": "function",
+      "name": "addRules",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        48,
+        58
+      ],
+      "summary": "Function addRules",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:addRulesToCommunity",
+      "type": "function",
+      "name": "addRulesToCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        60,
+        84
+      ],
+      "summary": "Function addRulesToCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getMemberCommunities",
+      "type": "function",
+      "name": "getMemberCommunities",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        92,
+        108
+      ],
+      "summary": "Function getMemberCommunities",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getNotMemberCommunities",
+      "type": "function",
+      "name": "getNotMemberCommunities",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        117,
+        136
+      ],
+      "summary": "Function getNotMemberCommunities",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:joinCommunity",
+      "type": "function",
+      "name": "joinCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        141,
+        165
+      ],
+      "summary": "Function joinCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:leaveCommunity",
+      "type": "function",
+      "name": "leaveCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        170,
+        193
+      ],
+      "summary": "Function leaveCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:banUser",
+      "type": "function",
+      "name": "banUser",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        200,
+        251
+      ],
+      "summary": "Function banUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:unbanUser",
+      "type": "function",
+      "name": "unbanUser",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        258,
+        306
+      ],
+      "summary": "Function unbanUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:addModToCommunity",
+      "type": "function",
+      "name": "addModToCommunity",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        317,
+        376
+      ],
+      "summary": "Function addModToCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:reportPost",
+      "type": "function",
+      "name": "reportPost",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        384,
+        435
+      ],
+      "summary": "Function reportPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getReportedPosts",
+      "type": "function",
+      "name": "getReportedPosts",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        445,
+        512
+      ],
+      "summary": "Function getReportedPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:removeReportedPost",
+      "type": "function",
+      "name": "removeReportedPost",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        517,
+        559
+      ],
+      "summary": "Function removeReportedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getCommunityMembers",
+      "type": "function",
+      "name": "getCommunityMembers",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        564,
+        598
+      ],
+      "summary": "Function getCommunityMembers",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/community.controller.js:getCommunityMods",
+      "type": "function",
+      "name": "getCommunityMods",
+      "filePath": "server/controllers/community.controller.js",
+      "lineRange": [
+        603,
+        631
+      ],
+      "summary": "Function getCommunityMods",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/community.controller.js",
+      "type": "file",
+      "name": "community.controller.js",
+      "filePath": "server/controllers/community.controller.js",
+      "summary": "Source code file server/controllers/community.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:createPost",
+      "type": "function",
+      "name": "createPost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        15,
+        59
+      ],
+      "summary": "Function createPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:confirmPost",
+      "type": "function",
+      "name": "confirmPost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        61,
+        104
+      ],
+      "summary": "Function confirmPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:rejectPost",
+      "type": "function",
+      "name": "rejectPost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        106,
+        127
+      ],
+      "summary": "Function rejectPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:clearPendingPosts",
+      "type": "function",
+      "name": "clearPendingPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        129,
+        147
+      ],
+      "summary": "Function clearPendingPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getPost",
+      "type": "function",
+      "name": "getPost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        148,
+        174
+      ],
+      "summary": "Function getPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getPosts",
+      "type": "function",
+      "name": "getPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        200,
+        245
+      ],
+      "summary": "Function getPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getCommunityPosts",
+      "type": "function",
+      "name": "getCommunityPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        253,
+        301
+      ],
+      "summary": "Function getCommunityPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getFollowingUsersPosts",
+      "type": "function",
+      "name": "getFollowingUsersPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        308,
+        346
+      ],
+      "summary": "Function getFollowingUsersPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:deletePost",
+      "type": "function",
+      "name": "deletePost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        348,
+        385
+      ],
+      "summary": "Function deletePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:populatePost",
+      "type": "function",
+      "name": "populatePost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        387,
+        397
+      ],
+      "summary": "Function populatePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:likePost",
+      "type": "function",
+      "name": "likePost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        403,
+        440
+      ],
+      "summary": "Function likePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:unlikePost",
+      "type": "function",
+      "name": "unlikePost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        442,
+        478
+      ],
+      "summary": "Function unlikePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:addComment",
+      "type": "function",
+      "name": "addComment",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        480,
+        508
+      ],
+      "summary": "Function addComment",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:saveOrUnsavePost",
+      "type": "function",
+      "name": "saveOrUnsavePost",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        526,
+        573
+      ],
+      "summary": "Function saveOrUnsavePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getSavedPosts",
+      "type": "function",
+      "name": "getSavedPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        578,
+        612
+      ],
+      "summary": "Function getSavedPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/post.controller.js:getPublicPosts",
+      "type": "function",
+      "name": "getPublicPosts",
+      "filePath": "server/controllers/post.controller.js",
+      "lineRange": [
+        624,
+        660
+      ],
+      "summary": "Function getPublicPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/post.controller.js",
+      "type": "file",
+      "name": "post.controller.js",
+      "filePath": "server/controllers/post.controller.js",
+      "summary": "Source code file server/controllers/post.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/controllers/profile.controller.js:getPublicUsers",
+      "type": "function",
+      "name": "getPublicUsers",
+      "filePath": "server/controllers/profile.controller.js",
+      "lineRange": [
+        17,
+        75
+      ],
+      "summary": "Function getPublicUsers",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/profile.controller.js:getPublicUser",
+      "type": "function",
+      "name": "getPublicUser",
+      "filePath": "server/controllers/profile.controller.js",
+      "lineRange": [
+        91,
+        166
+      ],
+      "summary": "Function getPublicUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/profile.controller.js:followUser",
+      "type": "function",
+      "name": "followUser",
+      "filePath": "server/controllers/profile.controller.js",
+      "lineRange": [
+        173,
+        212
+      ],
+      "summary": "Function followUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/profile.controller.js:unfollowUser",
+      "type": "function",
+      "name": "unfollowUser",
+      "filePath": "server/controllers/profile.controller.js",
+      "lineRange": [
+        219,
+        261
+      ],
+      "summary": "Function unfollowUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/profile.controller.js:getFollowingUsers",
+      "type": "function",
+      "name": "getFollowingUsers",
+      "filePath": "server/controllers/profile.controller.js",
+      "lineRange": [
+        271,
+        292
+      ],
+      "summary": "Function getFollowingUsers",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/profile.controller.js",
+      "type": "file",
+      "name": "profile.controller.js",
+      "filePath": "server/controllers/profile.controller.js",
+      "summary": "Source code file server/controllers/profile.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/controllers/search.controller.js:sortUsersByRelevance",
+      "type": "function",
+      "name": "sortUsersByRelevance",
+      "filePath": "server/controllers/search.controller.js",
+      "lineRange": [
+        7,
+        17
+      ],
+      "summary": "Function sortUsersByRelevance",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/search.controller.js:search",
+      "type": "function",
+      "name": "search",
+      "filePath": "server/controllers/search.controller.js",
+      "lineRange": [
+        19,
+        67
+      ],
+      "summary": "Function search",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/search.controller.js",
+      "type": "file",
+      "name": "search.controller.js",
+      "filePath": "server/controllers/search.controller.js",
+      "summary": "Source code file server/controllers/search.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:refreshToken",
+      "type": "function",
+      "name": "refreshToken",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        9,
+        85
+      ],
+      "summary": "Function refreshToken",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:getModProfile",
+      "type": "function",
+      "name": "getModProfile",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        88,
+        104
+      ],
+      "summary": "Function getModProfile",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:signin",
+      "type": "function",
+      "name": "signin",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        110,
+        190
+      ],
+      "summary": "Function signin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:logout",
+      "type": "function",
+      "name": "logout",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        192,
+        203
+      ],
+      "summary": "Function logout",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:getUser",
+      "type": "function",
+      "name": "getUser",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        205,
+        221
+      ],
+      "summary": "Function getUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:updateInfo",
+      "type": "function",
+      "name": "updateInfo",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        223,
+        239
+      ],
+      "summary": "Function updateInfo",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:forgotPassword",
+      "type": "function",
+      "name": "forgotPassword",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        241,
+        253
+      ],
+      "summary": "Function forgotPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:resetPassword",
+      "type": "function",
+      "name": "resetPassword",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        255,
+        267
+      ],
+      "summary": "Function resetPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/controllers/user.controller.js:addUser",
+      "type": "function",
+      "name": "addUser",
+      "filePath": "server/controllers/user.controller.js",
+      "lineRange": [
+        269,
+        302
+      ],
+      "summary": "Function addUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/controllers/user.controller.js",
+      "type": "file",
+      "name": "user.controller.js",
+      "filePath": "server/controllers/user.controller.js",
+      "summary": "Source code file server/controllers/user.controller.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:server/middlewares/auth/adminAuth.js:requireAdminAuth",
+      "type": "function",
+      "name": "requireAdminAuth",
+      "filePath": "server/middlewares/auth/adminAuth.js",
+      "lineRange": [
+        4,
+        19
+      ],
+      "summary": "Function requireAdminAuth",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/auth/adminAuth.js",
+      "type": "file",
+      "name": "adminAuth.js",
+      "filePath": "server/middlewares/auth/adminAuth.js",
+      "summary": "Source code file server/middlewares/auth/adminAuth.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/auth/decodeToken.js:decodeToken",
+      "type": "function",
+      "name": "decodeToken",
+      "filePath": "server/middlewares/auth/decodeToken.js",
+      "lineRange": [
+        8,
+        18
+      ],
+      "summary": "Function decodeToken",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/auth/decodeToken.js",
+      "type": "file",
+      "name": "decodeToken.js",
+      "filePath": "server/middlewares/auth/decodeToken.js",
+      "summary": "Source code file server/middlewares/auth/decodeToken.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/limiter/limiter.js",
+      "type": "file",
+      "name": "limiter.js",
+      "filePath": "server/middlewares/limiter/limiter.js",
+      "summary": "Source code file server/middlewares/limiter/limiter.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/logger/logInfo.js:saveLogInfo",
+      "type": "function",
+      "name": "saveLogInfo",
+      "filePath": "server/middlewares/logger/logInfo.js",
+      "lineRange": [
+        11,
+        31
+      ],
+      "summary": "Function saveLogInfo",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/logger/logInfo.js",
+      "type": "file",
+      "name": "logInfo.js",
+      "filePath": "server/middlewares/logger/logInfo.js",
+      "summary": "Source code file server/middlewares/logger/logInfo.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/post/fileUpload.js:fileUpload",
+      "type": "function",
+      "name": "fileUpload",
+      "filePath": "server/middlewares/post/fileUpload.js",
+      "lineRange": [
+        4,
+        55
+      ],
+      "summary": "Function fileUpload",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/middlewares/post/fileUpload.js",
+      "type": "file",
+      "name": "fileUpload.js",
+      "filePath": "server/middlewares/post/fileUpload.js",
+      "summary": "Source code file server/middlewares/post/fileUpload.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/middlewares/post/postConfirmation.js:postConfirmation",
+      "type": "function",
+      "name": "postConfirmation",
+      "filePath": "server/middlewares/post/postConfirmation.js",
+      "lineRange": [
+        9,
+        54
+      ],
+      "summary": "Function postConfirmation",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/post/postConfirmation.js",
+      "type": "file",
+      "name": "postConfirmation.js",
+      "filePath": "server/middlewares/post/postConfirmation.js",
+      "summary": "Source code file server/middlewares/post/postConfirmation.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/middlewares/post/userInputValidator.js:validatorHandler",
+      "type": "function",
+      "name": "validatorHandler",
+      "filePath": "server/middlewares/post/userInputValidator.js",
+      "lineRange": [
+        23,
+        34
+      ],
+      "summary": "Function validatorHandler",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/post/userInputValidator.js",
+      "type": "file",
+      "name": "userInputValidator.js",
+      "filePath": "server/middlewares/post/userInputValidator.js",
+      "summary": "Source code file server/middlewares/post/userInputValidator.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/users/avatarUpload.js:avatarUpload",
+      "type": "function",
+      "name": "avatarUpload",
+      "filePath": "server/middlewares/users/avatarUpload.js",
+      "lineRange": [
+        4,
+        55
+      ],
+      "summary": "Function avatarUpload",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/middlewares/users/avatarUpload.js",
+      "type": "file",
+      "name": "avatarUpload.js",
+      "filePath": "server/middlewares/users/avatarUpload.js",
+      "summary": "Source code file server/middlewares/users/avatarUpload.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/middlewares/users/usersValidator.js:addUserValidatorHandler",
+      "type": "function",
+      "name": "addUserValidatorHandler",
+      "filePath": "server/middlewares/users/usersValidator.js",
+      "lineRange": [
+        37,
+        51
+      ],
+      "summary": "Function addUserValidatorHandler",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/users/usersValidator.js",
+      "type": "file",
+      "name": "usersValidator.js",
+      "filePath": "server/middlewares/users/usersValidator.js",
+      "summary": "Source code file server/middlewares/users/usersValidator.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/middlewares/users/verifyEmail.js:sendVerificationEmail",
+      "type": "function",
+      "name": "sendVerificationEmail",
+      "filePath": "server/middlewares/users/verifyEmail.js",
+      "lineRange": [
+        22,
+        53
+      ],
+      "summary": "Function sendVerificationEmail",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/users/verifyEmail.js:verifyEmail",
+      "type": "function",
+      "name": "verifyEmail",
+      "filePath": "server/middlewares/users/verifyEmail.js",
+      "lineRange": [
+        55,
+        97
+      ],
+      "summary": "Function verifyEmail",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/users/verifyEmail.js",
+      "type": "file",
+      "name": "verifyEmail.js",
+      "filePath": "server/middlewares/users/verifyEmail.js",
+      "summary": "Source code file server/middlewares/users/verifyEmail.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:client/src/utils/authUtils.js",
+      "target": "function:client/src/utils/authUtils.js:isValidToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/utils/docTitle.js",
+      "target": "function:client/src/utils/docTitle.js:getTitleFromRoute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/config/cloudinary.js",
+      "target": "function:server/config/cloudinary.js:uploadFromBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/config/cloudinary.js",
+      "target": "function:server/config/cloudinary.js:deleteByPublicId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/config/database.js",
+      "target": "class:server/config/database.js:Database",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/config/database.js:Database",
+      "target": "function:server/config/database.js:Database.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/config/database.js:Database",
+      "target": "function:server/config/database.js:Database.connect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:server/config/database.js:Database",
+      "target": "function:server/config/database.js:Database.disconnect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:retrieveLogInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:signin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:retrieveServicePreference",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:updateServicePreference",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:getCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:getModerators",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:addModerator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/admin.controller.js",
+      "target": "function:server/controllers/admin.controller.js:removeModerator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getCurrentContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getOldSuspiciousContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:addNewSuspiciousLogin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:verifyContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:addContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getAuthContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getTrustedAuthContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getBlockedAuthContextData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:getUserPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:deleteContextAuthData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:blockContextAuthData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/auth.controller.js",
+      "target": "function:server/controllers/auth.controller.js:unblockContextAuthData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getCommunities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:createCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:addRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:addRulesToCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getMemberCommunities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getNotMemberCommunities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:joinCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:leaveCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:banUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:unbanUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:addModToCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:reportPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getReportedPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:removeReportedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getCommunityMembers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/community.controller.js",
+      "target": "function:server/controllers/community.controller.js:getCommunityMods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:createPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:confirmPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:rejectPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:clearPendingPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getCommunityPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getFollowingUsersPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:deletePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:populatePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:likePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:unlikePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:addComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:saveOrUnsavePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getSavedPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/post.controller.js",
+      "target": "function:server/controllers/post.controller.js:getPublicPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/profile.controller.js",
+      "target": "function:server/controllers/profile.controller.js:getPublicUsers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/profile.controller.js",
+      "target": "function:server/controllers/profile.controller.js:getPublicUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/profile.controller.js",
+      "target": "function:server/controllers/profile.controller.js:followUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/profile.controller.js",
+      "target": "function:server/controllers/profile.controller.js:unfollowUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/profile.controller.js",
+      "target": "function:server/controllers/profile.controller.js:getFollowingUsers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/search.controller.js",
+      "target": "function:server/controllers/search.controller.js:sortUsersByRelevance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/search.controller.js",
+      "target": "function:server/controllers/search.controller.js:search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:refreshToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:getModProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:signin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:logout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:getUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:updateInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:forgotPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:resetPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/controllers/user.controller.js",
+      "target": "function:server/controllers/user.controller.js:addUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/auth/adminAuth.js",
+      "target": "function:server/middlewares/auth/adminAuth.js:requireAdminAuth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/auth/decodeToken.js",
+      "target": "function:server/middlewares/auth/decodeToken.js:decodeToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/logger/logInfo.js",
+      "target": "function:server/middlewares/logger/logInfo.js:saveLogInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/post/fileUpload.js",
+      "target": "function:server/middlewares/post/fileUpload.js:fileUpload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/post/postConfirmation.js",
+      "target": "function:server/middlewares/post/postConfirmation.js:postConfirmation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/post/userInputValidator.js",
+      "target": "function:server/middlewares/post/userInputValidator.js:validatorHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/avatarUpload.js",
+      "target": "function:server/middlewares/users/avatarUpload.js:avatarUpload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/usersValidator.js",
+      "target": "function:server/middlewares/users/usersValidator.js:addUserValidatorHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/verifyEmail.js",
+      "target": "function:server/middlewares/users/verifyEmail.js:sendVerificationEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/verifyEmail.js",
+      "target": "function:server/middlewares/users/verifyEmail.js:verifyEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

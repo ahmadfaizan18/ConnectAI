@@ -1,0 +1,2173 @@
+{
+  "nodes": [
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:signInAction",
+      "type": "function",
+      "name": "signInAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        4,
+        20
+      ],
+      "summary": "Function signInAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:getLogsAction",
+      "type": "function",
+      "name": "getLogsAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        31,
+        47
+      ],
+      "summary": "Function getLogsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:deleteLogsAction",
+      "type": "function",
+      "name": "deleteLogsAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        49,
+        64
+      ],
+      "summary": "Function deleteLogsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:getServicePreferencesAction",
+      "type": "function",
+      "name": "getServicePreferencesAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        66,
+        82
+      ],
+      "summary": "Function getServicePreferencesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:updateServicePreferencesAction",
+      "type": "function",
+      "name": "updateServicePreferencesAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        84,
+        100
+      ],
+      "summary": "Function updateServicePreferencesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:getCommunitiesAction",
+      "type": "function",
+      "name": "getCommunitiesAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        102,
+        118
+      ],
+      "summary": "Function getCommunitiesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:getCommunityAction",
+      "type": "function",
+      "name": "getCommunityAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        120,
+        137
+      ],
+      "summary": "Function getCommunityAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:getModeratorsAction",
+      "type": "function",
+      "name": "getModeratorsAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        139,
+        155
+      ],
+      "summary": "Function getModeratorsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:addModeratorAction",
+      "type": "function",
+      "name": "addModeratorAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        157,
+        173
+      ],
+      "summary": "Function addModeratorAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/adminActions.js:removeModeratorAction",
+      "type": "function",
+      "name": "removeModeratorAction",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "lineRange": [
+        175,
+        191
+      ],
+      "summary": "Function removeModeratorAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/adminActions.js",
+      "type": "file",
+      "name": "adminActions.js",
+      "filePath": "client/src/redux/actions/adminActions.js",
+      "summary": "Source code file client/src/redux/actions/adminActions.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:initializeAuth",
+      "type": "function",
+      "name": "initializeAuth",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        6,
+        21
+      ],
+      "summary": "Function initializeAuth",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:signUpAction",
+      "type": "function",
+      "name": "signUpAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        54,
+        89
+      ],
+      "summary": "Function signUpAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:signInAction",
+      "type": "function",
+      "name": "signInAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        91,
+        122
+      ],
+      "summary": "Function signInAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:getModProfileAction",
+      "type": "function",
+      "name": "getModProfileAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        124,
+        140
+      ],
+      "summary": "Function getModProfileAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:getContextAuthDataAction",
+      "type": "function",
+      "name": "getContextAuthDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        142,
+        158
+      ],
+      "summary": "Function getContextAuthDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:getTrustedContextAuthDataAction",
+      "type": "function",
+      "name": "getTrustedContextAuthDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        160,
+        176
+      ],
+      "summary": "Function getTrustedContextAuthDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:getUserPreferencesAction",
+      "type": "function",
+      "name": "getUserPreferencesAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        178,
+        194
+      ],
+      "summary": "Function getUserPreferencesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:getBlockedAuthContextDataAction",
+      "type": "function",
+      "name": "getBlockedAuthContextDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        196,
+        212
+      ],
+      "summary": "Function getBlockedAuthContextDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:deleteContextAuthDataAction",
+      "type": "function",
+      "name": "deleteContextAuthDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        214,
+        226
+      ],
+      "summary": "Function deleteContextAuthDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:blockContextAuthDataAction",
+      "type": "function",
+      "name": "blockContextAuthDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        228,
+        240
+      ],
+      "summary": "Function blockContextAuthDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/authActions.js:unblockContextAuthDataAction",
+      "type": "function",
+      "name": "unblockContextAuthDataAction",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "lineRange": [
+        242,
+        254
+      ],
+      "summary": "Function unblockContextAuthDataAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/authActions.js",
+      "type": "file",
+      "name": "authActions.js",
+      "filePath": "client/src/redux/actions/authActions.js",
+      "summary": "Source code file client/src/redux/actions/authActions.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getCommunityAction",
+      "type": "function",
+      "name": "getCommunityAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        6,
+        29
+      ],
+      "summary": "Function getCommunityAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getJoinedCommunitiesAction",
+      "type": "function",
+      "name": "getJoinedCommunitiesAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        31,
+        53
+      ],
+      "summary": "Function getJoinedCommunitiesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getNotJoinedCommunitiesAction",
+      "type": "function",
+      "name": "getNotJoinedCommunitiesAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        55,
+        77
+      ],
+      "summary": "Function getNotJoinedCommunitiesAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:joinCommunityAction",
+      "type": "function",
+      "name": "joinCommunityAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        79,
+        101
+      ],
+      "summary": "Function joinCommunityAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:leaveCommunityAction",
+      "type": "function",
+      "name": "leaveCommunityAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        103,
+        126
+      ],
+      "summary": "Function leaveCommunityAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:reportPostAction",
+      "type": "function",
+      "name": "reportPostAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        128,
+        150
+      ],
+      "summary": "Function reportPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getReportedPostsAction",
+      "type": "function",
+      "name": "getReportedPostsAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        152,
+        174
+      ],
+      "summary": "Function getReportedPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:removeReportedPostAction",
+      "type": "function",
+      "name": "removeReportedPostAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        176,
+        198
+      ],
+      "summary": "Function removeReportedPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getComMembersAction",
+      "type": "function",
+      "name": "getComMembersAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        200,
+        222
+      ],
+      "summary": "Function getComMembersAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:getComModsAction",
+      "type": "function",
+      "name": "getComModsAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        224,
+        246
+      ],
+      "summary": "Function getComModsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:banUserAction",
+      "type": "function",
+      "name": "banUserAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        248,
+        264
+      ],
+      "summary": "Function banUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:unbanUserAction",
+      "type": "function",
+      "name": "unbanUserAction",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        266,
+        282
+      ],
+      "summary": "Function unbanUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:joinCommunityAndFetchData",
+      "type": "function",
+      "name": "joinCommunityAndFetchData",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        284,
+        303
+      ],
+      "summary": "Function joinCommunityAndFetchData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/communityActions.js:leaveFetchData",
+      "type": "function",
+      "name": "leaveFetchData",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "lineRange": [
+        305,
+        319
+      ],
+      "summary": "Function leaveFetchData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/communityActions.js",
+      "type": "file",
+      "name": "communityActions.js",
+      "filePath": "client/src/redux/actions/communityActions.js",
+      "summary": "Source code file client/src/redux/actions/communityActions.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:createPostAction",
+      "type": "function",
+      "name": "createPostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        4,
+        42
+      ],
+      "summary": "Function createPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:confirmPostAction",
+      "type": "function",
+      "name": "confirmPostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        73,
+        97
+      ],
+      "summary": "Function confirmPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:rejectPostAction",
+      "type": "function",
+      "name": "rejectPostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        99,
+        123
+      ],
+      "summary": "Function rejectPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getPostAction",
+      "type": "function",
+      "name": "getPostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        125,
+        149
+      ],
+      "summary": "Function getPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getPostsAction",
+      "type": "function",
+      "name": "getPostsAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        169,
+        197
+      ],
+      "summary": "Function getPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getOwnPostAction",
+      "type": "function",
+      "name": "getOwnPostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        199,
+        223
+      ],
+      "summary": "Function getOwnPostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getComPostsAction",
+      "type": "function",
+      "name": "getComPostsAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        225,
+        254
+      ],
+      "summary": "Function getComPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getFollowingUsersPostsAction",
+      "type": "function",
+      "name": "getFollowingUsersPostsAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        265,
+        290
+      ],
+      "summary": "Function getFollowingUsersPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:deletePostAction",
+      "type": "function",
+      "name": "deletePostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        292,
+        316
+      ],
+      "summary": "Function deletePostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:likePostAction",
+      "type": "function",
+      "name": "likePostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        318,
+        342
+      ],
+      "summary": "Function likePostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:unlikePostAction",
+      "type": "function",
+      "name": "unlikePostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        344,
+        366
+      ],
+      "summary": "Function unlikePostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:addCommentAction",
+      "type": "function",
+      "name": "addCommentAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        368,
+        392
+      ],
+      "summary": "Function addCommentAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:savePostAction",
+      "type": "function",
+      "name": "savePostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        403,
+        427
+      ],
+      "summary": "Function savePostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:unsavePostAction",
+      "type": "function",
+      "name": "unsavePostAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        429,
+        453
+      ],
+      "summary": "Function unsavePostAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getSavedPostsAction",
+      "type": "function",
+      "name": "getSavedPostsAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        455,
+        479
+      ],
+      "summary": "Function getSavedPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/postActions.js:getPublicPostsAction",
+      "type": "function",
+      "name": "getPublicPostsAction",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "lineRange": [
+        501,
+        525
+      ],
+      "summary": "Function getPublicPostsAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/postActions.js",
+      "type": "file",
+      "name": "postActions.js",
+      "filePath": "client/src/redux/actions/postActions.js",
+      "summary": "Source code file client/src/redux/actions/postActions.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/redux/actions/refreshTokenAction.js:refreshTokenAction",
+      "type": "function",
+      "name": "refreshTokenAction",
+      "filePath": "client/src/redux/actions/refreshTokenAction.js",
+      "lineRange": [
+        16,
+        35
+      ],
+      "summary": "Function refreshTokenAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/refreshTokenAction.js",
+      "type": "file",
+      "name": "refreshTokenAction.js",
+      "filePath": "client/src/redux/actions/refreshTokenAction.js",
+      "summary": "Source code file client/src/redux/actions/refreshTokenAction.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:getUserAction",
+      "type": "function",
+      "name": "getUserAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        5,
+        23
+      ],
+      "summary": "Function getUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:updateUserAction",
+      "type": "function",
+      "name": "updateUserAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        25,
+        43
+      ],
+      "summary": "Function updateUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:getPublicUsersAction",
+      "type": "function",
+      "name": "getPublicUsersAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        45,
+        63
+      ],
+      "summary": "Function getPublicUsersAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:getPublicUserAction",
+      "type": "function",
+      "name": "getPublicUserAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        65,
+        81
+      ],
+      "summary": "Function getPublicUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:followUserAction",
+      "type": "function",
+      "name": "followUserAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        83,
+        99
+      ],
+      "summary": "Function followUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:unfollowUserAction",
+      "type": "function",
+      "name": "unfollowUserAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        101,
+        118
+      ],
+      "summary": "Function unfollowUserAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:getFollowingUsersAction",
+      "type": "function",
+      "name": "getFollowingUsersAction",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        119,
+        135
+      ],
+      "summary": "Function getFollowingUsersAction",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/actions/userActions.js:followUserAndFetchData",
+      "type": "function",
+      "name": "followUserAndFetchData",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "lineRange": [
+        138,
+        154
+      ],
+      "summary": "Function followUserAndFetchData",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/actions/userActions.js",
+      "type": "file",
+      "name": "userActions.js",
+      "filePath": "client/src/redux/actions/userActions.js",
+      "summary": "Source code file client/src/redux/actions/userActions.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/api/adminAPI.js",
+      "type": "file",
+      "name": "adminAPI.js",
+      "filePath": "client/src/redux/api/adminAPI.js",
+      "summary": "Source code file client/src/redux/api/adminAPI.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/api/authAPI.js:signIn",
+      "type": "function",
+      "name": "signIn",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "lineRange": [
+        3,
+        14
+      ],
+      "summary": "Function signIn",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/authAPI.js:signUp",
+      "type": "function",
+      "name": "signUp",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "lineRange": [
+        16,
+        30
+      ],
+      "summary": "Function signUp",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/authAPI.js:logout",
+      "type": "function",
+      "name": "logout",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "Function logout",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/authAPI.js:forgotPassword",
+      "type": "function",
+      "name": "forgotPassword",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "lineRange": [
+        45,
+        60
+      ],
+      "summary": "Function forgotPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/authAPI.js:resetPassword",
+      "type": "function",
+      "name": "resetPassword",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "lineRange": [
+        62,
+        77
+      ],
+      "summary": "Function resetPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/api/authAPI.js",
+      "type": "file",
+      "name": "authAPI.js",
+      "filePath": "client/src/redux/api/authAPI.js",
+      "summary": "Source code file client/src/redux/api/authAPI.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:joinCommunity",
+      "type": "function",
+      "name": "joinCommunity",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        30,
+        39
+      ],
+      "summary": "Function joinCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:leaveCommunity",
+      "type": "function",
+      "name": "leaveCommunity",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        41,
+        50
+      ],
+      "summary": "Function leaveCommunity",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:reportPost",
+      "type": "function",
+      "name": "reportPost",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        52,
+        61
+      ],
+      "summary": "Function reportPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:getReportedPosts",
+      "type": "function",
+      "name": "getReportedPosts",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        63,
+        72
+      ],
+      "summary": "Function getReportedPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:removeReportedPost",
+      "type": "function",
+      "name": "removeReportedPost",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        74,
+        83
+      ],
+      "summary": "Function removeReportedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:getCommunityMembers",
+      "type": "function",
+      "name": "getCommunityMembers",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        85,
+        94
+      ],
+      "summary": "Function getCommunityMembers",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:getCommunityMods",
+      "type": "function",
+      "name": "getCommunityMods",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        96,
+        105
+      ],
+      "summary": "Function getCommunityMods",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:banUser",
+      "type": "function",
+      "name": "banUser",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        107,
+        116
+      ],
+      "summary": "Function banUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/communityAPI.js:unbanUser",
+      "type": "function",
+      "name": "unbanUser",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "lineRange": [
+        118,
+        127
+      ],
+      "summary": "Function unbanUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/api/communityAPI.js",
+      "type": "file",
+      "name": "communityAPI.js",
+      "filePath": "client/src/redux/api/communityAPI.js",
+      "summary": "Source code file client/src/redux/api/communityAPI.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/api/postAPI.js:createPost",
+      "type": "function",
+      "name": "createPost",
+      "filePath": "client/src/redux/api/postAPI.js",
+      "lineRange": [
+        3,
+        25
+      ],
+      "summary": "Function createPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/postAPI.js:getComPosts",
+      "type": "function",
+      "name": "getComPosts",
+      "filePath": "client/src/redux/api/postAPI.js",
+      "lineRange": [
+        63,
+        72
+      ],
+      "summary": "Function getComPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/api/postAPI.js:addComment",
+      "type": "function",
+      "name": "addComment",
+      "filePath": "client/src/redux/api/postAPI.js",
+      "lineRange": [
+        101,
+        114
+      ],
+      "summary": "Function addComment",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/api/postAPI.js",
+      "type": "file",
+      "name": "postAPI.js",
+      "filePath": "client/src/redux/api/postAPI.js",
+      "summary": "Source code file client/src/redux/api/postAPI.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/api/userAPI.js:updateUser",
+      "type": "function",
+      "name": "updateUser",
+      "filePath": "client/src/redux/api/userAPI.js",
+      "lineRange": [
+        12,
+        23
+      ],
+      "summary": "Function updateUser",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/api/userAPI.js",
+      "type": "file",
+      "name": "userAPI.js",
+      "filePath": "client/src/redux/api/userAPI.js",
+      "summary": "Source code file client/src/redux/api/userAPI.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/api/utils.js:handleApiError",
+      "type": "function",
+      "name": "handleApiError",
+      "filePath": "client/src/redux/api/utils.js",
+      "lineRange": [
+        41,
+        50
+      ],
+      "summary": "Function handleApiError",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/api/utils.js",
+      "type": "file",
+      "name": "utils.js",
+      "filePath": "client/src/redux/api/utils.js",
+      "summary": "Source code file client/src/redux/api/utils.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/constants/adminConstants.js",
+      "type": "file",
+      "name": "adminConstants.js",
+      "filePath": "client/src/redux/constants/adminConstants.js",
+      "summary": "Source code file client/src/redux/constants/adminConstants.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/constants/authConstants.js",
+      "type": "file",
+      "name": "authConstants.js",
+      "filePath": "client/src/redux/constants/authConstants.js",
+      "summary": "Source code file client/src/redux/constants/authConstants.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/constants/communityConstants.js",
+      "type": "file",
+      "name": "communityConstants.js",
+      "filePath": "client/src/redux/constants/communityConstants.js",
+      "summary": "Source code file client/src/redux/constants/communityConstants.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/constants/postConstants.js",
+      "type": "file",
+      "name": "postConstants.js",
+      "filePath": "client/src/redux/constants/postConstants.js",
+      "summary": "Source code file client/src/redux/constants/postConstants.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/constants/userConstants.js",
+      "type": "file",
+      "name": "userConstants.js",
+      "filePath": "client/src/redux/constants/userConstants.js",
+      "summary": "Source code file client/src/redux/constants/userConstants.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/reducers/admin.js:adminReducer",
+      "type": "function",
+      "name": "adminReducer",
+      "filePath": "client/src/redux/reducers/admin.js",
+      "lineRange": [
+        13,
+        151
+      ],
+      "summary": "Function adminReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/admin.js",
+      "type": "file",
+      "name": "admin.js",
+      "filePath": "client/src/redux/reducers/admin.js",
+      "summary": "Source code file client/src/redux/reducers/admin.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/reducers/auth.js:authReducer",
+      "type": "function",
+      "name": "authReducer",
+      "filePath": "client/src/redux/reducers/auth.js",
+      "lineRange": [
+        22,
+        198
+      ],
+      "summary": "Function authReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/auth.js",
+      "type": "file",
+      "name": "auth.js",
+      "filePath": "client/src/redux/reducers/auth.js",
+      "summary": "Source code file client/src/redux/reducers/auth.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/redux/reducers/community.js:communityReducer",
+      "type": "function",
+      "name": "communityReducer",
+      "filePath": "client/src/redux/reducers/community.js",
+      "lineRange": [
+        12,
+        126
+      ],
+      "summary": "Function communityReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/community.js",
+      "type": "file",
+      "name": "community.js",
+      "filePath": "client/src/redux/reducers/community.js",
+      "summary": "Source code file client/src/redux/reducers/community.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/index.js",
+      "type": "file",
+      "name": "index.js",
+      "filePath": "client/src/redux/reducers/index.js",
+      "summary": "Source code file client/src/redux/reducers/index.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/redux/reducers/moderation.js:moderationReducer",
+      "type": "function",
+      "name": "moderationReducer",
+      "filePath": "client/src/redux/reducers/moderation.js",
+      "lineRange": [
+        16,
+        87
+      ],
+      "summary": "Function moderationReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/moderation.js",
+      "type": "file",
+      "name": "moderation.js",
+      "filePath": "client/src/redux/reducers/moderation.js",
+      "summary": "Source code file client/src/redux/reducers/moderation.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/reducers/posts.js:postsReducer",
+      "type": "function",
+      "name": "postsReducer",
+      "filePath": "client/src/redux/reducers/posts.js",
+      "lineRange": [
+        21,
+        328
+      ],
+      "summary": "Function postsReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/redux/reducers/posts.js",
+      "type": "file",
+      "name": "posts.js",
+      "filePath": "client/src/redux/reducers/posts.js",
+      "summary": "Source code file client/src/redux/reducers/posts.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/redux/reducers/user.js:userReducer",
+      "type": "function",
+      "name": "userReducer",
+      "filePath": "client/src/redux/reducers/user.js",
+      "lineRange": [
+        13,
+        74
+      ],
+      "summary": "Function userReducer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/redux/reducers/user.js",
+      "type": "file",
+      "name": "user.js",
+      "filePath": "client/src/redux/reducers/user.js",
+      "summary": "Source code file client/src/redux/reducers/user.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/redux/store.js:createAppStore",
+      "type": "function",
+      "name": "createAppStore",
+      "filePath": "client/src/redux/store.js",
+      "lineRange": [
+        7,
+        20
+      ],
+      "summary": "Function createAppStore",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/redux/store.js",
+      "type": "file",
+      "name": "store.js",
+      "filePath": "client/src/redux/store.js",
+      "summary": "Source code file client/src/redux/store.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:signInAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:getLogsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:deleteLogsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:getServicePreferencesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:updateServicePreferencesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:getCommunitiesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:getCommunityAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:getModeratorsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:addModeratorAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/adminActions.js",
+      "target": "function:client/src/redux/actions/adminActions.js:removeModeratorAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:initializeAuth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:signUpAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:signInAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:getModProfileAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:getContextAuthDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:getTrustedContextAuthDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:getUserPreferencesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:getBlockedAuthContextDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:deleteContextAuthDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:blockContextAuthDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/authActions.js",
+      "target": "function:client/src/redux/actions/authActions.js:unblockContextAuthDataAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getCommunityAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getJoinedCommunitiesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getNotJoinedCommunitiesAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:joinCommunityAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:leaveCommunityAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:reportPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getReportedPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:removeReportedPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getComMembersAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:getComModsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:banUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:unbanUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:joinCommunityAndFetchData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/communityActions.js",
+      "target": "function:client/src/redux/actions/communityActions.js:leaveFetchData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:createPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:confirmPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:rejectPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getOwnPostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getComPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getFollowingUsersPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:deletePostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:likePostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:unlikePostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:addCommentAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:savePostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:unsavePostAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getSavedPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/postActions.js",
+      "target": "function:client/src/redux/actions/postActions.js:getPublicPostsAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/refreshTokenAction.js",
+      "target": "function:client/src/redux/actions/refreshTokenAction.js:refreshTokenAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:getUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:updateUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:getPublicUsersAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:getPublicUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:followUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:unfollowUserAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:getFollowingUsersAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/actions/userActions.js",
+      "target": "function:client/src/redux/actions/userActions.js:followUserAndFetchData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/authAPI.js",
+      "target": "function:client/src/redux/api/authAPI.js:signIn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/authAPI.js",
+      "target": "function:client/src/redux/api/authAPI.js:signUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/authAPI.js",
+      "target": "function:client/src/redux/api/authAPI.js:logout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/authAPI.js",
+      "target": "function:client/src/redux/api/authAPI.js:forgotPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/authAPI.js",
+      "target": "function:client/src/redux/api/authAPI.js:resetPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:joinCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:leaveCommunity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:reportPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:getReportedPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:removeReportedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:getCommunityMembers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:getCommunityMods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:banUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/communityAPI.js",
+      "target": "function:client/src/redux/api/communityAPI.js:unbanUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/postAPI.js",
+      "target": "function:client/src/redux/api/postAPI.js:createPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/postAPI.js",
+      "target": "function:client/src/redux/api/postAPI.js:getComPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/postAPI.js",
+      "target": "function:client/src/redux/api/postAPI.js:addComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/userAPI.js",
+      "target": "function:client/src/redux/api/userAPI.js:updateUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/api/utils.js",
+      "target": "function:client/src/redux/api/utils.js:handleApiError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/admin.js",
+      "target": "function:client/src/redux/reducers/admin.js:adminReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/auth.js",
+      "target": "function:client/src/redux/reducers/auth.js:authReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/community.js",
+      "target": "function:client/src/redux/reducers/community.js:communityReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/moderation.js",
+      "target": "function:client/src/redux/reducers/moderation.js:moderationReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/posts.js",
+      "target": "function:client/src/redux/reducers/posts.js:postsReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/reducers/user.js",
+      "target": "function:client/src/redux/reducers/user.js:userReducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/redux/store.js",
+      "target": "function:client/src/redux/store.js:createAppStore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

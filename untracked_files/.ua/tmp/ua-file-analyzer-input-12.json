@@ -1,0 +1,183 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "server/middlewares/users/verifyLogin.js",
+      "language": "javascript",
+      "sizeLines": 125,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/admin.model.js",
+      "language": "javascript",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/comment.model.js",
+      "language": "javascript",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/community.model.js",
+      "language": "javascript",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/config.model.js",
+      "language": "javascript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/context.model.js",
+      "language": "javascript",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/email.model.js",
+      "language": "javascript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/log.model.js",
+      "language": "javascript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/pendingPost.model.js",
+      "language": "javascript",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/post.model.js",
+      "language": "javascript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/preference.model.js",
+      "language": "javascript",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/relationship.model.js",
+      "language": "javascript",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/report.model.js",
+      "language": "javascript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/rule.model.js",
+      "language": "javascript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/suspiciousLogin.model.js",
+      "language": "javascript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/token.admin.model.js",
+      "language": "javascript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/token.model.js",
+      "language": "javascript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/models/user.model.js",
+      "language": "javascript",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/routes/admin.route.js",
+      "language": "javascript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/routes/community.route.js",
+      "language": "javascript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/routes/context-auth.route.js",
+      "language": "javascript",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/routes/post.route.js",
+      "language": "javascript",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/routes/user.route.js",
+      "language": "javascript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/add-community.js",
+      "language": "javascript",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/add-moderator.js",
+      "language": "javascript",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "server/middlewares/users/verifyLogin.js": [],
+    "server/models/admin.model.js": [],
+    "server/models/comment.model.js": [],
+    "server/models/community.model.js": [],
+    "server/models/config.model.js": [],
+    "server/models/context.model.js": [],
+    "server/models/email.model.js": [],
+    "server/models/log.model.js": [],
+    "server/models/pendingPost.model.js": [],
+    "server/models/post.model.js": [],
+    "server/models/preference.model.js": [],
+    "server/models/relationship.model.js": [],
+    "server/models/report.model.js": [],
+    "server/models/rule.model.js": [],
+    "server/models/suspiciousLogin.model.js": [],
+    "server/models/token.admin.model.js": [],
+    "server/models/token.model.js": [],
+    "server/models/user.model.js": [],
+    "server/routes/admin.route.js": [],
+    "server/routes/community.route.js": [],
+    "server/routes/context-auth.route.js": [],
+    "server/routes/post.route.js": [],
+    "server/routes/user.route.js": [],
+    "server/scripts/add-community.js": [],
+    "server/scripts/add-moderator.js": []
+  },
+  "neighborMap": {}
+}

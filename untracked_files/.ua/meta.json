@@ -1,0 +1,25 @@
+{
+  "gitCommitHash": "c1500ed44e6c89c5c0199a245fd7b6fc11bf80d1",
+  "generatedAt": "2026-11-23T00:00:00Z",
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "analysisTool": "Understand-Anything v1",
+  "totalNodes": 500,
+  "totalEdges": 296,
+  "nodeTypes": {
+    "service": 1,
+    "function": 293,
+    "file": 188,
+    "class": 2,
+    "document": 7,
+    "config": 8,
+    "table": 1
+  },
+  "edgeTypes": {
+    "imports": 1,
+    "contains": 295
+  },
+  "layers": 6,
+  "tourSteps": 11,
+  "codeLessons": 188,
+  "batchesProcessed": 13
+}

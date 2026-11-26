@@ -1,0 +1,2325 @@
+{
+  "README.md": {
+    "filePath": "README.md",
+    "summary": "Project overview and documentation for ConnectAI",
+    "tags": [
+      "documentation",
+      "overview"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 1
+  },
+  "client/src/index.jsx": {
+    "filePath": "client/src/index.jsx",
+    "summary": "React component for index.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 2
+  },
+  "client/src/App.jsx": {
+    "filePath": "client/src/App.jsx",
+    "summary": "React component for App.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 2
+  },
+  "server/controllers/auth.controller.js": {
+    "filePath": "server/controllers/auth.controller.js",
+    "summary": "Express.js controller for auth.controller.js handling auth requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 2
+  },
+  "server/middlewares/auth/adminAuth.js": {
+    "filePath": "server/middlewares/auth/adminAuth.js",
+    "summary": "ConnectAI adminAuth middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 2
+  },
+  "server/middlewares/auth/decodeToken.js": {
+    "filePath": "server/middlewares/auth/decodeToken.js",
+    "summary": "ConnectAI decodeToken middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 2
+  },
+  "server/models/user.model.js": {
+    "filePath": "server/models/user.model.js",
+    "summary": "Mongoose model for user defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 3
+  },
+  "server/controllers/user.controller.js": {
+    "filePath": "server/controllers/user.controller.js",
+    "summary": "Express.js controller for user.controller.js handling user requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 3
+  },
+  "server/controllers/post.controller.js": {
+    "filePath": "server/controllers/post.controller.js",
+    "summary": "Express.js controller for post.controller.js handling post requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 4
+  },
+  "server/models/post.model.js": {
+    "filePath": "server/models/post.model.js",
+    "summary": "Mongoose model for post defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 4
+  },
+  "server/middlewares/post/fileUpload.js": {
+    "filePath": "server/middlewares/post/fileUpload.js",
+    "summary": "ConnectAI fileUpload middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 4
+  },
+  "server/middlewares/post/postConfirmation.js": {
+    "filePath": "server/middlewares/post/postConfirmation.js",
+    "summary": "ConnectAI postConfirmation middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 4
+  },
+  "server/middlewares/post/userInputValidator.js": {
+    "filePath": "server/middlewares/post/userInputValidator.js",
+    "summary": "ConnectAI userInputValidator middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 4
+  },
+  "server/controllers/community.controller.js": {
+    "filePath": "server/controllers/community.controller.js",
+    "summary": "Express.js controller for community.controller.js handling community requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 5
+  },
+  "server/models/community.model.js": {
+    "filePath": "server/models/community.model.js",
+    "summary": "Mongoose model for community defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 5
+  },
+  "server/models/rule.model.js": {
+    "filePath": "server/models/rule.model.js",
+    "summary": "Mongoose model for rule defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 5
+  },
+  "client/src/redux/actions/adminActions.js": {
+    "filePath": "client/src/redux/actions/adminActions.js",
+    "summary": "React component for adminActions.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/actions/authActions.js": {
+    "filePath": "client/src/redux/actions/authActions.js",
+    "summary": "React component for authActions.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/actions/communityActions.js": {
+    "filePath": "client/src/redux/actions/communityActions.js",
+    "summary": "React component for communityActions.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/actions/postActions.js": {
+    "filePath": "client/src/redux/actions/postActions.js",
+    "summary": "React component for postActions.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/actions/userActions.js": {
+    "filePath": "client/src/redux/actions/userActions.js",
+    "summary": "React component for userActions.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/api/adminAPI.js": {
+    "filePath": "client/src/redux/api/adminAPI.js",
+    "summary": "React component for adminAPI.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/api/authAPI.js": {
+    "filePath": "client/src/redux/api/authAPI.js",
+    "summary": "React component for authAPI.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/api/communityAPI.js": {
+    "filePath": "client/src/redux/api/communityAPI.js",
+    "summary": "React component for communityAPI.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/api/postAPI.js": {
+    "filePath": "client/src/redux/api/postAPI.js",
+    "summary": "React component for postAPI.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/api/utils.js": {
+    "filePath": "client/src/redux/api/utils.js",
+    "summary": "React component for utils.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/constants/adminConstants.js": {
+    "filePath": "client/src/redux/constants/adminConstants.js",
+    "summary": "React component for adminConstants.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/constants/authConstants.js": {
+    "filePath": "client/src/redux/constants/authConstants.js",
+    "summary": "React component for authConstants.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/constants/communityConstants.js": {
+    "filePath": "client/src/redux/constants/communityConstants.js",
+    "summary": "React component for communityConstants.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/constants/postConstants.js": {
+    "filePath": "client/src/redux/constants/postConstants.js",
+    "summary": "React component for postConstants.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/constants/userConstants.js": {
+    "filePath": "client/src/redux/constants/userConstants.js",
+    "summary": "React component for userConstants.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/admin.js": {
+    "filePath": "client/src/redux/reducers/admin.js",
+    "summary": "React component for admin.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/auth.js": {
+    "filePath": "client/src/redux/reducers/auth.js",
+    "summary": "React component for auth.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/community.js": {
+    "filePath": "client/src/redux/reducers/community.js",
+    "summary": "React component for community.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/index.js": {
+    "filePath": "client/src/redux/reducers/index.js",
+    "summary": "React component for index.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/moderation.js": {
+    "filePath": "client/src/redux/reducers/moderation.js",
+    "summary": "React component for moderation.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/posts.js": {
+    "filePath": "client/src/redux/reducers/posts.js",
+    "summary": "React component for posts.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/reducers/user.js": {
+    "filePath": "client/src/redux/reducers/user.js",
+    "summary": "React component for user.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/redux/store.js": {
+    "filePath": "client/src/redux/store.js",
+    "summary": "React component for store.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/utils/authUtils.js": {
+    "filePath": "client/src/utils/authUtils.js",
+    "summary": "React component for authUtils.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "client/src/utils/docTitle.js": {
+    "filePath": "client/src/utils/docTitle.js",
+    "summary": "React component for docTitle.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 6
+  },
+  "server/models/comment.model.js": {
+    "filePath": "server/models/comment.model.js",
+    "summary": "Mongoose model for comment defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 7
+  },
+  "server/models/relationship.model.js": {
+    "filePath": "server/models/relationship.model.js",
+    "summary": "Mongoose model for relationship defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 7
+  },
+  "classifier_server/Dockerfile": {
+    "filePath": "classifier_server/Dockerfile",
+    "summary": "ConnectAI NLP classifier Dockerfile",
+    "tags": [
+      "classifier",
+      "NLP",
+      "AI"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/create-admin.js": {
+    "filePath": "server/scripts/create-admin.js",
+    "summary": "ConnectAI administrative create-admin script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/add-moderator.js": {
+    "filePath": "server/scripts/add-moderator.js",
+    "summary": "ConnectAI administrative add-moderator script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/add-community.js": {
+    "filePath": "server/scripts/add-community.js",
+    "summary": "ConnectAI administrative add-community script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/backfill-usernames.js": {
+    "filePath": "server/scripts/backfill-usernames.js",
+    "summary": "ConnectAI administrative backfill-usernames script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/remove-moderator.js": {
+    "filePath": "server/scripts/remove-moderator.js",
+    "summary": "ConnectAI administrative remove-moderator script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/backfill-media-storage.js": {
+    "filePath": "server/scripts/backfill-media-storage.js",
+    "summary": "ConnectAI administrative backfill-media-storage script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/scripts/add-rules.js": {
+    "filePath": "server/scripts/add-rules.js",
+    "summary": "ConnectAI administrative add-rules script",
+    "tags": [
+      "script",
+      "admin",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 8
+  },
+  "server/config/database.js": {
+    "filePath": "server/config/database.js",
+    "summary": "ConnectAI database.js configuration file",
+    "tags": [
+      "configuration",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "server/config/cloudinary.js": {
+    "filePath": "server/config/cloudinary.js",
+    "summary": "ConnectAI cloudinary.js configuration file",
+    "tags": [
+      "configuration",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "server/config/passport.js": {
+    "filePath": "server/config/passport.js",
+    "summary": "ConnectAI passport.js configuration file",
+    "tags": [
+      "configuration",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "client/tailwind.config.js": {
+    "filePath": "client/tailwind.config.js",
+    "summary": "ConnectAI tailwind.config.js",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "client/package.json": {
+    "filePath": "client/package.json",
+    "summary": "ConnectAI package.json",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "server/package.json": {
+    "filePath": "server/package.json",
+    "summary": "Server-side package.json in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "server/.env.example": {
+    "filePath": "server/.env.example",
+    "summary": "Server-side .env.example in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 9
+  },
+  "IMPLEMENTATION_PLAN.md": {
+    "filePath": "IMPLEMENTATION_PLAN.md",
+    "summary": "ConnectAI IMPLEMENTATION_PLAN.md",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 10
+  },
+  "REVISED_IMPLEMENTATION_PLAN.md": {
+    "filePath": "REVISED_IMPLEMENTATION_PLAN.md",
+    "summary": "ConnectAI REVISED_IMPLEMENTATION_PLAN.md",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 10
+  },
+  "client/src/redux/actions/refreshTokenAction.js": {
+    "filePath": "client/src/redux/actions/refreshTokenAction.js",
+    "summary": "React component for refreshTokenAction.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/redux/api/userAPI.js": {
+    "filePath": "client/src/redux/api/userAPI.js",
+    "summary": "React component for userAPI.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/routes.js": {
+    "filePath": "client/src/routes.js",
+    "summary": "React component for routes.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/app.js": {
+    "filePath": "server/app.js",
+    "summary": "Server-side app.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/controllers/admin.controller.js": {
+    "filePath": "server/controllers/admin.controller.js",
+    "summary": "Express.js controller for admin.controller.js handling admin requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/controllers/profile.controller.js": {
+    "filePath": "server/controllers/profile.controller.js",
+    "summary": "Express.js controller for profile.controller.js handling profile requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/controllers/search.controller.js": {
+    "filePath": "server/controllers/search.controller.js",
+    "summary": "Express.js controller for search.controller.js handling search requests",
+    "tags": [
+      "controller",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/limiter/limiter.js": {
+    "filePath": "server/middlewares/limiter/limiter.js",
+    "summary": "ConnectAI limiter middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/logger/logInfo.js": {
+    "filePath": "server/middlewares/logger/logInfo.js",
+    "summary": "ConnectAI logInfo middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/users/avatarUpload.js": {
+    "filePath": "server/middlewares/users/avatarUpload.js",
+    "summary": "ConnectAI avatarUpload middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/users/usersValidator.js": {
+    "filePath": "server/middlewares/users/usersValidator.js",
+    "summary": "ConnectAI usersValidator middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/users/verifyEmail.js": {
+    "filePath": "server/middlewares/users/verifyEmail.js",
+    "summary": "ConnectAI verifyEmail middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/middlewares/users/verifyLogin.js": {
+    "filePath": "server/middlewares/users/verifyLogin.js",
+    "summary": "ConnectAI verifyLogin middleware for request processing",
+    "tags": [
+      "middleware",
+      "express",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/admin.model.js": {
+    "filePath": "server/models/admin.model.js",
+    "summary": "Mongoose model for admin defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/config.model.js": {
+    "filePath": "server/models/config.model.js",
+    "summary": "Mongoose model for config defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/context.model.js": {
+    "filePath": "server/models/context.model.js",
+    "summary": "Mongoose model for context defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/email.model.js": {
+    "filePath": "server/models/email.model.js",
+    "summary": "Mongoose model for email defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/log.model.js": {
+    "filePath": "server/models/log.model.js",
+    "summary": "Mongoose model for log defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/pendingPost.model.js": {
+    "filePath": "server/models/pendingPost.model.js",
+    "summary": "Mongoose model for pendingPost defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/preference.model.js": {
+    "filePath": "server/models/preference.model.js",
+    "summary": "Mongoose model for preference defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/report.model.js": {
+    "filePath": "server/models/report.model.js",
+    "summary": "Mongoose model for report defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/suspiciousLogin.model.js": {
+    "filePath": "server/models/suspiciousLogin.model.js",
+    "summary": "Mongoose model for suspiciousLogin defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/token.admin.model.js": {
+    "filePath": "server/models/token.admin.model.js",
+    "summary": "Mongoose model for token.admin defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/models/token.model.js": {
+    "filePath": "server/models/token.model.js",
+    "summary": "Mongoose model for token defining database schema",
+    "tags": [
+      "model",
+      "mongoose",
+      "database",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/routes/admin.route.js": {
+    "filePath": "server/routes/admin.route.js",
+    "summary": "Express.js route for admin defining API endpoints",
+    "tags": [
+      "route",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/routes/community.route.js": {
+    "filePath": "server/routes/community.route.js",
+    "summary": "Express.js route for community defining API endpoints",
+    "tags": [
+      "route",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/routes/context-auth.route.js": {
+    "filePath": "server/routes/context-auth.route.js",
+    "summary": "Express.js route for context-auth defining API endpoints",
+    "tags": [
+      "route",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/routes/post.route.js": {
+    "filePath": "server/routes/post.route.js",
+    "summary": "Express.js route for post defining API endpoints",
+    "tags": [
+      "route",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/routes/user.route.js": {
+    "filePath": "server/routes/user.route.js",
+    "summary": "Express.js route for user defining API endpoints",
+    "tags": [
+      "route",
+      "express",
+      "api",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/services/analyzeContent.js": {
+    "filePath": "server/services/analyzeContent.js",
+    "summary": "ConnectAI analyzeContent service for business logic",
+    "tags": [
+      "service",
+      "business-logic",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/services/apiServices.js": {
+    "filePath": "server/services/apiServices.js",
+    "summary": "ConnectAI apiServices service for business logic",
+    "tags": [
+      "service",
+      "business-logic",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/services/categoryFilterService.js": {
+    "filePath": "server/services/categoryFilterService.js",
+    "summary": "ConnectAI categoryFilterService service for business logic",
+    "tags": [
+      "service",
+      "business-logic",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/services/manageClassifier.js": {
+    "filePath": "server/services/manageClassifier.js",
+    "summary": "ConnectAI manageClassifier service for business logic",
+    "tags": [
+      "service",
+      "business-logic",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/services/processPost.js": {
+    "filePath": "server/services/processPost.js",
+    "summary": "ConnectAI processPost service for business logic",
+    "tags": [
+      "service",
+      "business-logic",
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/confirmationToken.js": {
+    "filePath": "server/utils/confirmationToken.js",
+    "summary": "Server-side confirmationToken.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/contextData.js": {
+    "filePath": "server/utils/contextData.js",
+    "summary": "Server-side contextData.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/email.js": {
+    "filePath": "server/utils/email.js",
+    "summary": "Server-side email.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/emailTemplates.js": {
+    "filePath": "server/utils/emailTemplates.js",
+    "summary": "Server-side emailTemplates.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/encryption.js": {
+    "filePath": "server/utils/encryption.js",
+    "summary": "Server-side encryption.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/utils/timeConverter.js": {
+    "filePath": "server/utils/timeConverter.js",
+    "summary": "Server-side timeConverter.js in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/public/index.html": {
+    "filePath": "client/public/index.html",
+    "summary": "ConnectAI index.html",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "server/admin_tool.sh": {
+    "filePath": "server/admin_tool.sh",
+    "summary": "Server-side admin_tool.sh in the ConnectAI application",
+    "tags": [
+      "backend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "FIX_REFRESH.js": {
+    "filePath": "FIX_REFRESH.js",
+    "summary": "ConnectAI FIX_REFRESH.js",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "FIX_REFRESH.py": {
+    "filePath": "FIX_REFRESH.py",
+    "summary": "ConnectAI FIX_REFRESH.py",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "FIX_TOKEN.py": {
+    "filePath": "FIX_TOKEN.py",
+    "summary": "ConnectAI FIX_TOKEN.py",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "classifier_server/classifier_api.py": {
+    "filePath": "classifier_server/classifier_api.py",
+    "summary": "ConnectAI NLP classifier classifier_api.py",
+    "tags": [
+      "classifier",
+      "NLP",
+      "AI"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/postcss.config.js": {
+    "filePath": "client/postcss.config.js",
+    "summary": "ConnectAI postcss.config.js",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/public/site.webmanifest": {
+    "filePath": "client/public/site.webmanifest",
+    "summary": "ConnectAI site.webmanifest",
+    "tags": [
+      "connectai"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/AppContainer.jsx": {
+    "filePath": "client/src/AppContainer.jsx",
+    "summary": "React component for AppContainer.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/PrivateRoute.jsx": {
+    "filePath": "client/src/PrivateRoute.jsx",
+    "summary": "React component for PrivateRoute.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/admin/CommunityManagement.jsx": {
+    "filePath": "client/src/components/admin/CommunityManagement.jsx",
+    "summary": "React component for CommunityManagement.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/admin/Logs.jsx": {
+    "filePath": "client/src/components/admin/Logs.jsx",
+    "summary": "React component for Logs.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/admin/Settings.jsx": {
+    "filePath": "client/src/components/admin/Settings.jsx",
+    "summary": "React component for Settings.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/admin/Tab.jsx": {
+    "filePath": "client/src/components/admin/Tab.jsx",
+    "summary": "React component for Tab.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/brand/ConnectAILogo.jsx": {
+    "filePath": "client/src/components/brand/ConnectAILogo.jsx",
+    "summary": "React component for ConnectAILogo.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/community/CommunityCard.jsx": {
+    "filePath": "client/src/components/community/CommunityCard.jsx",
+    "summary": "React component for CommunityCard.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/community/FollowingUsersPosts.jsx": {
+    "filePath": "client/src/components/community/FollowingUsersPosts.jsx",
+    "summary": "React component for FollowingUsersPosts.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/community/JoinedCommunityCard.jsx": {
+    "filePath": "client/src/components/community/JoinedCommunityCard.jsx",
+    "summary": "React component for JoinedCommunityCard.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/community/MainSection.jsx": {
+    "filePath": "client/src/components/community/MainSection.jsx",
+    "summary": "React component for MainSection.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/community/Rightbar.jsx": {
+    "filePath": "client/src/components/community/Rightbar.jsx",
+    "summary": "React component for Rightbar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/form/CommentForm.jsx": {
+    "filePath": "client/src/components/form/CommentForm.jsx",
+    "summary": "React component for CommentForm.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/form/PostForm.jsx": {
+    "filePath": "client/src/components/form/PostForm.jsx",
+    "summary": "React component for PostForm.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/home/MainSection.jsx": {
+    "filePath": "client/src/components/home/MainSection.jsx",
+    "summary": "React component for MainSection.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/loader/ButtonLoadingSpinner.jsx": {
+    "filePath": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+    "summary": "React component for ButtonLoadingSpinner.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/loader/CommonLoading.jsx": {
+    "filePath": "client/src/components/loader/CommonLoading.jsx",
+    "summary": "React component for CommonLoading.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/loader/FallbackLoading.jsx": {
+    "filePath": "client/src/components/loader/FallbackLoading.jsx",
+    "summary": "React component for FallbackLoading.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/BanUserModal.jsx": {
+    "filePath": "client/src/components/modals/BanUserModal.jsx",
+    "summary": "React component for BanUserModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/ContextAuthModal.jsx": {
+    "filePath": "client/src/components/modals/ContextAuthModal.jsx",
+    "summary": "React component for ContextAuthModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/DeleteModal.jsx": {
+    "filePath": "client/src/components/modals/DeleteModal.jsx",
+    "summary": "React component for DeleteModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/EligibilityDetectionFailModal.jsx": {
+    "filePath": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+    "summary": "React component for EligibilityDetectionFailModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/InappropriatePostModal.jsx": {
+    "filePath": "client/src/components/modals/InappropriatePostModal.jsx",
+    "summary": "React component for InappropriatePostModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/JoinModal.jsx": {
+    "filePath": "client/src/components/modals/JoinModal.jsx",
+    "summary": "React component for JoinModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/LeaveModal.jsx": {
+    "filePath": "client/src/components/modals/LeaveModal.jsx",
+    "summary": "React component for LeaveModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/ProfileUpdateModal.jsx": {
+    "filePath": "client/src/components/modals/ProfileUpdateModal.jsx",
+    "summary": "React component for ProfileUpdateModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/ReportPostModal.jsx": {
+    "filePath": "client/src/components/modals/ReportPostModal.jsx",
+    "summary": "React component for ReportPostModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/TopicConflictModal.jsx": {
+    "filePath": "client/src/components/modals/TopicConflictModal.jsx",
+    "summary": "React component for TopicConflictModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/modals/UnbanUserModal.jsx": {
+    "filePath": "client/src/components/modals/UnbanUserModal.jsx",
+    "summary": "React component for UnbanUserModal.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/BannerMembersList.jsx": {
+    "filePath": "client/src/components/moderator/BannerMembersList.jsx",
+    "summary": "React component for BannerMembersList.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/MainSection.jsx": {
+    "filePath": "client/src/components/moderator/MainSection.jsx",
+    "summary": "React component for MainSection.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/MembersList.jsx": {
+    "filePath": "client/src/components/moderator/MembersList.jsx",
+    "summary": "React component for MembersList.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/ModeratorProfile.jsx": {
+    "filePath": "client/src/components/moderator/ModeratorProfile.jsx",
+    "summary": "React component for ModeratorProfile.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/ModeratorsList.jsx": {
+    "filePath": "client/src/components/moderator/ModeratorsList.jsx",
+    "summary": "React component for ModeratorsList.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/ReportedPost.jsx": {
+    "filePath": "client/src/components/moderator/ReportedPost.jsx",
+    "summary": "React component for ReportedPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/ReportedPosts.jsx": {
+    "filePath": "client/src/components/moderator/ReportedPosts.jsx",
+    "summary": "React component for ReportedPosts.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/Rightbar.jsx": {
+    "filePath": "client/src/components/moderator/Rightbar.jsx",
+    "summary": "React component for Rightbar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/moderator/ViewReportedPost.jsx": {
+    "filePath": "client/src/components/moderator/ViewReportedPost.jsx",
+    "summary": "React component for ViewReportedPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/CommentSidebar.jsx": {
+    "filePath": "client/src/components/post/CommentSidebar.jsx",
+    "summary": "React component for CommentSidebar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/Like.jsx": {
+    "filePath": "client/src/components/post/Like.jsx",
+    "summary": "React component for Like.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/Post.jsx": {
+    "filePath": "client/src/components/post/Post.jsx",
+    "summary": "React component for Post.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/PostOnProfile.jsx": {
+    "filePath": "client/src/components/post/PostOnProfile.jsx",
+    "summary": "React component for PostOnProfile.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/PostView.jsx": {
+    "filePath": "client/src/components/post/PostView.jsx",
+    "summary": "React component for PostView.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/Save.jsx": {
+    "filePath": "client/src/components/post/Save.jsx",
+    "summary": "React component for Save.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/post/SavedPost.jsx": {
+    "filePath": "client/src/components/post/SavedPost.jsx",
+    "summary": "React component for SavedPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/BlockedDevicesLocations.jsx": {
+    "filePath": "client/src/components/profile/BlockedDevicesLocations.jsx",
+    "summary": "React component for BlockedDevicesLocations.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/OwnInfoCard.jsx": {
+    "filePath": "client/src/components/profile/OwnInfoCard.jsx",
+    "summary": "React component for OwnInfoCard.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/OwnProfileCard.jsx": {
+    "filePath": "client/src/components/profile/OwnProfileCard.jsx",
+    "summary": "React component for OwnProfileCard.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/PrimaryDevicesLocations.jsx": {
+    "filePath": "client/src/components/profile/PrimaryDevicesLocations.jsx",
+    "summary": "React component for PrimaryDevicesLocations.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/PublicPost.jsx": {
+    "filePath": "client/src/components/profile/PublicPost.jsx",
+    "summary": "React component for PublicPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/PublicProfileCard.jsx": {
+    "filePath": "client/src/components/profile/PublicProfileCard.jsx",
+    "summary": "React component for PublicProfileCard.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/TrustedDevicesLocations.jsx": {
+    "filePath": "client/src/components/profile/TrustedDevicesLocations.jsx",
+    "summary": "React component for TrustedDevicesLocations.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/profile/UserProfile.jsx": {
+    "filePath": "client/src/components/profile/UserProfile.jsx",
+    "summary": "React component for UserProfile.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/CurrentTime.jsx": {
+    "filePath": "client/src/components/shared/CurrentTime.jsx",
+    "summary": "React component for CurrentTime.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/Leftbar.jsx": {
+    "filePath": "client/src/components/shared/Leftbar.jsx",
+    "summary": "React component for Leftbar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/Navbar.jsx": {
+    "filePath": "client/src/components/shared/Navbar.jsx",
+    "summary": "React component for Navbar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/Rightbar.jsx": {
+    "filePath": "client/src/components/shared/Rightbar.jsx",
+    "summary": "React component for Rightbar.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/Search.jsx": {
+    "filePath": "client/src/components/shared/Search.jsx",
+    "summary": "React component for Search.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/components/shared/Tooltip.jsx": {
+    "filePath": "client/src/components/shared/Tooltip.jsx",
+    "summary": "React component for Tooltip.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/hooks/useCommunityData.js": {
+    "filePath": "client/src/hooks/useCommunityData.js",
+    "summary": "React component for useCommunityData.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/index.css": {
+    "filePath": "client/src/index.css",
+    "summary": "Frontend file index.css in the ConnectAI application",
+    "tags": [
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/middlewares/tokenMiddleware.js": {
+    "filePath": "client/src/middlewares/tokenMiddleware.js",
+    "summary": "React component for tokenMiddleware.js in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/AccessDenied.jsx": {
+    "filePath": "client/src/pages/AccessDenied.jsx",
+    "summary": "React component for AccessDenied.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/AdminPanel.jsx": {
+    "filePath": "client/src/pages/AdminPanel.jsx",
+    "summary": "React component for AdminPanel.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/AdminSignIn.jsx": {
+    "filePath": "client/src/pages/AdminSignIn.jsx",
+    "summary": "React component for AdminSignIn.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/AllCommunities.jsx": {
+    "filePath": "client/src/pages/AllCommunities.jsx",
+    "summary": "React component for AllCommunities.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/BlockDevice.jsx": {
+    "filePath": "client/src/pages/BlockDevice.jsx",
+    "summary": "React component for BlockDevice.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/CommunityHome.jsx": {
+    "filePath": "client/src/pages/CommunityHome.jsx",
+    "summary": "React component for CommunityHome.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/DevicesLocations.jsx": {
+    "filePath": "client/src/pages/DevicesLocations.jsx",
+    "summary": "React component for DevicesLocations.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/EmailVerifiedMessage.jsx": {
+    "filePath": "client/src/pages/EmailVerifiedMessage.jsx",
+    "summary": "React component for EmailVerifiedMessage.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Following.jsx": {
+    "filePath": "client/src/pages/Following.jsx",
+    "summary": "React component for Following.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/ForgotPassword.jsx": {
+    "filePath": "client/src/pages/ForgotPassword.jsx",
+    "summary": "React component for ForgotPassword.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Home.jsx": {
+    "filePath": "client/src/pages/Home.jsx",
+    "summary": "React component for Home.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/LoginVerified.jsx": {
+    "filePath": "client/src/pages/LoginVerified.jsx",
+    "summary": "React component for LoginVerified.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Moderator.jsx": {
+    "filePath": "client/src/pages/Moderator.jsx",
+    "summary": "React component for Moderator.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/MyCommunities.jsx": {
+    "filePath": "client/src/pages/MyCommunities.jsx",
+    "summary": "React component for MyCommunities.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/NotFound.jsx": {
+    "filePath": "client/src/pages/NotFound.jsx",
+    "summary": "React component for NotFound.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/OwnPost.jsx": {
+    "filePath": "client/src/pages/OwnPost.jsx",
+    "summary": "React component for OwnPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Post.jsx": {
+    "filePath": "client/src/pages/Post.jsx",
+    "summary": "React component for Post.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Profile.jsx": {
+    "filePath": "client/src/pages/Profile.jsx",
+    "summary": "React component for Profile.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/PublicProfile.jsx": {
+    "filePath": "client/src/pages/PublicProfile.jsx",
+    "summary": "React component for PublicProfile.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/ReportedPost.jsx": {
+    "filePath": "client/src/pages/ReportedPost.jsx",
+    "summary": "React component for ReportedPost.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/ResetPassword.jsx": {
+    "filePath": "client/src/pages/ResetPassword.jsx",
+    "summary": "React component for ResetPassword.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/Saved.jsx": {
+    "filePath": "client/src/pages/Saved.jsx",
+    "summary": "React component for Saved.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/SignIn.jsx": {
+    "filePath": "client/src/pages/SignIn.jsx",
+    "summary": "React component for SignIn.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/SignUp.jsx": {
+    "filePath": "client/src/pages/SignUp.jsx",
+    "summary": "React component for SignUp.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  },
+  "client/src/pages/VerifyEmail.jsx": {
+    "filePath": "client/src/pages/VerifyEmail.jsx",
+    "summary": "React component for VerifyEmail.jsx in the ConnectAI frontend",
+    "tags": [
+      "component",
+      "react",
+      "frontend"
+    ],
+    "complexity": "simple",
+    "languageLesson": null,
+    "tourOrder": 999
+  }
+}

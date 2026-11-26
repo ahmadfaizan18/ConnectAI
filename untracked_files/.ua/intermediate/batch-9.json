@@ -1,0 +1,787 @@
+{
+  "nodes": [
+    {
+      "id": "function:client/src/pages/AccessDenied.jsx:AccessDenied",
+      "type": "function",
+      "name": "AccessDenied",
+      "filePath": "client/src/pages/AccessDenied.jsx",
+      "lineRange": [
+        3,
+        39
+      ],
+      "summary": "Function AccessDenied",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/AccessDenied.jsx",
+      "type": "file",
+      "name": "AccessDenied.jsx",
+      "filePath": "client/src/pages/AccessDenied.jsx",
+      "summary": "Source code file client/src/pages/AccessDenied.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/AdminPanel.jsx:AdminPanel",
+      "type": "function",
+      "name": "AdminPanel",
+      "filePath": "client/src/pages/AdminPanel.jsx",
+      "lineRange": [
+        9,
+        47
+      ],
+      "summary": "Function AdminPanel",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/AdminPanel.jsx",
+      "type": "file",
+      "name": "AdminPanel.jsx",
+      "filePath": "client/src/pages/AdminPanel.jsx",
+      "summary": "Source code file client/src/pages/AdminPanel.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/AdminSignIn.jsx:AdminSignIn",
+      "type": "function",
+      "name": "AdminSignIn",
+      "filePath": "client/src/pages/AdminSignIn.jsx",
+      "lineRange": [
+        9,
+        99
+      ],
+      "summary": "Function AdminSignIn",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/AdminSignIn.jsx",
+      "type": "file",
+      "name": "AdminSignIn.jsx",
+      "filePath": "client/src/pages/AdminSignIn.jsx",
+      "summary": "Source code file client/src/pages/AdminSignIn.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/AllCommunities.jsx:AllCommunities",
+      "type": "function",
+      "name": "AllCommunities",
+      "filePath": "client/src/pages/AllCommunities.jsx",
+      "lineRange": [
+        7,
+        46
+      ],
+      "summary": "Function AllCommunities",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/AllCommunities.jsx",
+      "type": "file",
+      "name": "AllCommunities.jsx",
+      "filePath": "client/src/pages/AllCommunities.jsx",
+      "summary": "Source code file client/src/pages/AllCommunities.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/BlockDevice.jsx:BlockDevice",
+      "type": "function",
+      "name": "BlockDevice",
+      "filePath": "client/src/pages/BlockDevice.jsx",
+      "lineRange": [
+        8,
+        94
+      ],
+      "summary": "Function BlockDevice",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/BlockDevice.jsx",
+      "type": "file",
+      "name": "BlockDevice.jsx",
+      "filePath": "client/src/pages/BlockDevice.jsx",
+      "summary": "Source code file client/src/pages/BlockDevice.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/CommunityHome.jsx:CommunityHome",
+      "type": "function",
+      "name": "CommunityHome",
+      "filePath": "client/src/pages/CommunityHome.jsx",
+      "lineRange": [
+        9,
+        42
+      ],
+      "summary": "Function CommunityHome",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/CommunityHome.jsx",
+      "type": "file",
+      "name": "CommunityHome.jsx",
+      "filePath": "client/src/pages/CommunityHome.jsx",
+      "summary": "Source code file client/src/pages/CommunityHome.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/DevicesLocations.jsx:DevicesLocations",
+      "type": "function",
+      "name": "DevicesLocations",
+      "filePath": "client/src/pages/DevicesLocations.jsx",
+      "lineRange": [
+        16,
+        73
+      ],
+      "summary": "Function DevicesLocations",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/DevicesLocations.jsx",
+      "type": "file",
+      "name": "DevicesLocations.jsx",
+      "filePath": "client/src/pages/DevicesLocations.jsx",
+      "summary": "Source code file client/src/pages/DevicesLocations.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/EmailVerifiedMessage.jsx:EmailVerifiedMessage",
+      "type": "function",
+      "name": "EmailVerifiedMessage",
+      "filePath": "client/src/pages/EmailVerifiedMessage.jsx",
+      "lineRange": [
+        3,
+        30
+      ],
+      "summary": "Function EmailVerifiedMessage",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/EmailVerifiedMessage.jsx",
+      "type": "file",
+      "name": "EmailVerifiedMessage.jsx",
+      "filePath": "client/src/pages/EmailVerifiedMessage.jsx",
+      "summary": "Source code file client/src/pages/EmailVerifiedMessage.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/Following.jsx:Following",
+      "type": "function",
+      "name": "Following",
+      "filePath": "client/src/pages/Following.jsx",
+      "lineRange": [
+        8,
+        52
+      ],
+      "summary": "Function Following",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/Following.jsx",
+      "type": "file",
+      "name": "Following.jsx",
+      "filePath": "client/src/pages/Following.jsx",
+      "summary": "Source code file client/src/pages/Following.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/ForgotPassword.jsx:ForgotPassword",
+      "type": "function",
+      "name": "ForgotPassword",
+      "filePath": "client/src/pages/ForgotPassword.jsx",
+      "lineRange": [
+        8,
+        142
+      ],
+      "summary": "Function ForgotPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/ForgotPassword.jsx",
+      "type": "file",
+      "name": "ForgotPassword.jsx",
+      "filePath": "client/src/pages/ForgotPassword.jsx",
+      "summary": "Source code file client/src/pages/ForgotPassword.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/Home.jsx",
+      "type": "file",
+      "name": "Home.jsx",
+      "filePath": "client/src/pages/Home.jsx",
+      "summary": "Source code file client/src/pages/Home.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/LoginVerified.jsx:LoginVerified",
+      "type": "function",
+      "name": "LoginVerified",
+      "filePath": "client/src/pages/LoginVerified.jsx",
+      "lineRange": [
+        7,
+        79
+      ],
+      "summary": "Function LoginVerified",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/LoginVerified.jsx",
+      "type": "file",
+      "name": "LoginVerified.jsx",
+      "filePath": "client/src/pages/LoginVerified.jsx",
+      "summary": "Source code file client/src/pages/LoginVerified.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/Moderator.jsx:Moderator",
+      "type": "function",
+      "name": "Moderator",
+      "filePath": "client/src/pages/Moderator.jsx",
+      "lineRange": [
+        8,
+        36
+      ],
+      "summary": "Function Moderator",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/Moderator.jsx",
+      "type": "file",
+      "name": "Moderator.jsx",
+      "filePath": "client/src/pages/Moderator.jsx",
+      "summary": "Source code file client/src/pages/Moderator.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/MyCommunities.jsx:MyCommunities",
+      "type": "function",
+      "name": "MyCommunities",
+      "filePath": "client/src/pages/MyCommunities.jsx",
+      "lineRange": [
+        7,
+        56
+      ],
+      "summary": "Function MyCommunities",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/MyCommunities.jsx",
+      "type": "file",
+      "name": "MyCommunities.jsx",
+      "filePath": "client/src/pages/MyCommunities.jsx",
+      "summary": "Source code file client/src/pages/MyCommunities.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/NotFound.jsx:NotFound",
+      "type": "function",
+      "name": "NotFound",
+      "filePath": "client/src/pages/NotFound.jsx",
+      "lineRange": [
+        3,
+        58
+      ],
+      "summary": "Function NotFound",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/NotFound.jsx",
+      "type": "file",
+      "name": "NotFound.jsx",
+      "filePath": "client/src/pages/NotFound.jsx",
+      "summary": "Source code file client/src/pages/NotFound.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/OwnPost.jsx:OwnPost",
+      "type": "function",
+      "name": "OwnPost",
+      "filePath": "client/src/pages/OwnPost.jsx",
+      "lineRange": [
+        10,
+        50
+      ],
+      "summary": "Function OwnPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/OwnPost.jsx",
+      "type": "file",
+      "name": "OwnPost.jsx",
+      "filePath": "client/src/pages/OwnPost.jsx",
+      "summary": "Source code file client/src/pages/OwnPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/Post.jsx:Post",
+      "type": "function",
+      "name": "Post",
+      "filePath": "client/src/pages/Post.jsx",
+      "lineRange": [
+        11,
+        55
+      ],
+      "summary": "Function Post",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/Post.jsx",
+      "type": "file",
+      "name": "Post.jsx",
+      "filePath": "client/src/pages/Post.jsx",
+      "summary": "Source code file client/src/pages/Post.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/Profile.jsx",
+      "type": "file",
+      "name": "Profile.jsx",
+      "filePath": "client/src/pages/Profile.jsx",
+      "summary": "Source code file client/src/pages/Profile.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/PublicProfile.jsx:PublicProfile",
+      "type": "function",
+      "name": "PublicProfile",
+      "filePath": "client/src/pages/PublicProfile.jsx",
+      "lineRange": [
+        18,
+        282
+      ],
+      "summary": "Function PublicProfile",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/pages/PublicProfile.jsx",
+      "type": "file",
+      "name": "PublicProfile.jsx",
+      "filePath": "client/src/pages/PublicProfile.jsx",
+      "summary": "Source code file client/src/pages/PublicProfile.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/pages/ReportedPost.jsx:ReportedPost",
+      "type": "function",
+      "name": "ReportedPost",
+      "filePath": "client/src/pages/ReportedPost.jsx",
+      "lineRange": [
+        9,
+        39
+      ],
+      "summary": "Function ReportedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/ReportedPost.jsx",
+      "type": "file",
+      "name": "ReportedPost.jsx",
+      "filePath": "client/src/pages/ReportedPost.jsx",
+      "summary": "Source code file client/src/pages/ReportedPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/ResetPassword.jsx:ResetPassword",
+      "type": "function",
+      "name": "ResetPassword",
+      "filePath": "client/src/pages/ResetPassword.jsx",
+      "lineRange": [
+        8,
+        140
+      ],
+      "summary": "Function ResetPassword",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/ResetPassword.jsx",
+      "type": "file",
+      "name": "ResetPassword.jsx",
+      "filePath": "client/src/pages/ResetPassword.jsx",
+      "summary": "Source code file client/src/pages/ResetPassword.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/Saved.jsx:Saved",
+      "type": "function",
+      "name": "Saved",
+      "filePath": "client/src/pages/Saved.jsx",
+      "lineRange": [
+        7,
+        40
+      ],
+      "summary": "Function Saved",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/pages/Saved.jsx",
+      "type": "file",
+      "name": "Saved.jsx",
+      "filePath": "client/src/pages/Saved.jsx",
+      "summary": "Source code file client/src/pages/Saved.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/pages/SignIn.jsx:SignIn",
+      "type": "function",
+      "name": "SignIn",
+      "filePath": "client/src/pages/SignIn.jsx",
+      "lineRange": [
+        11,
+        192
+      ],
+      "summary": "Function SignIn",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/SignIn.jsx",
+      "type": "file",
+      "name": "SignIn.jsx",
+      "filePath": "client/src/pages/SignIn.jsx",
+      "summary": "Source code file client/src/pages/SignIn.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/pages/SignUp.jsx:SignUpNew",
+      "type": "function",
+      "name": "SignUpNew",
+      "filePath": "client/src/pages/SignUp.jsx",
+      "lineRange": [
+        11,
+        341
+      ],
+      "summary": "Function SignUpNew",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/pages/SignUp.jsx",
+      "type": "file",
+      "name": "SignUp.jsx",
+      "filePath": "client/src/pages/SignUp.jsx",
+      "summary": "Source code file client/src/pages/SignUp.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/pages/VerifyEmail.jsx:VerifyEmail",
+      "type": "function",
+      "name": "VerifyEmail",
+      "filePath": "client/src/pages/VerifyEmail.jsx",
+      "lineRange": [
+        8,
+        112
+      ],
+      "summary": "Function VerifyEmail",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/pages/VerifyEmail.jsx",
+      "type": "file",
+      "name": "VerifyEmail.jsx",
+      "filePath": "client/src/pages/VerifyEmail.jsx",
+      "summary": "Source code file client/src/pages/VerifyEmail.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:client/src/pages/AccessDenied.jsx",
+      "target": "function:client/src/pages/AccessDenied.jsx:AccessDenied",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/AdminPanel.jsx",
+      "target": "function:client/src/pages/AdminPanel.jsx:AdminPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/AdminSignIn.jsx",
+      "target": "function:client/src/pages/AdminSignIn.jsx:AdminSignIn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/AllCommunities.jsx",
+      "target": "function:client/src/pages/AllCommunities.jsx:AllCommunities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/BlockDevice.jsx",
+      "target": "function:client/src/pages/BlockDevice.jsx:BlockDevice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/CommunityHome.jsx",
+      "target": "function:client/src/pages/CommunityHome.jsx:CommunityHome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/DevicesLocations.jsx",
+      "target": "function:client/src/pages/DevicesLocations.jsx:DevicesLocations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/EmailVerifiedMessage.jsx",
+      "target": "function:client/src/pages/EmailVerifiedMessage.jsx:EmailVerifiedMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/Following.jsx",
+      "target": "function:client/src/pages/Following.jsx:Following",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/ForgotPassword.jsx",
+      "target": "function:client/src/pages/ForgotPassword.jsx:ForgotPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/LoginVerified.jsx",
+      "target": "function:client/src/pages/LoginVerified.jsx:LoginVerified",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/Moderator.jsx",
+      "target": "function:client/src/pages/Moderator.jsx:Moderator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/MyCommunities.jsx",
+      "target": "function:client/src/pages/MyCommunities.jsx:MyCommunities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/NotFound.jsx",
+      "target": "function:client/src/pages/NotFound.jsx:NotFound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/OwnPost.jsx",
+      "target": "function:client/src/pages/OwnPost.jsx:OwnPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/Post.jsx",
+      "target": "function:client/src/pages/Post.jsx:Post",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/PublicProfile.jsx",
+      "target": "function:client/src/pages/PublicProfile.jsx:PublicProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/ReportedPost.jsx",
+      "target": "function:client/src/pages/ReportedPost.jsx:ReportedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/ResetPassword.jsx",
+      "target": "function:client/src/pages/ResetPassword.jsx:ResetPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/Saved.jsx",
+      "target": "function:client/src/pages/Saved.jsx:Saved",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/SignIn.jsx",
+      "target": "function:client/src/pages/SignIn.jsx:SignIn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/SignUp.jsx",
+      "target": "function:client/src/pages/SignUp.jsx:SignUpNew",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/pages/VerifyEmail.jsx",
+      "target": "function:client/src/pages/VerifyEmail.jsx:VerifyEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

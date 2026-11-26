@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "file:classifier_server/Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "filePath": "classifier_server/Dockerfile",
+      "summary": "Dockerfile for application deployment",
+      "tags": [
+        "containerization",
+        "infrastructure"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:classifier_server/Dockerfile",
+      "target": "file:classifier_server/Dockerfile",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

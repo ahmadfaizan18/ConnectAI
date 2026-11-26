@@ -1,0 +1,100 @@
+[
+  {
+    "id": "layer:presentation",
+    "name": "Presentation Layer",
+    "description": "Frontend React components, UI elements, and client-side logic that form the user interface",
+    "nodeIds": [
+      "file:client/src/index.jsx",
+      "file:client/src/App.jsx",
+      "file:client/src/routes.js",
+      "file:client/src/components",
+      "file:client/src/pages",
+      "file:client/src/redux/store.js",
+      "file:client/src/redux/rootReducer.js"
+    ]
+  },
+  {
+    "id": "layer:api",
+    "name": "API Layer",
+    "description": "Express.js REST controllers, routes, and API handlers that process client requests",
+    "nodeIds": [
+      "file:server/controllers/user.controller.js",
+      "file:server/controllers/post.controller.js",
+      "file:server/controllers/auth.controller.js",
+      "file:server/controllers/profile.controller.js",
+      "file:server/controllers/search.controller.js",
+      "file:server/controllers/community.controller.js",
+      "file:server/controllers/admin.controller.js",
+      "file:server/routes/user.route.js",
+      "file:server/routes/post.route.js",
+      "file:server/routes/auth.route.js",
+      "file:server/routes/community.route.js",
+      "file:server/routes/context-auth.route.js",
+      "file:server/middlewares/auth/adminAuth.js",
+      "file:server/middlewares/auth/decodeToken.js",
+      "file:server/middlewares/limiter/limiter.js",
+      "file:server/middlewares/logger/logInfo.js",
+      "file:server/middlewares/post/fileUpload.js",
+      "file:server/middlewares/post/postConfirmation.js",
+      "file:server/middlewares/post/userInputValidator.js",
+      "file:server/middlewares/users/avatarUpload.js",
+      "file:server/middlewares/users/usersValidator.js",
+      "file:server/middlewares/users/verifyEmail.js",
+      "file:server/middlewares/users/verifyLogin.js"
+    ]
+  },
+  {
+    "id": "layer:data",
+    "name": "Data Layer",
+    "description": "Mongoose models and database schemas that define the data structure and persistence",
+    "nodeIds": [
+      "file:server/models/user.model.js",
+      "file:server/models/post.model.js",
+      "file:server/models/comment.model.js",
+      "file:server/models/relationship.model.js",
+      "file:server/models/rule.model.js",
+      "file:server/models/suspiciousLogin.model.js",
+      "file:server/models/token.model.js",
+      "file:server/models/token.admin.model.js",
+      "file:server/models/preference.model.js",
+      "file:server/models/report.model.js",
+      "file:server/models/email.model.js",
+      "file:server/models/config.model.js",
+      "file:server/models/context.model.js",
+      "file:server/models/pendingPost.model.js"
+    ]
+  },
+  {
+    "id": "layer:infra",
+    "name": "Infrastructure Layer",
+    "description": "Docker configurations, deployment pipelines, and infrastructure as code for deployment",
+    "nodeIds": [
+      "file:classifier_server/Dockerfile"
+    ]
+  },
+  {
+    "id": "layer:config",
+    "name": "Configuration Layer",
+    "description": "Application configuration, environment variables, and build configuration files",
+    "nodeIds": [
+      "file:server/config/database.js",
+      "file:server/config/cloudinary.js",
+      "file:server/config/passport.js",
+      "file:client/tailwind.config.js",
+      "file:client/package.json",
+      "file:server/package.json",
+      "file:.github/ISSUE_TEMPLATE/bug_report.yml",
+      "file:server/.env.example"
+    ]
+  },
+  {
+    "id": "layer:docs",
+    "name": "Documentation Layer",
+    "description": "Project documentation, README, API guides, and references for onboarding and reference",
+    "nodeIds": [
+      "file:README.md",
+      "file:IMPLEMENTATION_PLAN.md",
+      "file:REVISED_IMPLEMENTATION_PLAN.md"
+    ]
+  }
+]

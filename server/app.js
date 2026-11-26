@@ -6,7 +6,6 @@
  * Email: neaz6160@gmail.com
  * Date: 19th June 2023
  */
-
 require("dotenv").config();
 const express = require("express");
 const adminRoutes = require("./routes/admin.route");

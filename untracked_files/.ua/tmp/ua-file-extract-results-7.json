@@ -1,0 +1,1589 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 25,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 25,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "client/src/components/form/PostForm.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 247,
+      "nonEmptyLines": 226,
+      "functions": [
+        {
+          "name": "PostForm",
+          "startLine": 11,
+          "endLine": 245,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PostForm",
+          "callee": "useDispatch",
+          "lineNumber": 12
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useState",
+          "lineNumber": 19
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useState",
+          "lineNumber": 21
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useSelector",
+          "lineNumber": 28
+        },
+        {
+          "caller": "handleContentChange",
+          "callee": "setFormData",
+          "lineNumber": 37
+        },
+        {
+          "caller": "handleFileChange",
+          "callee": "setFormData",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleFileChange",
+          "callee": "setFormData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "PostForm",
+          "callee": "useEffect",
+          "lineNumber": 63
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowInappropriateContentModal",
+          "lineNumber": 64
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowTopicConflictModal",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowEligibilityDetectionFailModal",
+          "lineNumber": 66
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.preventDefault",
+          "lineNumber": 70
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setFormData",
+          "lineNumber": 75
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "newPost.append",
+          "lineNumber": 83
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "newPost.append",
+          "lineNumber": 84
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "newPost.append",
+          "lineNumber": 85
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "newPost.append",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setFormData",
+          "lineNumber": 88
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 94
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "createPostAction",
+          "lineNumber": 94
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setFormData",
+          "lineNumber": 95
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.target.reset",
+          "lineNumber": 101
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setFormData",
+          "lineNumber": 103
+        },
+        {
+          "caller": "handleRemoveFile",
+          "callee": "setFormData",
+          "lineNumber": 111
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowInappropriateContentModal",
+          "lineNumber": 122
+        },
+        {
+          "caller": "PostForm",
+          "callee": "dispatch",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PostForm",
+          "callee": "clearCreatePostFail",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowTopicConflictModal",
+          "lineNumber": 131
+        },
+        {
+          "caller": "PostForm",
+          "callee": "dispatch",
+          "lineNumber": 132
+        },
+        {
+          "caller": "PostForm",
+          "callee": "clearCreatePostFail",
+          "lineNumber": 132
+        },
+        {
+          "caller": "PostForm",
+          "callee": "setShowEligibilityDetectionFailModal",
+          "lineNumber": 141
+        },
+        {
+          "caller": "PostForm",
+          "callee": "dispatch",
+          "lineNumber": 142
+        },
+        {
+          "caller": "PostForm",
+          "callee": "clearCreatePostFail",
+          "lineNumber": 142
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/home/MainSection.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 100,
+      "nonEmptyLines": 88,
+      "functions": [
+        {
+          "name": "LoadMoreButton",
+          "startLine": 13,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "MainSection",
+          "startLine": 23,
+          "endLine": 98,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MainSection",
+          "callee": "useDispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 25
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 26
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useSelector",
+          "lineNumber": 27
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 28
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useEffect",
+          "lineNumber": 32
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch(getPostsAction(LIMIT, 0)).finally",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MainSection",
+          "callee": "getPostsAction",
+          "lineNumber": 34
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setIsLoading",
+          "lineNumber": 35
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MainSection",
+          "callee": "clearPostsAction",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useCallback",
+          "lineNumber": 44
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setIsLoadMoreLoading",
+          "lineNumber": 45
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch(getPostsAction(LIMIT, posts.length)).finally",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MainSection",
+          "callee": "dispatch",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MainSection",
+          "callee": "getPostsAction",
+          "lineNumber": 46
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setIsLoadMoreLoading",
+          "lineNumber": 47
+        },
+        {
+          "caller": "MainSection",
+          "callee": "useMemo",
+          "lineNumber": 51
+        },
+        {
+          "caller": "MainSection",
+          "callee": "posts.map",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "ButtonLoadingSpinner",
+          "startLine": 1,
+          "endLine": 31,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/loader/CommonLoading.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 5,
+      "functions": [
+        {
+          "name": "CommonLoading",
+          "startLine": 3,
+          "endLine": 5,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/loader/FallbackLoading.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "FallbackLoading",
+          "startLine": 3,
+          "endLine": 9,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/BanUserModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "BanUserModal",
+          "startLine": 9,
+          "endLine": 88,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BanUserModal",
+          "callee": "useState",
+          "lineNumber": 10
+        },
+        {
+          "caller": "BanUserModal",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "banHandler",
+          "callee": "setBanning",
+          "lineNumber": 14
+        },
+        {
+          "caller": "banHandler",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "banHandler",
+          "callee": "banUserAction",
+          "lineNumber": 15
+        },
+        {
+          "caller": "banHandler",
+          "callee": "dispatch",
+          "lineNumber": 16
+        },
+        {
+          "caller": "banHandler",
+          "callee": "getComMembersAction",
+          "lineNumber": 16
+        },
+        {
+          "caller": "banHandler",
+          "callee": "setBanning",
+          "lineNumber": 17
+        },
+        {
+          "caller": "banHandler",
+          "callee": "onClose",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/ContextAuthModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "ContextAuthModal",
+          "startLine": 1,
+          "endLine": 66,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleCloseModal",
+          "callee": "setIsModalOpen",
+          "lineNumber": 8
+        },
+        {
+          "caller": "ContextAuthModal",
+          "callee": "setIsConsentGiven",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ContextAuthModal",
+          "callee": "handleCloseModal",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ContextAuthModal",
+          "callee": "setIsConsentGiven",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ContextAuthModal",
+          "callee": "handleCloseModal",
+          "lineNumber": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/DeleteModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 109,
+      "callGraph": [
+        {
+          "caller": "deleteHandler",
+          "callee": "setLoading",
+          "lineNumber": 14
+        },
+        {
+          "caller": "deleteHandler",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "deleteHandler",
+          "callee": "deletePostAction",
+          "lineNumber": 15
+        },
+        {
+          "caller": "deleteHandler",
+          "callee": "navigate",
+          "lineNumber": 16
+        },
+        {
+          "caller": "deleteHandler",
+          "callee": "setLoading",
+          "lineNumber": 17
+        },
+        {
+          "caller": "deleteHandler",
+          "callee": "onClose",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "EligibilityDetectionFailModal",
+          "startLine": 8,
+          "endLine": 70,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EligibilityDetectionFailModal",
+          "callee": "useDispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "EligibilityDetectionFailModal",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "handleDiscard",
+          "callee": "setIsProcessing",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleDiscard",
+          "callee": "dispatch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "handleDiscard",
+          "callee": "rejectPostAction",
+          "lineNumber": 18
+        },
+        {
+          "caller": "handleDiscard",
+          "callee": "setIsProcessing",
+          "lineNumber": 19
+        },
+        {
+          "caller": "handleDiscard",
+          "callee": "closeEligibilityDetectionFailModal",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleProcess",
+          "callee": "setIsProcessing",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleProcess",
+          "callee": "dispatch",
+          "lineNumber": 25
+        },
+        {
+          "caller": "handleProcess",
+          "callee": "confirmPostAction",
+          "lineNumber": 25
+        },
+        {
+          "caller": "handleProcess",
+          "callee": "setIsProcessing",
+          "lineNumber": 26
+        },
+        {
+          "caller": "handleProcess",
+          "callee": "closeEligibilityDetectionFailModal",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/InappropriatePostModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 50,
+      "functions": [
+        {
+          "name": "InappropriatePost",
+          "startLine": 3,
+          "endLine": 54,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleClose",
+          "callee": "closeInappropriateContentModal",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/JoinModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 114,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/LeaveModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "LeaveModal",
+          "startLine": 7,
+          "endLine": 83,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LeaveModal",
+          "callee": "useState",
+          "lineNumber": 8
+        },
+        {
+          "caller": "LeaveModal",
+          "callee": "useDispatch",
+          "lineNumber": 9
+        },
+        {
+          "caller": "LeaveModal",
+          "callee": "useNavigate",
+          "lineNumber": 10
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "setLeaving",
+          "lineNumber": 13
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "dispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "leaveFetchData",
+          "lineNumber": 14
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "setLeaving",
+          "lineNumber": 15
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "toggle",
+          "lineNumber": 16
+        },
+        {
+          "caller": "leaveCommunityHandler",
+          "callee": "navigate",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/ProfileUpdateModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 211,
+      "nonEmptyLines": 196,
+      "functions": [
+        {
+          "name": "ProfileUpdateModal",
+          "startLine": 34,
+          "endLine": 209,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "useDispatch",
+          "lineNumber": 35
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "useState",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "useState",
+          "lineNumber": 38
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "useState",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "useState",
+          "lineNumber": 40
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "setIsUpdating",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "dispatch",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "updateUserAction",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "dispatch",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "getUserAction",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "setBio",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "setLocation",
+          "lineNumber": 56
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "setInterests",
+          "lineNumber": 57
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "setIsUpdating",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleUpdateProfile",
+          "callee": "onClose",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "setBio",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "setLocation",
+          "lineNumber": 130
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "setInterests",
+          "lineNumber": 147
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "suggestedInterests.map",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ProfileUpdateModal",
+          "callee": "setInterests",
+          "lineNumber": 162
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/ReportPostModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "ReportPostModal",
+          "startLine": 8,
+          "endLine": 103,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReportPostModal",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "ReportPostModal",
+          "callee": "useState",
+          "lineNumber": 16
+        },
+        {
+          "caller": "ReportPostModal",
+          "callee": "useDispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "dispatch",
+          "lineNumber": 22
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "reportPostAction",
+          "lineNumber": 23
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "setReportedPost",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "onClose",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 33
+        },
+        {
+          "caller": "handleReportSubmit",
+          "callee": "onClose",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ReportPostModal",
+          "callee": "setReportReason",
+          "lineNumber": 68
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/TopicConflictModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "TopicConflictModal",
+          "startLine": 1,
+          "endLine": 40,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleClose",
+          "callee": "closeTopicConflictModal",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/modals/UnbanUserModal.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 83,
+      "functions": [
+        {
+          "name": "UnbanUserModal",
+          "startLine": 8,
+          "endLine": 85,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "UnbanUserModal",
+          "callee": "useState",
+          "lineNumber": 9
+        },
+        {
+          "caller": "UnbanUserModal",
+          "callee": "useDispatch",
+          "lineNumber": 10
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "setUnbanning",
+          "lineNumber": 13
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "dispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "unbanUserAction",
+          "lineNumber": 14
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "getComMembersAction",
+          "lineNumber": 15
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "setUnbanning",
+          "lineNumber": 16
+        },
+        {
+          "caller": "unbanHandler",
+          "callee": "onClose",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/BannerMembersList.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "BannerMembersList",
+          "startLine": 10,
+          "endLine": 93,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BannerMembersList",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "useLocation",
+          "lineNumber": 12
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "location.pathname.split",
+          "lineNumber": 13
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "toggleUnbanUserModal",
+          "callee": "setBanUserModalVisibility",
+          "lineNumber": 17
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "useEffect",
+          "lineNumber": 23
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "getComMembersAction",
+          "lineNumber": 24
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "useSelector",
+          "lineNumber": 28
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "bannedUsers.map",
+          "lineNumber": 39
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "new Date(bannedMember.createdAt).toDateString",
+          "lineNumber": 65
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "toggleUnbanUserModal",
+          "lineNumber": 71
+        },
+        {
+          "caller": "BannerMembersList",
+          "callee": "toggleUnbanUserModal",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/MainSection.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "MainSection",
+          "startLine": 6,
+          "endLine": 59,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MainSection",
+          "callee": "useState",
+          "lineNumber": 7
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setActiveTab",
+          "lineNumber": 26
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setActiveTab",
+          "lineNumber": 36
+        },
+        {
+          "caller": "MainSection",
+          "callee": "setActiveTab",
+          "lineNumber": 47
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/MembersList.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "MembersList",
+          "startLine": 10,
+          "endLine": 99,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MembersList",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "MembersList",
+          "callee": "useLocation",
+          "lineNumber": 12
+        },
+        {
+          "caller": "MembersList",
+          "callee": "location.pathname.split",
+          "lineNumber": 13
+        },
+        {
+          "caller": "MembersList",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "toggleBanUserModal",
+          "callee": "setBanUserModalVisibility",
+          "lineNumber": 17
+        },
+        {
+          "caller": "MembersList",
+          "callee": "useEffect",
+          "lineNumber": 23
+        },
+        {
+          "caller": "MembersList",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MembersList",
+          "callee": "getComMembersAction",
+          "lineNumber": 24
+        },
+        {
+          "caller": "MembersList",
+          "callee": "useSelector",
+          "lineNumber": 27
+        },
+        {
+          "caller": "MembersList",
+          "callee": "communityMembers.map",
+          "lineNumber": 40
+        },
+        {
+          "caller": "MembersList",
+          "callee": "new Date(member.createdAt).toDateString",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MembersList",
+          "callee": "toggleBanUserModal",
+          "lineNumber": 74
+        },
+        {
+          "caller": "MembersList",
+          "callee": "toggleBanUserModal",
+          "lineNumber": 87
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/ModeratorProfile.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "ModeratorProfile",
+          "startLine": 6,
+          "endLine": 35,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ModeratorProfile",
+          "callee": "useDispatch",
+          "lineNumber": 7
+        },
+        {
+          "caller": "ModeratorProfile",
+          "callee": "useEffect",
+          "lineNumber": 8
+        },
+        {
+          "caller": "ModeratorProfile",
+          "callee": "dispatch",
+          "lineNumber": 9
+        },
+        {
+          "caller": "ModeratorProfile",
+          "callee": "getModProfileAction",
+          "lineNumber": 9
+        },
+        {
+          "caller": "ModeratorProfile",
+          "callee": "useSelector",
+          "lineNumber": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/ModeratorsList.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "ModeratorsList",
+          "startLine": 9,
+          "endLine": 54,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ModeratorsList",
+          "callee": "useDispatch",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "useLocation",
+          "lineNumber": 11
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "location.pathname.split",
+          "lineNumber": 12
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "useEffect",
+          "lineNumber": 13
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "dispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "getComModsAction",
+          "lineNumber": 14
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "useSelector",
+          "lineNumber": 16
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "communityMods.map",
+          "lineNumber": 23
+        },
+        {
+          "caller": "ModeratorsList",
+          "callee": "new Date(moderator.createdAt).toDateString",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/ReportedPost.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "ReportedPost",
+          "startLine": 4,
+          "endLine": 58,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReportedPost",
+          "callee": "useNavigate",
+          "lineNumber": 5
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "useParams",
+          "lineNumber": 7
+        },
+        {
+          "caller": "handleNavigateToPost",
+          "callee": "navigate",
+          "lineNumber": 12
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "reportedBy.slice(0, 3).map",
+          "lineNumber": 24
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "reportedBy.slice",
+          "lineNumber": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/ReportedPosts.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "ReportedPosts",
+          "startLine": 7,
+          "endLine": 33,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReportedPosts",
+          "callee": "useDispatch",
+          "lineNumber": 8
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "useParams",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "useEffect",
+          "lineNumber": 12
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "dispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "getReportedPostsAction",
+          "lineNumber": 13
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "useSelector",
+          "lineNumber": 16
+        },
+        {
+          "caller": "ReportedPosts",
+          "callee": "reportedPosts.map",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/Rightbar.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "Rightbar",
+          "startLine": 3,
+          "endLine": 9,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/components/moderator/ViewReportedPost.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 78,
+      "functions": [
+        {
+          "name": "ViewReportedPost",
+          "startLine": 7,
+          "endLine": 86,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ViewReportedPost",
+          "callee": "useDispatch",
+          "lineNumber": 8
+        },
+        {
+          "caller": "ViewReportedPost",
+          "callee": "useNavigate",
+          "lineNumber": 9
+        },
+        {
+          "caller": "onRemove",
+          "callee": "dispatch",
+          "lineNumber": 12
+        },
+        {
+          "caller": "onRemove",
+          "callee": "deletePostAction",
+          "lineNumber": 12
+        },
+        {
+          "caller": "onRemove",
+          "callee": "navigate",
+          "lineNumber": 13
+        },
+        {
+          "caller": "onNoAction",
+          "callee": "dispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "onNoAction",
+          "callee": "removeReportedPostAction",
+          "lineNumber": 17
+        },
+        {
+          "caller": "onNoAction",
+          "callee": "navigate",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

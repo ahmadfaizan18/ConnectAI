@@ -1,0 +1,183 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "client/src/pages/AccessDenied.jsx",
+      "language": "javascript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/AdminPanel.jsx",
+      "language": "javascript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/AdminSignIn.jsx",
+      "language": "javascript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/AllCommunities.jsx",
+      "language": "javascript",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/BlockDevice.jsx",
+      "language": "javascript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/CommunityHome.jsx",
+      "language": "javascript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/DevicesLocations.jsx",
+      "language": "javascript",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/EmailVerifiedMessage.jsx",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Following.jsx",
+      "language": "javascript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/ForgotPassword.jsx",
+      "language": "javascript",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Home.jsx",
+      "language": "javascript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/LoginVerified.jsx",
+      "language": "javascript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Moderator.jsx",
+      "language": "javascript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/MyCommunities.jsx",
+      "language": "javascript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/NotFound.jsx",
+      "language": "javascript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/OwnPost.jsx",
+      "language": "javascript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Post.jsx",
+      "language": "javascript",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Profile.jsx",
+      "language": "javascript",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/PublicProfile.jsx",
+      "language": "javascript",
+      "sizeLines": 284,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/ReportedPost.jsx",
+      "language": "javascript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/ResetPassword.jsx",
+      "language": "javascript",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/Saved.jsx",
+      "language": "javascript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/SignIn.jsx",
+      "language": "javascript",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/SignUp.jsx",
+      "language": "javascript",
+      "sizeLines": 341,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/pages/VerifyEmail.jsx",
+      "language": "javascript",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "client/src/pages/AccessDenied.jsx": [],
+    "client/src/pages/AdminPanel.jsx": [],
+    "client/src/pages/AdminSignIn.jsx": [],
+    "client/src/pages/AllCommunities.jsx": [],
+    "client/src/pages/BlockDevice.jsx": [],
+    "client/src/pages/CommunityHome.jsx": [],
+    "client/src/pages/DevicesLocations.jsx": [],
+    "client/src/pages/EmailVerifiedMessage.jsx": [],
+    "client/src/pages/Following.jsx": [],
+    "client/src/pages/ForgotPassword.jsx": [],
+    "client/src/pages/Home.jsx": [],
+    "client/src/pages/LoginVerified.jsx": [],
+    "client/src/pages/Moderator.jsx": [],
+    "client/src/pages/MyCommunities.jsx": [],
+    "client/src/pages/NotFound.jsx": [],
+    "client/src/pages/OwnPost.jsx": [],
+    "client/src/pages/Post.jsx": [],
+    "client/src/pages/Profile.jsx": [],
+    "client/src/pages/PublicProfile.jsx": [],
+    "client/src/pages/ReportedPost.jsx": [],
+    "client/src/pages/ResetPassword.jsx": [],
+    "client/src/pages/Saved.jsx": [],
+    "client/src/pages/SignIn.jsx": [],
+    "client/src/pages/SignUp.jsx": [],
+    "client/src/pages/VerifyEmail.jsx": []
+  },
+  "neighborMap": {}
+}

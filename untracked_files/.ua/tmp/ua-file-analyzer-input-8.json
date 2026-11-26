@@ -1,0 +1,183 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "client/src/components/post/CommentSidebar.jsx",
+      "language": "javascript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/Like.jsx",
+      "language": "javascript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/Post.jsx",
+      "language": "javascript",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/PostOnProfile.jsx",
+      "language": "javascript",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/PostView.jsx",
+      "language": "javascript",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/Save.jsx",
+      "language": "javascript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/post/SavedPost.jsx",
+      "language": "javascript",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/BlockedDevicesLocations.jsx",
+      "language": "javascript",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/OwnInfoCard.jsx",
+      "language": "javascript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/OwnProfileCard.jsx",
+      "language": "javascript",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/PrimaryDevicesLocations.jsx",
+      "language": "javascript",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/PublicPost.jsx",
+      "language": "javascript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/PublicProfileCard.jsx",
+      "language": "javascript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/TrustedDevicesLocations.jsx",
+      "language": "javascript",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/profile/UserProfile.jsx",
+      "language": "javascript",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/CurrentTime.jsx",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/Leftbar.jsx",
+      "language": "javascript",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/Navbar.jsx",
+      "language": "javascript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/Rightbar.jsx",
+      "language": "javascript",
+      "sizeLines": 204,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/Search.jsx",
+      "language": "javascript",
+      "sizeLines": 263,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/shared/Tooltip.jsx",
+      "language": "javascript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/hooks/useCommunityData.js",
+      "language": "javascript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/index.css",
+      "language": "css",
+      "sizeLines": 175,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "client/src/index.jsx",
+      "language": "javascript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/middlewares/tokenMiddleware.js",
+      "language": "javascript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "client/src/components/post/CommentSidebar.jsx": [],
+    "client/src/components/post/Like.jsx": [],
+    "client/src/components/post/Post.jsx": [],
+    "client/src/components/post/PostOnProfile.jsx": [],
+    "client/src/components/post/PostView.jsx": [],
+    "client/src/components/post/Save.jsx": [],
+    "client/src/components/post/SavedPost.jsx": [],
+    "client/src/components/profile/BlockedDevicesLocations.jsx": [],
+    "client/src/components/profile/OwnInfoCard.jsx": [],
+    "client/src/components/profile/OwnProfileCard.jsx": [],
+    "client/src/components/profile/PrimaryDevicesLocations.jsx": [],
+    "client/src/components/profile/PublicPost.jsx": [],
+    "client/src/components/profile/PublicProfileCard.jsx": [],
+    "client/src/components/profile/TrustedDevicesLocations.jsx": [],
+    "client/src/components/profile/UserProfile.jsx": [],
+    "client/src/components/shared/CurrentTime.jsx": [],
+    "client/src/components/shared/Leftbar.jsx": [],
+    "client/src/components/shared/Navbar.jsx": [],
+    "client/src/components/shared/Rightbar.jsx": [],
+    "client/src/components/shared/Search.jsx": [],
+    "client/src/components/shared/Tooltip.jsx": [],
+    "client/src/hooks/useCommunityData.js": [],
+    "client/src/index.css": [],
+    "client/src/index.jsx": [],
+    "client/src/middlewares/tokenMiddleware.js": []
+  },
+  "neighborMap": {}
+}

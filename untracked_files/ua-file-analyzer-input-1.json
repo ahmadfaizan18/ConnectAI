@@ -1,0 +1,10 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {"path": "classifier_server/Dockerfile", "language": "dockerfile", "sizeLines": 16, "fileCategory": "infra"}
+  ],
+  "batchImportData": {
+    "classifier_server/Dockerfile": ["classifier_server/Dockerfile"]
+  },
+  "neighborMap": {}
+}

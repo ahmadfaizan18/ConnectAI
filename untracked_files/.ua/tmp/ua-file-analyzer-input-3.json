@@ -1,0 +1,29 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "client/public/index.html",
+      "language": "html",
+      "sizeLines": 38,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "client/public/manifest.json",
+      "language": "json",
+      "sizeLines": 25,
+      "fileCategory": "config"
+    },
+    {
+      "path": "client/public/robots.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "client/public/index.html": [],
+    "client/public/manifest.json": [],
+    "client/public/robots.txt": []
+  },
+  "neighborMap": {}
+}

@@ -1,0 +1,10 @@
+const fs = require('fs');
+const d = JSON.parse(fs.readFileSync('C:\\Users\\lenovo\\Desktop\\SocialEcho\\.ua\\intermediate\\knowledge-graph.json', 'utf8'));
+console.log('Total nodes:', d.nodes.length);
+console.log('Total edges:', d.edges.length);
+const nodeTypes = {};
+const edgeTypes = {};
+d.nodes.forEach(n => { nodeTypes[n.type] = (nodeTypes[n.type] || 0) + 1; });
+d.edges.forEach(e => { edgeTypes[e.type] = (edgeTypes[e.type] || 0) + 1; });
+console.log('Node types:', nodeTypes);
+console.log('Edge types:', edgeTypes);

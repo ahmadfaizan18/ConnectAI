@@ -1,0 +1,2252 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 25,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 25,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "client/src/pages/AccessDenied.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "AccessDenied",
+          "startLine": 3,
+          "endLine": 39,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/AdminPanel.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "functions": [
+        {
+          "name": "AdminPanel",
+          "startLine": 9,
+          "endLine": 47,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AdminPanel",
+          "callee": "useDispatch",
+          "lineNumber": 10
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "useNavigate",
+          "lineNumber": 11
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "useSelector",
+          "lineNumber": 13
+        },
+        {
+          "caller": "handleTabClick",
+          "callee": "setActiveTab",
+          "lineNumber": 16
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "useEffect",
+          "lineNumber": 19
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "dispatch(logoutAction()).then",
+          "lineNumber": 21
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "dispatch",
+          "lineNumber": 21
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "logoutAction",
+          "lineNumber": 21
+        },
+        {
+          "caller": "AdminPanel",
+          "callee": "navigate",
+          "lineNumber": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/AdminSignIn.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 91,
+      "functions": [
+        {
+          "name": "AdminSignIn",
+          "startLine": 9,
+          "endLine": 99,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AdminSignIn",
+          "callee": "useDispatch",
+          "lineNumber": 10
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "useNavigate",
+          "lineNumber": 11
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "useSelector",
+          "lineNumber": 16
+        },
+        {
+          "caller": "handleUsernameChange",
+          "callee": "setUsername",
+          "lineNumber": 19
+        },
+        {
+          "caller": "handlePasswordChange",
+          "callee": "setPassword",
+          "lineNumber": 23
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setSigningIn",
+          "lineNumber": 27
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "e.preventDefault",
+          "lineNumber": 28
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch(signInAction(data)).then",
+          "lineNumber": 34
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 34
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "signInAction",
+          "lineNumber": 34
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setSigningIn",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "navigate",
+          "lineNumber": 36
+        },
+        {
+          "caller": "AdminSignIn",
+          "callee": "handleSubmit",
+          "lineNumber": 84
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/AllCommunities.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "AllCommunities",
+          "startLine": 7,
+          "endLine": 46,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AllCommunities",
+          "callee": "useDispatch",
+          "lineNumber": 8
+        },
+        {
+          "caller": "AllCommunities",
+          "callee": "useSelector",
+          "lineNumber": 10
+        },
+        {
+          "caller": "AllCommunities",
+          "callee": "useEffect",
+          "lineNumber": 14
+        },
+        {
+          "caller": "AllCommunities",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "AllCommunities",
+          "callee": "getNotJoinedCommunitiesAction",
+          "lineNumber": 15
+        },
+        {
+          "caller": "AllCommunities",
+          "callee": "notJoinedCommunities?.map",
+          "lineNumber": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/BlockDevice.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 90,
+      "functions": [
+        {
+          "name": "BlockDevice",
+          "startLine": 8,
+          "endLine": 94,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BlockDevice",
+          "callee": "useState",
+          "lineNumber": 9
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "useNavigate",
+          "lineNumber": 10
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "useLocation",
+          "lineNumber": 11
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "searchParams.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "searchParams.get",
+          "lineNumber": 15
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "useCallback",
+          "lineNumber": 17
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "setLoading",
+          "lineNumber": 18
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "axios\r\n      .get(blockLink)\r\n      .then((res) => {\r\n        if (res.status === 200) {\r\n          setLoading(false);\r\n          navigate(\"/signin\");\r\n        }\r\n      })\r\n      .catch",
+          "lineNumber": 20
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "axios\r\n      .get(blockLink)\r\n      .then",
+          "lineNumber": 20
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "axios\r\n      .get",
+          "lineNumber": 20
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "setLoading",
+          "lineNumber": 24
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "navigate",
+          "lineNumber": 25
+        },
+        {
+          "caller": "BlockDevice",
+          "callee": "setLoading",
+          "lineNumber": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/CommunityHome.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "CommunityHome",
+          "startLine": 9,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommunityHome",
+          "callee": "useNavigate",
+          "lineNumber": 10
+        },
+        {
+          "caller": "CommunityHome",
+          "callee": "useParams",
+          "lineNumber": 11
+        },
+        {
+          "caller": "CommunityHome",
+          "callee": "useSelector",
+          "lineNumber": 13
+        },
+        {
+          "caller": "CommunityHome",
+          "callee": "joinedCommunities?.some",
+          "lineNumber": 14
+        },
+        {
+          "caller": "CommunityHome",
+          "callee": "useEffect",
+          "lineNumber": 18
+        },
+        {
+          "caller": "CommunityHome",
+          "callee": "navigate",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/DevicesLocations.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 75,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "DevicesLocations",
+          "startLine": 16,
+          "endLine": 73,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DevicesLocations",
+          "callee": "useDispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useEffect",
+          "lineNumber": 20
+        },
+        {
+          "caller": "fetchData",
+          "callee": "dispatch",
+          "lineNumber": 22
+        },
+        {
+          "caller": "fetchData",
+          "callee": "getUserPreferencesAction",
+          "lineNumber": 22
+        },
+        {
+          "caller": "fetchData",
+          "callee": "dispatch",
+          "lineNumber": 23
+        },
+        {
+          "caller": "fetchData",
+          "callee": "getContextAuthDataAction",
+          "lineNumber": 23
+        },
+        {
+          "caller": "fetchData",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "fetchData",
+          "callee": "getTrustedContextAuthDataAction",
+          "lineNumber": 24
+        },
+        {
+          "caller": "fetchData",
+          "callee": "dispatch",
+          "lineNumber": 25
+        },
+        {
+          "caller": "fetchData",
+          "callee": "getBlockedAuthContextDataAction",
+          "lineNumber": 25
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "fetchData().then",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "fetchData",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "setDateFetched",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useSelector",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useSelector",
+          "lineNumber": 31
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useSelector",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DevicesLocations",
+          "callee": "useSelector",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/EmailVerifiedMessage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "EmailVerifiedMessage",
+          "startLine": 3,
+          "endLine": 30,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmailVerifiedMessage",
+          "callee": "useNavigate",
+          "lineNumber": 4
+        },
+        {
+          "caller": "EmailVerifiedMessage",
+          "callee": "navigate",
+          "lineNumber": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Following.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "Following",
+          "startLine": 8,
+          "endLine": 52,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Following",
+          "callee": "useDispatch",
+          "lineNumber": 9
+        },
+        {
+          "caller": "Following",
+          "callee": "useState",
+          "lineNumber": 10
+        },
+        {
+          "caller": "Following",
+          "callee": "useSelector",
+          "lineNumber": 11
+        },
+        {
+          "caller": "Following",
+          "callee": "useEffect",
+          "lineNumber": 13
+        },
+        {
+          "caller": "fetchFollowingUsers",
+          "callee": "setLoading",
+          "lineNumber": 15
+        },
+        {
+          "caller": "fetchFollowingUsers",
+          "callee": "dispatch",
+          "lineNumber": 16
+        },
+        {
+          "caller": "fetchFollowingUsers",
+          "callee": "getFollowingUsersAction",
+          "lineNumber": 16
+        },
+        {
+          "caller": "fetchFollowingUsers",
+          "callee": "setLoading",
+          "lineNumber": 17
+        },
+        {
+          "caller": "Following",
+          "callee": "fetchFollowingUsers",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Following",
+          "callee": "followingUsers.map",
+          "lineNumber": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/ForgotPassword.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 143,
+      "nonEmptyLines": 139,
+      "functions": [
+        {
+          "name": "ForgotPassword",
+          "startLine": 8,
+          "endLine": 142,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ForgotPassword",
+          "callee": "useState",
+          "lineNumber": 9
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "useState",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "useState",
+          "lineNumber": 11
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "useDispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.preventDefault",
+          "lineNumber": 17
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 18
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 19
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setMessage",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "forgotPasswordAction",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 26
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setMessage",
+          "lineNumber": 28
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "forgotPasswordAction",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 37
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setMessage",
+          "lineNumber": 39
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 46
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "setEmail",
+          "lineNumber": 90
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "setUsername",
+          "lineNumber": 106
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Home.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "functions": [
+        {
+          "name": "Home",
+          "startLine": 4,
+          "endLine": 12,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Home",
+          "callee": "useSelector",
+          "lineNumber": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/LoginVerified.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 74,
+      "functions": [
+        {
+          "name": "LoginVerified",
+          "startLine": 7,
+          "endLine": 79,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LoginVerified",
+          "callee": "useState",
+          "lineNumber": 8
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "useNavigate",
+          "lineNumber": 9
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "useLocation",
+          "lineNumber": 10
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "searchParams.get",
+          "lineNumber": 13
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "searchParams.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "useCallback",
+          "lineNumber": 16
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "axios\r\n      .get(verifyUrl)\r\n      .then((res) => {\r\n        if (res.status === 200) {\r\n          setIsVerified(true);\r\n        }\r\n      })\r\n      .catch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "axios\r\n      .get(verifyUrl)\r\n      .then",
+          "lineNumber": 18
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "axios\r\n      .get",
+          "lineNumber": 18
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "setIsVerified",
+          "lineNumber": 22
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "setIsVerified",
+          "lineNumber": 26
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "useEffect",
+          "lineNumber": 30
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "handleVerify",
+          "lineNumber": 33
+        },
+        {
+          "caller": "LoginVerified",
+          "callee": "navigate",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Moderator.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "Moderator",
+          "startLine": 8,
+          "endLine": 36,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Moderator",
+          "callee": "useNavigate",
+          "lineNumber": 9
+        },
+        {
+          "caller": "Moderator",
+          "callee": "useSelector",
+          "lineNumber": 10
+        },
+        {
+          "caller": "Moderator",
+          "callee": "useEffect",
+          "lineNumber": 12
+        },
+        {
+          "caller": "Moderator",
+          "callee": "navigate",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/MyCommunities.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 50,
+      "functions": [
+        {
+          "name": "MyCommunities",
+          "startLine": 7,
+          "endLine": 56,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MyCommunities",
+          "callee": "useDispatch",
+          "lineNumber": 8
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "useState",
+          "lineNumber": 9
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "useSelector",
+          "lineNumber": 11
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "useEffect",
+          "lineNumber": 15
+        },
+        {
+          "caller": "fetchData",
+          "callee": "dispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "fetchData",
+          "callee": "getJoinedCommunitiesAction",
+          "lineNumber": 17
+        },
+        {
+          "caller": "fetchData",
+          "callee": "setLoading",
+          "lineNumber": 18
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "fetchData",
+          "lineNumber": 20
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "useMemo",
+          "lineNumber": 23
+        },
+        {
+          "caller": "MyCommunities",
+          "callee": "joinedCommunities.map",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/NotFound.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "NotFound",
+          "startLine": 3,
+          "endLine": 58,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NotFound",
+          "callee": "useNavigate",
+          "lineNumber": 4
+        },
+        {
+          "caller": "NotFound",
+          "callee": "navigate",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/OwnPost.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "OwnPost",
+          "startLine": 10,
+          "endLine": 50,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OwnPost",
+          "callee": "useParams",
+          "lineNumber": 11
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useDispatch",
+          "lineNumber": 12
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useNavigate",
+          "lineNumber": 13
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useSelector",
+          "lineNumber": 15
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useSelector",
+          "lineNumber": 17
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "state.community?.joinedCommunities?.map",
+          "lineNumber": 18
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useEffect",
+          "lineNumber": 21
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "dispatch",
+          "lineNumber": 22
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "getOwnPostAction",
+          "lineNumber": 22
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useSelector",
+          "lineNumber": 25
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useMemo",
+          "lineNumber": 27
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "joinedCommunities?.includes",
+          "lineNumber": 28
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "useEffect",
+          "lineNumber": 31
+        },
+        {
+          "caller": "OwnPost",
+          "callee": "navigate",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Post.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "Post",
+          "startLine": 11,
+          "endLine": 55,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Post",
+          "callee": "useParams",
+          "lineNumber": 12
+        },
+        {
+          "caller": "Post",
+          "callee": "useDispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "Post",
+          "callee": "useNavigate",
+          "lineNumber": 14
+        },
+        {
+          "caller": "Post",
+          "callee": "useSelector",
+          "lineNumber": 16
+        },
+        {
+          "caller": "Post",
+          "callee": "useSelector",
+          "lineNumber": 18
+        },
+        {
+          "caller": "Post",
+          "callee": "state.community?.joinedCommunities?.map",
+          "lineNumber": 19
+        },
+        {
+          "caller": "Post",
+          "callee": "useEffect",
+          "lineNumber": 22
+        },
+        {
+          "caller": "Post",
+          "callee": "dispatch",
+          "lineNumber": 23
+        },
+        {
+          "caller": "Post",
+          "callee": "getPostAction",
+          "lineNumber": 23
+        },
+        {
+          "caller": "Post",
+          "callee": "dispatch",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Post",
+          "callee": "clearPostAction",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Post",
+          "callee": "useSelector",
+          "lineNumber": 30
+        },
+        {
+          "caller": "Post",
+          "callee": "useMemo",
+          "lineNumber": 32
+        },
+        {
+          "caller": "Post",
+          "callee": "joinedCommunities?.includes",
+          "lineNumber": 33
+        },
+        {
+          "caller": "Post",
+          "callee": "useEffect",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Post",
+          "callee": "navigate",
+          "lineNumber": 38
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Profile.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 11,
+      "functions": [
+        {
+          "name": "Profile",
+          "startLine": 4,
+          "endLine": 12,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Profile",
+          "callee": "useSelector",
+          "lineNumber": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/PublicProfile.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 284,
+      "nonEmptyLines": 265,
+      "functions": [
+        {
+          "name": "PublicProfile",
+          "startLine": 18,
+          "endLine": 282,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PublicProfile",
+          "callee": "useLocation",
+          "lineNumber": 19
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useDispatch",
+          "lineNumber": 20
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useNavigate",
+          "lineNumber": 21
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useState",
+          "lineNumber": 23
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useState",
+          "lineNumber": 24
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useSelector",
+          "lineNumber": 26
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useSelector",
+          "lineNumber": 27
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useSelector",
+          "lineNumber": 28
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useSelector",
+          "lineNumber": 29
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "location.pathname.split",
+          "lineNumber": 33
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useEffect",
+          "lineNumber": 35
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "dispatch",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "getPublicUserAction",
+          "lineNumber": 36
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "useEffect",
+          "lineNumber": 39
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "navigate",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "setUnfollowLoading",
+          "lineNumber": 46
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "dispatch",
+          "lineNumber": 47
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "unfollowUserAction",
+          "lineNumber": 47
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "dispatch",
+          "lineNumber": 48
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "getPublicUsersAction",
+          "lineNumber": 48
+        },
+        {
+          "caller": "handleUnfollow",
+          "callee": "setUnfollowLoading",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "setFollowLoading",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "dispatch",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "followUserAction",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "dispatch",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "getPublicUsersAction",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleFollow",
+          "callee": "setFollowLoading",
+          "lineNumber": 56
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "handleUnfollow",
+          "lineNumber": 134
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "handleFollow",
+          "lineNumber": 140
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "commonCommunities?.slice(0, 1).map",
+          "lineNumber": 231
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "commonCommunities?.slice",
+          "lineNumber": 231
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "commonCommunities\r\n                      ?.slice(1)\r\n                      .map((c) => `${c.name}`)\r\n                      .join",
+          "lineNumber": 251
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "commonCommunities\r\n                      ?.slice(1)\r\n                      .map",
+          "lineNumber": 251
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "commonCommunities\r\n                      ?.slice",
+          "lineNumber": 251
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "interests.split(\",\").map",
+          "lineNumber": 265
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "interests.split",
+          "lineNumber": 265
+        },
+        {
+          "caller": "PublicProfile",
+          "callee": "interest.trim",
+          "lineNumber": 270
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/ReportedPost.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 34,
+      "functions": [
+        {
+          "name": "ReportedPost",
+          "startLine": 9,
+          "endLine": 39,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ReportedPost",
+          "callee": "useLocation",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "useEffect",
+          "lineNumber": 14
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "getPostAction",
+          "lineNumber": 15
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "dispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "clearPostAction",
+          "lineNumber": 17
+        },
+        {
+          "caller": "ReportedPost",
+          "callee": "useSelector",
+          "lineNumber": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/ResetPassword.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 142,
+      "nonEmptyLines": 132,
+      "functions": [
+        {
+          "name": "ResetPassword",
+          "startLine": 8,
+          "endLine": 140,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ResetPassword",
+          "callee": "useLocation",
+          "lineNumber": 9
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useNavigate",
+          "lineNumber": 10
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useDispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "searchParams.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "searchParams.get",
+          "lineNumber": 15
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useState",
+          "lineNumber": 17
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useState",
+          "lineNumber": 19
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "useState",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.preventDefault",
+          "lineNumber": 43
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 44
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 47
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 56
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 57
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "resetPasswordAction",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setError",
+          "lineNumber": 61
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 62
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 65
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "navigate",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "setNewPassword",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ResetPassword",
+          "callee": "setConfirmPassword",
+          "lineNumber": 106
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/Saved.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "Saved",
+          "startLine": 7,
+          "endLine": 40,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Saved",
+          "callee": "useDispatch",
+          "lineNumber": 8
+        },
+        {
+          "caller": "Saved",
+          "callee": "useEffect",
+          "lineNumber": 10
+        },
+        {
+          "caller": "Saved",
+          "callee": "dispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "Saved",
+          "callee": "getSavedPostsAction",
+          "lineNumber": 11
+        },
+        {
+          "caller": "Saved",
+          "callee": "useSelector",
+          "lineNumber": 14
+        },
+        {
+          "caller": "Saved",
+          "callee": "savedPosts.reverse().map",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Saved",
+          "callee": "savedPosts.reverse",
+          "lineNumber": 25
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/SignIn.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 193,
+      "nonEmptyLines": 182,
+      "functions": [
+        {
+          "name": "SignIn",
+          "startLine": 11,
+          "endLine": 192,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SignIn",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useDispatch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useNavigate",
+          "lineNumber": 18
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useSelector",
+          "lineNumber": 20
+        },
+        {
+          "caller": "SignIn",
+          "callee": "useSelector",
+          "lineNumber": 21
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.preventDefault",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 25
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoadingText",
+          "lineNumber": 26
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 28
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setTimeout",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoadingText",
+          "lineNumber": 31
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "signInAction",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 36
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "clearTimeout",
+          "lineNumber": 37
+        },
+        {
+          "caller": "handleClearMessage",
+          "callee": "dispatch",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleClearMessage",
+          "callee": "clearMessage",
+          "lineNumber": 41
+        },
+        {
+          "caller": "SignIn",
+          "callee": "Array.isArray",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SignIn",
+          "callee": "signInError.map",
+          "lineNumber": 71
+        },
+        {
+          "caller": "SignIn",
+          "callee": "setUsername",
+          "lineNumber": 123
+        },
+        {
+          "caller": "SignIn",
+          "callee": "setPassword",
+          "lineNumber": 156
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/SignUp.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 342,
+      "nonEmptyLines": 320,
+      "functions": [
+        {
+          "name": "SignUpNew",
+          "startLine": 11,
+          "endLine": 341,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 12
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 13
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 15
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 16
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 17
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useNavigate",
+          "lineNumber": 20
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useDispatch",
+          "lineNumber": 21
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useSelector",
+          "lineNumber": 23
+        },
+        {
+          "caller": "handleNameChange",
+          "callee": "setName",
+          "lineNumber": 26
+        },
+        {
+          "caller": "handleUsernameChange",
+          "callee": "setUsername",
+          "lineNumber": 30
+        },
+        {
+          "caller": "handlePasswordChange",
+          "callee": "setPassword",
+          "lineNumber": 34
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatar",
+          "lineNumber": 42
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatarError",
+          "lineNumber": 43
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatar",
+          "lineNumber": 51
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatarError",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatar",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatarError",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatar",
+          "lineNumber": 57
+        },
+        {
+          "caller": "handleAvatarChange",
+          "callee": "setAvatarError",
+          "lineNumber": 58
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 63
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "useState",
+          "lineNumber": 64
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "e.preventDefault",
+          "lineNumber": 67
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 68
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoadingText",
+          "lineNumber": 69
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 71
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 72
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 73
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 74
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 75
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "formData.append",
+          "lineNumber": 76
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "isConsentGiven.toString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setTimeout",
+          "lineNumber": 78
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoadingText",
+          "lineNumber": 79
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "dispatch",
+          "lineNumber": 84
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "signUpAction",
+          "lineNumber": 84
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 85
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setIsConsentGiven",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "clearTimeout",
+          "lineNumber": 87
+        },
+        {
+          "caller": "handleClearError",
+          "callee": "dispatch",
+          "lineNumber": 91
+        },
+        {
+          "caller": "handleClearError",
+          "callee": "clearMessage",
+          "lineNumber": 91
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "Array.isArray",
+          "lineNumber": 119
+        },
+        {
+          "caller": "SignUpNew",
+          "callee": "signUpError.map",
+          "lineNumber": 120
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/pages/VerifyEmail.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 101,
+      "functions": [
+        {
+          "name": "VerifyEmail",
+          "startLine": 8,
+          "endLine": 112,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VerifyEmail",
+          "callee": "useState",
+          "lineNumber": 9
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useNavigate",
+          "lineNumber": 10
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useLocation",
+          "lineNumber": 11
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "searchParams.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "searchParams.get",
+          "lineNumber": 15
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useState",
+          "lineNumber": 19
+        },
+        {
+          "caller": "handleCodeChange",
+          "callee": "setCode",
+          "lineNumber": 22
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useCallback",
+          "lineNumber": 25
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setLoading",
+          "lineNumber": 26
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "axios\r\n      .get(verificationLink)\r\n      .then((res) => {\r\n        if (res.status === 200) {\r\n          navigate(\"/email-verified\");\r\n          setCode(\"\");\r\n          setError(\"\");\r\n          setLoading(false);\r\n        }\r\n      })\r\n      .catch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "axios\r\n      .get(verificationLink)\r\n      .then",
+          "lineNumber": 28
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "axios\r\n      .get",
+          "lineNumber": 28
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "navigate",
+          "lineNumber": 32
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setCode",
+          "lineNumber": 33
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setError",
+          "lineNumber": 34
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setLoading",
+          "lineNumber": 35
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setError",
+          "lineNumber": 39
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "setLoading",
+          "lineNumber": 43
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "useEffect",
+          "lineNumber": 47
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "handleVerify",
+          "lineNumber": 50
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "navigate",
+          "lineNumber": 55
+        },
+        {
+          "caller": "VerifyEmail",
+          "callee": "navigate",
+          "lineNumber": 103
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

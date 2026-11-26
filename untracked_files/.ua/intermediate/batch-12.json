@@ -1,0 +1,435 @@
+{
+  "nodes": [
+    {
+      "id": "function:server/middlewares/users/verifyLogin.js:sendLoginVerificationEmail",
+      "type": "function",
+      "name": "sendLoginVerificationEmail",
+      "filePath": "server/middlewares/users/verifyLogin.js",
+      "lineRange": [
+        21,
+        60
+      ],
+      "summary": "Function sendLoginVerificationEmail",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/users/verifyLogin.js:verifyLogin",
+      "type": "function",
+      "name": "verifyLogin",
+      "filePath": "server/middlewares/users/verifyLogin.js",
+      "lineRange": [
+        62,
+        96
+      ],
+      "summary": "Function verifyLogin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/middlewares/users/verifyLogin.js:blockLogin",
+      "type": "function",
+      "name": "blockLogin",
+      "filePath": "server/middlewares/users/verifyLogin.js",
+      "lineRange": [
+        98,
+        118
+      ],
+      "summary": "Function blockLogin",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/middlewares/users/verifyLogin.js",
+      "type": "file",
+      "name": "verifyLogin.js",
+      "filePath": "server/middlewares/users/verifyLogin.js",
+      "summary": "Source code file server/middlewares/users/verifyLogin.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/admin.model.js",
+      "type": "file",
+      "name": "admin.model.js",
+      "filePath": "server/models/admin.model.js",
+      "summary": "Source code file server/models/admin.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/comment.model.js",
+      "type": "file",
+      "name": "comment.model.js",
+      "filePath": "server/models/comment.model.js",
+      "summary": "Source code file server/models/comment.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/community.model.js",
+      "type": "file",
+      "name": "community.model.js",
+      "filePath": "server/models/community.model.js",
+      "summary": "Source code file server/models/community.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/config.model.js",
+      "type": "file",
+      "name": "config.model.js",
+      "filePath": "server/models/config.model.js",
+      "summary": "Source code file server/models/config.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/context.model.js",
+      "type": "file",
+      "name": "context.model.js",
+      "filePath": "server/models/context.model.js",
+      "summary": "Source code file server/models/context.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/email.model.js",
+      "type": "file",
+      "name": "email.model.js",
+      "filePath": "server/models/email.model.js",
+      "summary": "Source code file server/models/email.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/log.model.js",
+      "type": "file",
+      "name": "log.model.js",
+      "filePath": "server/models/log.model.js",
+      "summary": "Source code file server/models/log.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/pendingPost.model.js",
+      "type": "file",
+      "name": "pendingPost.model.js",
+      "filePath": "server/models/pendingPost.model.js",
+      "summary": "Source code file server/models/pendingPost.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/post.model.js",
+      "type": "file",
+      "name": "post.model.js",
+      "filePath": "server/models/post.model.js",
+      "summary": "Source code file server/models/post.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/preference.model.js",
+      "type": "file",
+      "name": "preference.model.js",
+      "filePath": "server/models/preference.model.js",
+      "summary": "Source code file server/models/preference.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/relationship.model.js",
+      "type": "file",
+      "name": "relationship.model.js",
+      "filePath": "server/models/relationship.model.js",
+      "summary": "Source code file server/models/relationship.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/report.model.js",
+      "type": "file",
+      "name": "report.model.js",
+      "filePath": "server/models/report.model.js",
+      "summary": "Source code file server/models/report.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/rule.model.js",
+      "type": "file",
+      "name": "rule.model.js",
+      "filePath": "server/models/rule.model.js",
+      "summary": "Source code file server/models/rule.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/suspiciousLogin.model.js",
+      "type": "file",
+      "name": "suspiciousLogin.model.js",
+      "filePath": "server/models/suspiciousLogin.model.js",
+      "summary": "Source code file server/models/suspiciousLogin.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/models/token.admin.model.js",
+      "type": "file",
+      "name": "token.admin.model.js",
+      "filePath": "server/models/token.admin.model.js",
+      "summary": "Source code file server/models/token.admin.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/token.model.js",
+      "type": "file",
+      "name": "token.model.js",
+      "filePath": "server/models/token.model.js",
+      "summary": "Source code file server/models/token.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/models/user.model.js",
+      "type": "file",
+      "name": "user.model.js",
+      "filePath": "server/models/user.model.js",
+      "summary": "Source code file server/models/user.model.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/routes/admin.route.js",
+      "type": "file",
+      "name": "admin.route.js",
+      "filePath": "server/routes/admin.route.js",
+      "summary": "Source code file server/routes/admin.route.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/routes/community.route.js",
+      "type": "file",
+      "name": "community.route.js",
+      "filePath": "server/routes/community.route.js",
+      "summary": "Source code file server/routes/community.route.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/routes/context-auth.route.js",
+      "type": "file",
+      "name": "context-auth.route.js",
+      "filePath": "server/routes/context-auth.route.js",
+      "summary": "Source code file server/routes/context-auth.route.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/routes/post.route.js",
+      "type": "file",
+      "name": "post.route.js",
+      "filePath": "server/routes/post.route.js",
+      "summary": "Source code file server/routes/post.route.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/routes/user.route.js",
+      "type": "file",
+      "name": "user.route.js",
+      "filePath": "server/routes/user.route.js",
+      "summary": "Source code file server/routes/user.route.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/add-community.js:connectDB",
+      "type": "function",
+      "name": "connectDB",
+      "filePath": "server/scripts/add-community.js",
+      "lineRange": [
+        12,
+        84
+      ],
+      "summary": "Function connectDB",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/scripts/add-community.js",
+      "type": "file",
+      "name": "add-community.js",
+      "filePath": "server/scripts/add-community.js",
+      "summary": "Source code file server/scripts/add-community.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/add-moderator.js:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "server/scripts/add-moderator.js",
+      "lineRange": [
+        28,
+        124
+      ],
+      "summary": "Function start",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:server/scripts/add-moderator.js:promptUserInput",
+      "type": "function",
+      "name": "promptUserInput",
+      "filePath": "server/scripts/add-moderator.js",
+      "lineRange": [
+        126,
+        139
+      ],
+      "summary": "Function promptUserInput",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:server/scripts/add-moderator.js:promptUserChoice",
+      "type": "function",
+      "name": "promptUserChoice",
+      "filePath": "server/scripts/add-moderator.js",
+      "lineRange": [
+        141,
+        156
+      ],
+      "summary": "Function promptUserChoice",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/scripts/add-moderator.js",
+      "type": "file",
+      "name": "add-moderator.js",
+      "filePath": "server/scripts/add-moderator.js",
+      "summary": "Source code file server/scripts/add-moderator.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:server/middlewares/users/verifyLogin.js",
+      "target": "function:server/middlewares/users/verifyLogin.js:sendLoginVerificationEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/verifyLogin.js",
+      "target": "function:server/middlewares/users/verifyLogin.js:verifyLogin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/middlewares/users/verifyLogin.js",
+      "target": "function:server/middlewares/users/verifyLogin.js:blockLogin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-community.js",
+      "target": "function:server/scripts/add-community.js:connectDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-moderator.js",
+      "target": "function:server/scripts/add-moderator.js:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-moderator.js",
+      "target": "function:server/scripts/add-moderator.js:promptUserInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:server/scripts/add-moderator.js",
+      "target": "function:server/scripts/add-moderator.js:promptUserChoice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

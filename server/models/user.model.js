@@ -1,16 +1,14 @@
 const mongoose = require("mongoose");
+const bcrypt = require("bcrypt");
 const Schema = mongoose.Schema;
 const userSchema = new Schema(
   {
     name: {
       type: String,
-      required: true,
       trim: true,
     },
     email: {
       type: String,
-      required: true,
-      unique: true,
       trim: true,
     },
     username: {
@@ -86,4 +84,29 @@ const userSchema = new Schema(
 );
 
 userSchema.index({ name: "text" });
+
+// Hash password before saving
+userSchema.pre("save", async function (next) {
+  try {
+    // Only hash the password if it has been modified (not on updates)
+    if (!this.isModified("password")) {
+      return next();
+    }
+    const salt = await bcrypt.genSalt(10);
+    this.password = await bcrypt.hash(this.password, salt);
+    next();
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Explicit sparse unique index on email:
+// - Only indexes documents where email exists and is not null/undefined
+// - Allows multiple accounts without email (sparse behavior)
+// - Enforces uniqueness on provided, non-empty email addresses
+userSchema.index(
+  { email: 1 },
+  { unique: true, sparse: true }
+);
+
 module.exports = mongoose.model("User", userSchema);

@@ -1,0 +1,183 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "language": "yaml",
+      "sizeLines": 72,
+      "fileCategory": "config"
+    },
+    {
+      "path": "FIX_REFRESH.js",
+      "language": "javascript",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "FIX_REFRESH.py",
+      "language": "python",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "FIX_TOKEN.py",
+      "language": "python",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "classifier_server/Readme.md",
+      "language": "markdown",
+      "sizeLines": 94,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "classifier_server/classifier_api.py",
+      "language": "python",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "classifier_server/requirements.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "client/.env.example",
+      "language": "config",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "client/package.json",
+      "language": "json",
+      "sizeLines": 65,
+      "fileCategory": "config"
+    },
+    {
+      "path": "client/postcss.config.js",
+      "language": "javascript",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/public/site.webmanifest",
+      "language": "webmanifest",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/App.jsx",
+      "language": "javascript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/AppContainer.jsx",
+      "language": "javascript",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/PrivateRoute.jsx",
+      "language": "javascript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/admin/CommunityManagement.jsx",
+      "language": "javascript",
+      "sizeLines": 204,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/admin/Logs.jsx",
+      "language": "javascript",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/admin/Settings.jsx",
+      "language": "javascript",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/admin/Tab.jsx",
+      "language": "javascript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/brand/ConnectAILogo.jsx",
+      "language": "javascript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/community/CommunityCard.jsx",
+      "language": "javascript",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/community/FollowingUsersPosts.jsx",
+      "language": "javascript",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/community/JoinedCommunityCard.jsx",
+      "language": "javascript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/community/MainSection.jsx",
+      "language": "javascript",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/community/Rightbar.jsx",
+      "language": "javascript",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "client/src/components/form/CommentForm.jsx",
+      "language": "javascript",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    ".github/ISSUE_TEMPLATE/bug_report.yml": [],
+    "FIX_REFRESH.js": [],
+    "FIX_REFRESH.py": [],
+    "FIX_TOKEN.py": [],
+    "classifier_server/Readme.md": [],
+    "classifier_server/classifier_api.py": [],
+    "classifier_server/requirements.txt": [],
+    "client/.env.example": [],
+    "client/package.json": [],
+    "client/postcss.config.js": [],
+    "client/public/site.webmanifest": [],
+    "client/src/App.jsx": [],
+    "client/src/AppContainer.jsx": [],
+    "client/src/PrivateRoute.jsx": [],
+    "client/src/components/admin/CommunityManagement.jsx": [],
+    "client/src/components/admin/Logs.jsx": [],
+    "client/src/components/admin/Settings.jsx": [],
+    "client/src/components/admin/Tab.jsx": [],
+    "client/src/components/brand/ConnectAILogo.jsx": [],
+    "client/src/components/community/CommunityCard.jsx": [],
+    "client/src/components/community/FollowingUsersPosts.jsx": [],
+    "client/src/components/community/JoinedCommunityCard.jsx": [],
+    "client/src/components/community/MainSection.jsx": [],
+    "client/src/components/community/Rightbar.jsx": [],
+    "client/src/components/form/CommentForm.jsx": []
+  },
+  "neighborMap": {}
+}

@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "file:server/data/communities.json",
+      "type": "config",
+      "name": "communities.json",
+      "filePath": "server/data/communities.json",
+      "summary": "Configuration file server/data/communities.json",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:server/data/community-classifier.csv",
+      "type": "table",
+      "name": "community-classifier.csv",
+      "filePath": "server/data/community-classifier.csv",
+      "summary": "table server/data/community-classifier.csv",
+      "tags": [
+        "data"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:server/data/moderationRules.json",
+      "type": "config",
+      "name": "moderationRules.json",
+      "filePath": "server/data/moderationRules.json",
+      "summary": "Configuration file server/data/moderationRules.json",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

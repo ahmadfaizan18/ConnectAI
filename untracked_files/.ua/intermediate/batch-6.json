@@ -1,0 +1,635 @@
+{
+  "nodes": [
+    {
+      "id": "file:.github/ISSUE_TEMPLATE/bug_report.yml",
+      "type": "config",
+      "name": "bug_report.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "summary": "Configuration file .github/ISSUE_TEMPLATE/bug_report.yml",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:FIX_REFRESH.js",
+      "type": "file",
+      "name": "FIX_REFRESH.js",
+      "filePath": "FIX_REFRESH.js",
+      "summary": "Source code file FIX_REFRESH.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:FIX_REFRESH.py",
+      "type": "file",
+      "name": "FIX_REFRESH.py",
+      "filePath": "FIX_REFRESH.py",
+      "summary": "Source code file FIX_REFRESH.py",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:FIX_TOKEN.py",
+      "type": "file",
+      "name": "FIX_TOKEN.py",
+      "filePath": "FIX_TOKEN.py",
+      "summary": "Source code file FIX_TOKEN.py",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:classifier_server/Readme.md",
+      "type": "document",
+      "name": "Readme.md",
+      "filePath": "classifier_server/Readme.md",
+      "summary": "Documentation classifier_server/Readme.md",
+      "tags": [
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:classifier_server/classifier_api.py:initialize_classifier",
+      "type": "function",
+      "name": "initialize_classifier",
+      "filePath": "classifier_server/classifier_api.py",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "Function initialize_classifier",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:classifier_server/classifier_api.py:classify",
+      "type": "function",
+      "name": "classify",
+      "filePath": "classifier_server/classifier_api.py",
+      "lineRange": [
+        66,
+        110
+      ],
+      "summary": "Function classify",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:classifier_server/classifier_api.py",
+      "type": "file",
+      "name": "classifier_api.py",
+      "filePath": "classifier_server/classifier_api.py",
+      "summary": "Source code file classifier_server/classifier_api.py",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:classifier_server/requirements.txt",
+      "type": "document",
+      "name": "requirements.txt",
+      "filePath": "classifier_server/requirements.txt",
+      "summary": "Documentation classifier_server/requirements.txt",
+      "tags": [
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": "client/.env.example",
+      "summary": "Configuration file client/.env.example",
+      "tags": [
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "client/package.json",
+      "summary": "Configuration file client/package.json",
+      "tags": [
+        "configuration",
+        "javascript",
+        "build"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/postcss.config.js",
+      "type": "file",
+      "name": "postcss.config.js",
+      "filePath": "client/postcss.config.js",
+      "summary": "Source code file client/postcss.config.js",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/public/site.webmanifest",
+      "type": "file",
+      "name": "site.webmanifest",
+      "filePath": "client/public/site.webmanifest",
+      "summary": "Source code file client/public/site.webmanifest",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/App.jsx:App",
+      "type": "function",
+      "name": "App",
+      "filePath": "client/src/App.jsx",
+      "lineRange": [
+        22,
+        62
+      ],
+      "summary": "Function App",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/App.jsx",
+      "type": "file",
+      "name": "App.jsx",
+      "filePath": "client/src/App.jsx",
+      "summary": "Source code file client/src/App.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/AppContainer.jsx:AppContainer",
+      "type": "function",
+      "name": "AppContainer",
+      "filePath": "client/src/AppContainer.jsx",
+      "lineRange": [
+        20,
+        74
+      ],
+      "summary": "Function AppContainer",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/AppContainer.jsx",
+      "type": "file",
+      "name": "AppContainer.jsx",
+      "filePath": "client/src/AppContainer.jsx",
+      "summary": "Source code file client/src/AppContainer.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/PrivateRoute.jsx:PrivateRoute",
+      "type": "function",
+      "name": "PrivateRoute",
+      "filePath": "client/src/PrivateRoute.jsx",
+      "lineRange": [
+        19,
+        75
+      ],
+      "summary": "Function PrivateRoute",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/PrivateRoute.jsx",
+      "type": "file",
+      "name": "PrivateRoute.jsx",
+      "filePath": "client/src/PrivateRoute.jsx",
+      "summary": "Source code file client/src/PrivateRoute.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/admin/CommunityManagement.jsx:CommunityManagement",
+      "type": "function",
+      "name": "CommunityManagement",
+      "filePath": "client/src/components/admin/CommunityManagement.jsx",
+      "lineRange": [
+        11,
+        202
+      ],
+      "summary": "Function CommunityManagement",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/admin/CommunityManagement.jsx",
+      "type": "file",
+      "name": "CommunityManagement.jsx",
+      "filePath": "client/src/components/admin/CommunityManagement.jsx",
+      "summary": "Source code file client/src/components/admin/CommunityManagement.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/components/admin/Logs.jsx:Logs",
+      "type": "function",
+      "name": "Logs",
+      "filePath": "client/src/components/admin/Logs.jsx",
+      "lineRange": [
+        12,
+        170
+      ],
+      "summary": "Function Logs",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/admin/Logs.jsx",
+      "type": "file",
+      "name": "Logs.jsx",
+      "filePath": "client/src/components/admin/Logs.jsx",
+      "summary": "Source code file client/src/components/admin/Logs.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/admin/Settings.jsx:Settings",
+      "type": "function",
+      "name": "Settings",
+      "filePath": "client/src/components/admin/Settings.jsx",
+      "lineRange": [
+        8,
+        136
+      ],
+      "summary": "Function Settings",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/admin/Settings.jsx",
+      "type": "file",
+      "name": "Settings.jsx",
+      "filePath": "client/src/components/admin/Settings.jsx",
+      "summary": "Source code file client/src/components/admin/Settings.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/admin/Tab.jsx:Tab",
+      "type": "function",
+      "name": "Tab",
+      "filePath": "client/src/components/admin/Tab.jsx",
+      "lineRange": [
+        10,
+        93
+      ],
+      "summary": "Function Tab",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/admin/Tab.jsx",
+      "type": "file",
+      "name": "Tab.jsx",
+      "filePath": "client/src/components/admin/Tab.jsx",
+      "summary": "Source code file client/src/components/admin/Tab.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/brand/ConnectAILogo.jsx:ConnectAILogo",
+      "type": "function",
+      "name": "ConnectAILogo",
+      "filePath": "client/src/components/brand/ConnectAILogo.jsx",
+      "lineRange": [
+        1,
+        19
+      ],
+      "summary": "Function ConnectAILogo",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/brand/ConnectAILogo.jsx",
+      "type": "file",
+      "name": "ConnectAILogo.jsx",
+      "filePath": "client/src/components/brand/ConnectAILogo.jsx",
+      "summary": "Source code file client/src/components/brand/ConnectAILogo.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/community/CommunityCard.jsx:CommunityCard",
+      "type": "function",
+      "name": "CommunityCard",
+      "filePath": "client/src/components/community/CommunityCard.jsx",
+      "lineRange": [
+        5,
+        48
+      ],
+      "summary": "Function CommunityCard",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/community/CommunityCard.jsx",
+      "type": "file",
+      "name": "CommunityCard.jsx",
+      "filePath": "client/src/components/community/CommunityCard.jsx",
+      "summary": "Source code file client/src/components/community/CommunityCard.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/community/FollowingUsersPosts.jsx:FollowingUsersPosts",
+      "type": "function",
+      "name": "FollowingUsersPosts",
+      "filePath": "client/src/components/community/FollowingUsersPosts.jsx",
+      "lineRange": [
+        10,
+        59
+      ],
+      "summary": "Function FollowingUsersPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/community/FollowingUsersPosts.jsx",
+      "type": "file",
+      "name": "FollowingUsersPosts.jsx",
+      "filePath": "client/src/components/community/FollowingUsersPosts.jsx",
+      "summary": "Source code file client/src/components/community/FollowingUsersPosts.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/community/JoinedCommunityCard.jsx:JoinedCommunityCard",
+      "type": "function",
+      "name": "JoinedCommunityCard",
+      "filePath": "client/src/components/community/JoinedCommunityCard.jsx",
+      "lineRange": [
+        3,
+        25
+      ],
+      "summary": "Function JoinedCommunityCard",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/community/JoinedCommunityCard.jsx",
+      "type": "file",
+      "name": "JoinedCommunityCard.jsx",
+      "filePath": "client/src/components/community/JoinedCommunityCard.jsx",
+      "summary": "Source code file client/src/components/community/JoinedCommunityCard.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/community/MainSection.jsx:MainSection",
+      "type": "function",
+      "name": "MainSection",
+      "filePath": "client/src/components/community/MainSection.jsx",
+      "lineRange": [
+        14,
+        144
+      ],
+      "summary": "Function MainSection",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/community/MainSection.jsx",
+      "type": "file",
+      "name": "MainSection.jsx",
+      "filePath": "client/src/components/community/MainSection.jsx",
+      "summary": "Source code file client/src/components/community/MainSection.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/community/Rightbar.jsx:Rightbar",
+      "type": "function",
+      "name": "Rightbar",
+      "filePath": "client/src/components/community/Rightbar.jsx",
+      "lineRange": [
+        15,
+        127
+      ],
+      "summary": "Function Rightbar",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/community/Rightbar.jsx",
+      "type": "file",
+      "name": "Rightbar.jsx",
+      "filePath": "client/src/components/community/Rightbar.jsx",
+      "summary": "Source code file client/src/components/community/Rightbar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/form/CommentForm.jsx:CommentForm",
+      "type": "function",
+      "name": "CommentForm",
+      "filePath": "client/src/components/form/CommentForm.jsx",
+      "lineRange": [
+        12,
+        91
+      ],
+      "summary": "Function CommentForm",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/form/CommentForm.jsx",
+      "type": "file",
+      "name": "CommentForm.jsx",
+      "filePath": "client/src/components/form/CommentForm.jsx",
+      "summary": "Source code file client/src/components/form/CommentForm.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:classifier_server/classifier_api.py",
+      "target": "function:classifier_server/classifier_api.py:initialize_classifier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:classifier_server/classifier_api.py",
+      "target": "function:classifier_server/classifier_api.py:classify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/App.jsx",
+      "target": "function:client/src/App.jsx:App",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/AppContainer.jsx",
+      "target": "function:client/src/AppContainer.jsx:AppContainer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/PrivateRoute.jsx",
+      "target": "function:client/src/PrivateRoute.jsx:PrivateRoute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/admin/CommunityManagement.jsx",
+      "target": "function:client/src/components/admin/CommunityManagement.jsx:CommunityManagement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/admin/Logs.jsx",
+      "target": "function:client/src/components/admin/Logs.jsx:Logs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/admin/Settings.jsx",
+      "target": "function:client/src/components/admin/Settings.jsx:Settings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/admin/Tab.jsx",
+      "target": "function:client/src/components/admin/Tab.jsx:Tab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/brand/ConnectAILogo.jsx",
+      "target": "function:client/src/components/brand/ConnectAILogo.jsx:ConnectAILogo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/community/CommunityCard.jsx",
+      "target": "function:client/src/components/community/CommunityCard.jsx:CommunityCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/community/FollowingUsersPosts.jsx",
+      "target": "function:client/src/components/community/FollowingUsersPosts.jsx:FollowingUsersPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/community/JoinedCommunityCard.jsx",
+      "target": "function:client/src/components/community/JoinedCommunityCard.jsx:JoinedCommunityCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/community/MainSection.jsx",
+      "target": "function:client/src/components/community/MainSection.jsx:MainSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/community/Rightbar.jsx",
+      "target": "function:client/src/components/community/Rightbar.jsx:Rightbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/form/CommentForm.jsx",
+      "target": "function:client/src/components/form/CommentForm.jsx:CommentForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "order": 1,
+    "title": "Project Overview",
+    "description": "ConnectAI is a full-stack social platform built with the MERN stack, evolving from the SocialEcho open-source project. It features user authentication, profiles, posts, comments, likes, communities, and AI-powered features.",
+    "nodeIds": [
+      "file:README.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Application Entry Point",
+    "description": "The frontend entry point bootstraps the React application with Redux store, routes, and CSS initialization. The main application component mounts and provides the overall page structure.",
+    "nodeIds": [
+      "file:client/src/index.jsx",
+      "file:client/src/App.jsx"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Authentication Flow",
+    "description": "User authentication is handled by Passport.js with JWT strategy. The auth controller manages login, registration, and token verification. Protected routes ensure only authenticated users can access certain functionality.",
+    "nodeIds": [
+      "file:server/controllers/auth.controller.js",
+      "file:server/middlewares/auth/adminAuth.js",
+      "file:server/middlewares/auth/decodeToken.js"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "User Profile & Discovery",
+    "description": "User profiles contain unique @username handles, biography, and profile information. The system supports case-insensitive partial name and username search with prefix-first ranking. User discovery enables finding other users by name or username prefix.",
+    "nodeIds": [
+      "file:server/models/user.model.js",
+      "file:server/controllers/user.controller.js"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Post Creation & Management",
+    "description": "Users can create posts with text content and media. Posts support likes, comments, and saving. The post controller handles creation, retrieval, and deletion with role-based authorization. Community-scoped ownership ensures community members have appropriate access.",
+    "nodeIds": [
+      "file:server/controllers/post.controller.js",
+      "file:server/models/post.model.js",
+      "file:server/middlewares/post/fileUpload.js",
+      "file:server/middlewares/post/postConfirmation.js",
+      "file:server/middlewares/post/userInputValidator.js"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Community System",
+    "description": "Communities allow groups of users with shared interests to organize together. Community membership has scoped authorization for bans, moderator assignments, and moderation reports. Community reports have scoped access controls and dismissal authorization.",
+    "nodeIds": [
+      "file:server/controllers/community.controller.js",
+      "file:server/models/community.model.js",
+      "file:server/models/rule.model.js"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "API Layer & Import Structure",
+    "description": "The API layer exposes REST endpoints through Express.js. The redux store centralizes state management with actions for authentication, posts, communities, and users. Import structure connects related modules across the codebase.",
+    "nodeIds": [
+      "file:client/src/redux/actions/adminActions.js",
+      "file:client/src/redux/actions/authActions.js",
+      "file:client/src/redux/actions/communityActions.js",
+      "file:client/src/redux/actions/postActions.js",
+      "file:client/src/redux/actions/userActions.js",
+      "file:client/src/redux/api/adminAPI.js",
+      "file:client/src/redux/api/authAPI.js",
+      "file:client/src/redux/api/communityAPI.js",
+      "file:client/src/redux/api/postAPI.js",
+      "file:client/src/redux/api/utils.js",
+      "file:client/src/redux/constants/adminConstants.js",
+      "file:client/src/redux/constants/authConstants.js",
+      "file:client/src/redux/constants/communityConstants.js",
+      "file:client/src/redux/constants/postConstants.js",
+      "file:client/src/redux/constants/userConstants.js",
+      "file:client/src/redux/reducers/admin.js",
+      "file:client/src/redux/reducers/auth.js",
+      "file:client/src/redux/reducers/community.js",
+      "file:client/src/redux/reducers/index.js",
+      "file:client/src/redux/reducers/moderation.js",
+      "file:client/src/redux/reducers/posts.js",
+      "file:client/src/redux/reducers/user.js",
+      "file:client/src/redux/store.js",
+      "file:client/src/utils/authUtils.js",
+      "file:client/src/utils/docTitle.js"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "Data Models & Schemas",
+    "description": "Mongoose schemas define the MongoDB document structure for users, posts, comments, communities, and other entities. Relationships between entities are modeled through references and nested schemas. Audit timestamps are automatically tracked.",
+    "nodeIds": [
+      "file:server/models/user.model.js",
+      "file:server/models/post.model.js",
+      "file:server/models/comment.model.js",
+      "file:server/models/community.model.js",
+      "file:server/models/relationship.model.js"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "Infrastructure & Deployment",
+    "description": "Docker configuration for the classifier service defines the NLP pipeline deployment. Scripts handle administrative tasks like creating admins, moderators, and backfilling usernames. The classifier service processes content using Hugging Face, Perspective API, and TextRazor.",
+    "nodeIds": [
+      "file:classifier_server/Dockerfile",
+      "file:server/scripts/create-admin.js",
+      "file:server/scripts/add-moderator.js",
+      "file:server/scripts/add-community.js",
+      "file:server/scripts/backfill-usernames.js",
+      "file:server/scripts/remove-moderator.js",
+      "file:server/scripts/backfill-media-storage.js",
+      "file:server/scripts/add-rules.js"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Configuration & Environment",
+    "description": "Application configuration includes database connections, Cloudinary media storage, passport JWT authentication, and environment-specific settings. Tailwind CSS configures the frontend styling system. Environment variables manage secrets and deployment settings.",
+    "nodeIds": [
+      "file:server/config/database.js",
+      "file:server/config/cloudinary.js",
+      "file:server/config/passport.js",
+      "file:client/tailwind.config.js",
+      "file:client/package.json",
+      "file:server/package.json",
+      "file:.github/ISSUE_TEMPLATE/bug_report.yml",
+      "file:server/.env.example"
+    ]
+  },
+  {
+    "order": 10,
+    "title": "Documentation & References",
+    "description": "Project README and implementation plans provide onboarding guidance, architecture overview, and development roadmap. Screenshots and feature descriptions document the user experience and capabilities.",
+    "nodeIds": [
+      "file:README.md",
+      "file:IMPLEMENTATION_PLAN.md",
+      "file:REVISED_IMPLEMENTATION_PLAN.md"
+    ]
+  }
+]

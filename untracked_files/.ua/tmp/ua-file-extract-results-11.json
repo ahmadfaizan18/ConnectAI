@@ -1,0 +1,5848 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 25,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 25,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "client/src/routes.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 119,
+      "exports": [
+        {
+          "name": "privateRoutes",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "publicRoutes",
+          "line": 86,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/utils/authUtils.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "isValidToken",
+          "startLine": 6,
+          "endLine": 21,
+          "params": [
+            "token"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "isValidToken",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isValidToken",
+          "callee": "token.split",
+          "lineNumber": 11
+        },
+        {
+          "caller": "isValidToken",
+          "callee": "JSON.parse",
+          "lineNumber": 16
+        },
+        {
+          "caller": "isValidToken",
+          "callee": "window.atob",
+          "lineNumber": 16
+        },
+        {
+          "caller": "isValidToken",
+          "callee": "Date.now",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/utils/docTitle.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "getTitleFromRoute",
+          "startLine": 23,
+          "endLine": 42,
+          "params": [
+            "path"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getTitleFromRoute",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getTitleFromRoute",
+          "callee": "userProfileRegex.test",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getTitleFromRoute",
+          "callee": "postRegex.test",
+          "lineNumber": 35
+        },
+        {
+          "caller": "getTitleFromRoute",
+          "callee": "communityRegex.test",
+          "lineNumber": 37
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/tailwind.config.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 77,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/app.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 57,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/config/cloudinary.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 35,
+      "functions": [
+        {
+          "name": "uploadFromBuffer",
+          "startLine": 10,
+          "endLine": 26,
+          "params": [
+            "buffer"
+          ]
+        },
+        {
+          "name": "deleteByPublicId",
+          "startLine": 28,
+          "endLine": 37,
+          "params": [
+            "publicId"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "uploadFromBuffer",
+          "callee": "cloudinary.uploader.upload_stream",
+          "lineNumber": 12
+        },
+        {
+          "caller": "uploadFromBuffer",
+          "callee": "reject",
+          "lineNumber": 19
+        },
+        {
+          "caller": "uploadFromBuffer",
+          "callee": "resolve",
+          "lineNumber": 21
+        },
+        {
+          "caller": "uploadFromBuffer",
+          "callee": "Readable.from(buffer).pipe",
+          "lineNumber": 25
+        },
+        {
+          "caller": "uploadFromBuffer",
+          "callee": "Readable.from",
+          "lineNumber": 25
+        },
+        {
+          "caller": "deleteByPublicId",
+          "callee": "cloudinary.uploader.destroy",
+          "lineNumber": 33
+        },
+        {
+          "caller": "deleteByPublicId",
+          "callee": "console.error",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/config/database.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "classes": [
+        {
+          "name": "Database",
+          "startLine": 3,
+          "endLine": 30,
+          "methods": [
+            "constructor",
+            "connect",
+            "disconnect"
+          ],
+          "properties": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "connect",
+          "callee": "mongoose.connect",
+          "lineNumber": 11
+        },
+        {
+          "caller": "connect",
+          "callee": "console.log",
+          "lineNumber": 12
+        },
+        {
+          "caller": "disconnect",
+          "callee": "mongoose.disconnect",
+          "lineNumber": 22
+        },
+        {
+          "caller": "disconnect",
+          "callee": "console.log",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "server/config/passport.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 73,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/admin.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 299,
+      "nonEmptyLines": 268,
+      "functions": [
+        {
+          "name": "retrieveLogInfo",
+          "startLine": 15,
+          "endLine": 76,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "deleteLogInfo",
+          "startLine": 81,
+          "endLine": 88,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "signin",
+          "startLine": 93,
+          "endLine": 145,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "retrieveServicePreference",
+          "startLine": 150,
+          "endLine": 164,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "updateServicePreference",
+          "startLine": 169,
+          "endLine": 191,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunities",
+          "startLine": 193,
+          "endLine": 200,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunity",
+          "startLine": 202,
+          "endLine": 225,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getModerators",
+          "startLine": 227,
+          "endLine": 236,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addModerator",
+          "startLine": 237,
+          "endLine": 258,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "removeModerator",
+          "startLine": 260,
+          "endLine": 286,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Promise.all",
+          "lineNumber": 18
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find({ type: \"sign in\" }).sort({ createdAt: -1 }).limit",
+          "lineNumber": 19
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find({ type: \"sign in\" }).sort",
+          "lineNumber": 19
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find",
+          "lineNumber": 19
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find({ type: { $ne: \"sign in\" } })\r\n        .sort({ createdAt: -1 })\r\n        .limit",
+          "lineNumber": 21
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find({ type: { $ne: \"sign in\" } })\r\n        .sort",
+          "lineNumber": 21
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "Log.find",
+          "lineNumber": 21
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "context.split",
+          "lineNumber": 30
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "contextData[j].split",
+          "lineNumber": 34
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "contextData[j]\r\n            .split(\":\")\r\n            .slice(1)\r\n            .join",
+          "lineNumber": 36
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "contextData[j]\r\n            .split(\":\")\r\n            .slice",
+          "lineNumber": 36
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "contextData[j]\r\n            .split",
+          "lineNumber": 36
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "key.trim",
+          "lineNumber": 41
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "value.trim",
+          "lineNumber": 41
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "formattedSignInLogs.push",
+          "lineNumber": 45
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "generalLogs.map",
+          "lineNumber": 55
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "[...formattedSignInLogs, ...formattedGeneralLogs]\r\n      .map((log) => ({\r\n        ...log,\r\n        formattedTimestamp: formatCreatedAt(log.timestamp),\r\n        relativeTimestamp: dayjs(log.timestamp).fromNow(),\r\n      }))\r\n      .sort",
+          "lineNumber": 64
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "[...formattedSignInLogs, ...formattedGeneralLogs]\r\n      .map",
+          "lineNumber": 64
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "formatCreatedAt",
+          "lineNumber": 67
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "dayjs(log.timestamp).fromNow",
+          "lineNumber": 68
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "dayjs",
+          "lineNumber": 68
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "res.status(200).json",
+          "lineNumber": 72
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "res.status",
+          "lineNumber": 72
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "res.status(500).json",
+          "lineNumber": 74
+        },
+        {
+          "caller": "retrieveLogInfo",
+          "callee": "res.status",
+          "lineNumber": 74
+        },
+        {
+          "caller": "deleteLogInfo",
+          "callee": "Log.deleteMany",
+          "lineNumber": 83
+        },
+        {
+          "caller": "deleteLogInfo",
+          "callee": "res.status(200).json",
+          "lineNumber": 84
+        },
+        {
+          "caller": "deleteLogInfo",
+          "callee": "res.status",
+          "lineNumber": 84
+        },
+        {
+          "caller": "deleteLogInfo",
+          "callee": "res.status(500).json",
+          "lineNumber": 86
+        },
+        {
+          "caller": "deleteLogInfo",
+          "callee": "res.status",
+          "lineNumber": 86
+        },
+        {
+          "caller": "signin",
+          "callee": "Admin.findOne",
+          "lineNumber": 97
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(404).json",
+          "lineNumber": 101
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 101
+        },
+        {
+          "caller": "signin",
+          "callee": "bcrypt.compare",
+          "lineNumber": 106
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(400).json",
+          "lineNumber": 112
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 112
+        },
+        {
+          "caller": "signin",
+          "callee": "jwt.sign",
+          "lineNumber": 121
+        },
+        {
+          "caller": "signin",
+          "callee": "newAdminToken.save",
+          "lineNumber": 130
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(200).json",
+          "lineNumber": 132
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 132
+        },
+        {
+          "caller": "signin",
+          "callee": "new Date().toLocaleString",
+          "lineNumber": 134
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(500).json",
+          "lineNumber": 141
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 141
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "Config.findOne",
+          "lineNumber": 152
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "newConfig.save",
+          "lineNumber": 156
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status(200).json",
+          "lineNumber": 157
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status",
+          "lineNumber": 157
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status(200).json",
+          "lineNumber": 160
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status",
+          "lineNumber": 160
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status(500).json",
+          "lineNumber": 162
+        },
+        {
+          "caller": "retrieveServicePreference",
+          "callee": "res.status",
+          "lineNumber": 162
+        },
+        {
+          "caller": "updateServicePreference",
+          "callee": "Config.findOneAndUpdate",
+          "lineNumber": 177
+        },
+        {
+          "caller": "updateServicePreference",
+          "callee": "res.status(200).json",
+          "lineNumber": 187
+        },
+        {
+          "caller": "updateServicePreference",
+          "callee": "res.status",
+          "lineNumber": 187
+        },
+        {
+          "caller": "updateServicePreference",
+          "callee": "res.status(500).json",
+          "lineNumber": 189
+        },
+        {
+          "caller": "updateServicePreference",
+          "callee": "res.status",
+          "lineNumber": 189
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "Community.find({}).select",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "Community.find",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status(200).json",
+          "lineNumber": 196
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status",
+          "lineNumber": 196
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status(500).json",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findById(communityId)\r\n      .select(\"_id name description banner moderators members\")\r\n      .populate(\"moderators\", \"_id name\")\r\n      .lean",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findById(communityId)\r\n      .select(\"_id name description banner moderators members\")\r\n      .populate",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findById(communityId)\r\n      .select",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findById",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status(404).json",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status(200).json",
+          "lineNumber": 221
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status",
+          "lineNumber": 221
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status(500).json",
+          "lineNumber": 223
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status",
+          "lineNumber": 223
+        },
+        {
+          "caller": "getModerators",
+          "callee": "User.find({ role: \"moderator\" }).select",
+          "lineNumber": 229
+        },
+        {
+          "caller": "getModerators",
+          "callee": "User.find",
+          "lineNumber": 229
+        },
+        {
+          "caller": "getModerators",
+          "callee": "res.status(200).json",
+          "lineNumber": 232
+        },
+        {
+          "caller": "getModerators",
+          "callee": "res.status",
+          "lineNumber": 232
+        },
+        {
+          "caller": "getModerators",
+          "callee": "res.status(500).json",
+          "lineNumber": 234
+        },
+        {
+          "caller": "getModerators",
+          "callee": "res.status",
+          "lineNumber": 234
+        },
+        {
+          "caller": "addModerator",
+          "callee": "Community.findById",
+          "lineNumber": 240
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status(404).json",
+          "lineNumber": 242
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status",
+          "lineNumber": 242
+        },
+        {
+          "caller": "addModerator",
+          "callee": "community.moderators.find",
+          "lineNumber": 244
+        },
+        {
+          "caller": "addModerator",
+          "callee": "mod.toString",
+          "lineNumber": 245
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status(400).json",
+          "lineNumber": 248
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status",
+          "lineNumber": 248
+        },
+        {
+          "caller": "addModerator",
+          "callee": "community.moderators.push",
+          "lineNumber": 250
+        },
+        {
+          "caller": "addModerator",
+          "callee": "community.members.push",
+          "lineNumber": 251
+        },
+        {
+          "caller": "addModerator",
+          "callee": "community.save",
+          "lineNumber": 252
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status(200).json",
+          "lineNumber": 253
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status",
+          "lineNumber": 253
+        },
+        {
+          "caller": "addModerator",
+          "callee": "console.log",
+          "lineNumber": 255
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status(500).json",
+          "lineNumber": 256
+        },
+        {
+          "caller": "addModerator",
+          "callee": "res.status",
+          "lineNumber": 256
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "Community.findById",
+          "lineNumber": 264
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status(404).json",
+          "lineNumber": 266
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status",
+          "lineNumber": 266
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "community.moderators.find",
+          "lineNumber": 268
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "mod.toString",
+          "lineNumber": 269
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status(400).json",
+          "lineNumber": 272
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status",
+          "lineNumber": 272
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "community.moderators.filter",
+          "lineNumber": 274
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "mod.toString",
+          "lineNumber": 275
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "community.members.filter",
+          "lineNumber": 277
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "mod.toString",
+          "lineNumber": 278
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "community.save",
+          "lineNumber": 281
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status(200).json",
+          "lineNumber": 282
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status",
+          "lineNumber": 282
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status(500).json",
+          "lineNumber": 284
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "res.status",
+          "lineNumber": 284
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/auth.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 523,
+      "nonEmptyLines": 467,
+      "functions": [
+        {
+          "name": "getCurrentContextData",
+          "startLine": 15,
+          "endLine": 53,
+          "params": [
+            "req"
+          ]
+        },
+        {
+          "name": "isTrustedDevice",
+          "startLine": 55,
+          "endLine": 58,
+          "params": [
+            "currentContextData",
+            "userContextData"
+          ]
+        },
+        {
+          "name": "isSuspiciousContextChanged",
+          "startLine": 60,
+          "endLine": 63,
+          "params": [
+            "oldContextData",
+            "newContextData"
+          ]
+        },
+        {
+          "name": "isOldDataMatched",
+          "startLine": 65,
+          "endLine": 68,
+          "params": [
+            "oldSuspiciousContextData",
+            "userContextData"
+          ]
+        },
+        {
+          "name": "getOldSuspiciousContextData",
+          "startLine": 70,
+          "endLine": 81,
+          "params": [
+            "_id",
+            "currentContextData"
+          ]
+        },
+        {
+          "name": "addNewSuspiciousLogin",
+          "startLine": 83,
+          "endLine": 98,
+          "params": [
+            "_id",
+            "existingUser",
+            "currentContextData"
+          ]
+        },
+        {
+          "name": "verifyContextData",
+          "startLine": 100,
+          "endLine": 272,
+          "params": [
+            "req",
+            "existingUser"
+          ]
+        },
+        {
+          "name": "addContextData",
+          "startLine": 274,
+          "endLine": 327,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getAuthContextData",
+          "startLine": 332,
+          "endLine": 358,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getTrustedAuthContextData",
+          "startLine": 363,
+          "endLine": 392,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getBlockedAuthContextData",
+          "startLine": 397,
+          "endLine": 426,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getUserPreferences",
+          "startLine": 431,
+          "endLine": 445,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "deleteContextAuthData",
+          "startLine": 450,
+          "endLine": 464,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "blockContextAuthData",
+          "startLine": 469,
+          "endLine": 487,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "unblockContextAuthData",
+          "startLine": 492,
+          "endLine": 510,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCurrentContextData",
+          "callee": "geoip.lookup",
+          "lineNumber": 17
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "location.country.toString",
+          "lineNumber": 18
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "location.city.toString",
+          "lineNumber": 19
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.platform.toString",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.os.toString",
+          "lineNumber": 26
+        },
+        {
+          "caller": "getCurrentContextData",
+          "callee": "req.useragent.device.toString",
+          "lineNumber": 28
+        },
+        {
+          "caller": "isTrustedDevice",
+          "callee": "Object.keys(userContextData).every",
+          "lineNumber": 56
+        },
+        {
+          "caller": "isTrustedDevice",
+          "callee": "Object.keys",
+          "lineNumber": 56
+        },
+        {
+          "caller": "isSuspiciousContextChanged",
+          "callee": "Object.keys(oldContextData).some",
+          "lineNumber": 61
+        },
+        {
+          "caller": "isSuspiciousContextChanged",
+          "callee": "Object.keys",
+          "lineNumber": 61
+        },
+        {
+          "caller": "isOldDataMatched",
+          "callee": "Object.keys(oldSuspiciousContextData).every",
+          "lineNumber": 66
+        },
+        {
+          "caller": "isOldDataMatched",
+          "callee": "Object.keys",
+          "lineNumber": 66
+        },
+        {
+          "caller": "getOldSuspiciousContextData",
+          "callee": "SuspiciousLogin.findOne",
+          "lineNumber": 71
+        },
+        {
+          "caller": "addNewSuspiciousLogin",
+          "callee": "newSuspiciousLogin.save",
+          "lineNumber": 97
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "UserContext.findOne",
+          "lineNumber": 103
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "getCurrentContextData",
+          "lineNumber": 120
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "isTrustedDevice",
+          "lineNumber": 122
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "getOldSuspiciousContextData",
+          "lineNumber": 126
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "isSuspiciousContextChanged",
+          "lineNumber": 139
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "addNewSuspiciousLogin",
+          "lineNumber": 163
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "formatCreatedAt",
+          "lineNumber": 170
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "SuspiciousLogin.findByIdAndUpdate",
+          "lineNumber": 182
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "SuspiciousLogin.findByIdAndUpdate",
+          "lineNumber": 191
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "saveLogInfo",
+          "lineNumber": 200
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "isOldDataMatched",
+          "lineNumber": 215
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "addNewSuspiciousLogin",
+          "lineNumber": 220
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "formatCreatedAt",
+          "lineNumber": 227
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 243
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 246
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 249
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 252
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 255
+        },
+        {
+          "caller": "verifyContextData",
+          "callee": "mismatchedProps.push",
+          "lineNumber": 258
+        },
+        {
+          "caller": "addContextData",
+          "callee": "geoip.lookup",
+          "lineNumber": 278
+        },
+        {
+          "caller": "addContextData",
+          "callee": "location.country.toString",
+          "lineNumber": 279
+        },
+        {
+          "caller": "addContextData",
+          "callee": "location.city.toString",
+          "lineNumber": 280
+        },
+        {
+          "caller": "addContextData",
+          "callee": "req.useragent.platform.toString",
+          "lineNumber": 285
+        },
+        {
+          "caller": "addContextData",
+          "callee": "req.useragent.os.toString",
+          "lineNumber": 287
+        },
+        {
+          "caller": "addContextData",
+          "callee": "req.useragent.device.toString",
+          "lineNumber": 289
+        },
+        {
+          "caller": "addContextData",
+          "callee": "newUserContext.save",
+          "lineNumber": 318
+        },
+        {
+          "caller": "addContextData",
+          "callee": "res.status(200).json",
+          "lineNumber": 319
+        },
+        {
+          "caller": "addContextData",
+          "callee": "res.status",
+          "lineNumber": 319
+        },
+        {
+          "caller": "addContextData",
+          "callee": "res.status(500).json",
+          "lineNumber": 323
+        },
+        {
+          "caller": "addContextData",
+          "callee": "res.status",
+          "lineNumber": 323
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "UserContext.findOne",
+          "lineNumber": 334
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status(404).json",
+          "lineNumber": 337
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 337
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "formatCreatedAt",
+          "lineNumber": 341
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status(200).json",
+          "lineNumber": 352
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 352
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status(500).json",
+          "lineNumber": 354
+        },
+        {
+          "caller": "getAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 354
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "SuspiciousLogin.find",
+          "lineNumber": 365
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "result.map",
+          "lineNumber": 371
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "formatCreatedAt",
+          "lineNumber": 374
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "res.status(200).json",
+          "lineNumber": 386
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 386
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "res.status(500).json",
+          "lineNumber": 388
+        },
+        {
+          "caller": "getTrustedAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 388
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "SuspiciousLogin.find",
+          "lineNumber": 399
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "result.map",
+          "lineNumber": 405
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "formatCreatedAt",
+          "lineNumber": 408
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "res.status(200).json",
+          "lineNumber": 420
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 420
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "res.status(500).json",
+          "lineNumber": 422
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "res.status",
+          "lineNumber": 422
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "UserPreference.findOne",
+          "lineNumber": 433
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status(404).json",
+          "lineNumber": 436
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status",
+          "lineNumber": 436
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status(200).json",
+          "lineNumber": 439
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status",
+          "lineNumber": 439
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status(500).json",
+          "lineNumber": 441
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "res.status",
+          "lineNumber": 441
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "SuspiciousLogin.deleteOne",
+          "lineNumber": 454
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "res.status(200).json",
+          "lineNumber": 456
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 456
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "res.status(500).json",
+          "lineNumber": 460
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 460
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "SuspiciousLogin.findOneAndUpdate",
+          "lineNumber": 473
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "res.status(200).json",
+          "lineNumber": 479
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 479
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "res.status(500).json",
+          "lineNumber": 483
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 483
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "SuspiciousLogin.findOneAndUpdate",
+          "lineNumber": 496
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "res.status(200).json",
+          "lineNumber": 502
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 502
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "res.status(500).json",
+          "lineNumber": 506
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "res.status",
+          "lineNumber": 506
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/community.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 651,
+      "nonEmptyLines": 579,
+      "functions": [
+        {
+          "name": "getCommunities",
+          "startLine": 10,
+          "endLine": 19,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunity",
+          "startLine": 21,
+          "endLine": 34,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "createCommunity",
+          "startLine": 36,
+          "endLine": 46,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addRules",
+          "startLine": 48,
+          "endLine": 58,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addRulesToCommunity",
+          "startLine": 60,
+          "endLine": 84,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getMemberCommunities",
+          "startLine": 92,
+          "endLine": 108,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getNotMemberCommunities",
+          "startLine": 117,
+          "endLine": 136,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "joinCommunity",
+          "startLine": 141,
+          "endLine": 165,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "leaveCommunity",
+          "startLine": 170,
+          "endLine": 193,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "banUser",
+          "startLine": 200,
+          "endLine": 251,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "unbanUser",
+          "startLine": 258,
+          "endLine": 306,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addModToCommunity",
+          "startLine": 317,
+          "endLine": 376,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "reportPost",
+          "startLine": 384,
+          "endLine": 435,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getReportedPosts",
+          "startLine": 445,
+          "endLine": 512,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "removeReportedPost",
+          "startLine": 517,
+          "endLine": 559,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunityMembers",
+          "startLine": 564,
+          "endLine": 598,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunityMods",
+          "startLine": 603,
+          "endLine": 631,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCommunities",
+          "callee": "Community.find",
+          "lineNumber": 12
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status(200).json",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status(404).json",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "res.status",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findOne({\r\n      name: req.params.name,\r\n    })\r\n      .populate(\"rules\")\r\n      .lean",
+          "lineNumber": 23
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findOne({\r\n      name: req.params.name,\r\n    })\r\n      .populate",
+          "lineNumber": 23
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "Community.findOne",
+          "lineNumber": 23
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status(200).json",
+          "lineNumber": 28
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status",
+          "lineNumber": 28
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status(404).json",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "res.status",
+          "lineNumber": 30
+        },
+        {
+          "caller": "createCommunity",
+          "callee": "Community.insertMany",
+          "lineNumber": 39
+        },
+        {
+          "caller": "createCommunity",
+          "callee": "res.status(201).json",
+          "lineNumber": 40
+        },
+        {
+          "caller": "createCommunity",
+          "callee": "res.status",
+          "lineNumber": 40
+        },
+        {
+          "caller": "createCommunity",
+          "callee": "res.status(409).json",
+          "lineNumber": 42
+        },
+        {
+          "caller": "createCommunity",
+          "callee": "res.status",
+          "lineNumber": 42
+        },
+        {
+          "caller": "addRules",
+          "callee": "Rule.insertMany",
+          "lineNumber": 51
+        },
+        {
+          "caller": "addRules",
+          "callee": "res.status(201).json",
+          "lineNumber": 52
+        },
+        {
+          "caller": "addRules",
+          "callee": "res.status",
+          "lineNumber": 52
+        },
+        {
+          "caller": "addRules",
+          "callee": "res.status(409).json",
+          "lineNumber": 54
+        },
+        {
+          "caller": "addRules",
+          "callee": "res.status",
+          "lineNumber": 54
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "Rule.find",
+          "lineNumber": 63
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 65
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "res.status(201).json",
+          "lineNumber": 78
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "res.status",
+          "lineNumber": 78
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "res.status(409).json",
+          "lineNumber": 80
+        },
+        {
+          "caller": "addRulesToCommunity",
+          "callee": "res.status",
+          "lineNumber": 80
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "Community.find({\r\n      members: {\r\n        $in: [req.userId],\r\n      },\r\n    })\r\n      .select(\"_id name banner members description\")\r\n      .lean",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "Community.find({\r\n      members: {\r\n        $in: [req.userId],\r\n      },\r\n    })\r\n      .select",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "Community.find",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "res.status(200).json",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "res.status",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "res.status(500).json",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getMemberCommunities",
+          "callee": "res.status",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "Community.find({\r\n      members: {\r\n        $nin: [req.userId],\r\n      },\r\n      bannedUsers: {\r\n        $nin: [req.userId],\r\n      },\r\n    })\r\n      .select(\"_id name banner description members\")\r\n      .lean",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "Community.find({\r\n      members: {\r\n        $nin: [req.userId],\r\n      },\r\n      bannedUsers: {\r\n        $nin: [req.userId],\r\n      },\r\n    })\r\n      .select",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "Community.find",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "res.status(200).json",
+          "lineNumber": 130
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "res.status",
+          "lineNumber": 130
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "res.status(500).json",
+          "lineNumber": 132
+        },
+        {
+          "caller": "getNotMemberCommunities",
+          "callee": "res.status",
+          "lineNumber": 132
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 145
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "res.status(200).json",
+          "lineNumber": 159
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "res.status",
+          "lineNumber": 159
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "res.status(500).json",
+          "lineNumber": 161
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "res.status",
+          "lineNumber": 161
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 173
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "res.status(200).json",
+          "lineNumber": 187
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "res.status",
+          "lineNumber": 187
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "res.status(500).json",
+          "lineNumber": 189
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "res.status",
+          "lineNumber": 189
+        },
+        {
+          "caller": "banUser",
+          "callee": "Community.findOne",
+          "lineNumber": 204
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status(404).json",
+          "lineNumber": 209
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status",
+          "lineNumber": 209
+        },
+        {
+          "caller": "banUser",
+          "callee": "User.findById",
+          "lineNumber": 214
+        },
+        {
+          "caller": "banUser",
+          "callee": "community.moderators.some",
+          "lineNumber": 219
+        },
+        {
+          "caller": "banUser",
+          "callee": "moderator.toString",
+          "lineNumber": 220
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status(401).json",
+          "lineNumber": 223
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status",
+          "lineNumber": 223
+        },
+        {
+          "caller": "banUser",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 228
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 245
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status",
+          "lineNumber": 245
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 247
+        },
+        {
+          "caller": "banUser",
+          "callee": "res.status",
+          "lineNumber": 247
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "Community.findOne",
+          "lineNumber": 262
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status(404).json",
+          "lineNumber": 267
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status",
+          "lineNumber": 267
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "User.findById",
+          "lineNumber": 272
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "community.moderators.some",
+          "lineNumber": 277
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "moderator.toString",
+          "lineNumber": 278
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status(401).json",
+          "lineNumber": 281
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status",
+          "lineNumber": 281
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 286
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 300
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status",
+          "lineNumber": 300
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 302
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "res.status",
+          "lineNumber": 302
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "Community.findOne",
+          "lineNumber": 322
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status(404).json",
+          "lineNumber": 327
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status",
+          "lineNumber": 327
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "User.findById",
+          "lineNumber": 332
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "community.moderators.some",
+          "lineNumber": 337
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "moderator.toString",
+          "lineNumber": 338
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status(401).json",
+          "lineNumber": 341
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status",
+          "lineNumber": 341
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "User.findById",
+          "lineNumber": 346
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status(401).json",
+          "lineNumber": 349
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status",
+          "lineNumber": 349
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "Community.findOneAndUpdate",
+          "lineNumber": 354
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res\r\n      .status(200)\r\n      .json",
+          "lineNumber": 368
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res\r\n      .status",
+          "lineNumber": 368
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status(500).json",
+          "lineNumber": 372
+        },
+        {
+          "caller": "addModToCommunity",
+          "callee": "res.status",
+          "lineNumber": 372
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(400).json",
+          "lineNumber": 389
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 389
+        },
+        {
+          "caller": "reportPost",
+          "callee": "Post.findById",
+          "lineNumber": 394
+        },
+        {
+          "caller": "reportPost",
+          "callee": "post.community.toString",
+          "lineNumber": 396
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(400).json",
+          "lineNumber": 397
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 397
+        },
+        {
+          "caller": "reportPost",
+          "callee": "Report.findOne",
+          "lineNumber": 402
+        },
+        {
+          "caller": "reportPost",
+          "callee": "reportedPost.reportedBy.includes",
+          "lineNumber": 407
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(400).json",
+          "lineNumber": 408
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 408
+        },
+        {
+          "caller": "reportPost",
+          "callee": "reportedPost.reportedBy.push",
+          "lineNumber": 413
+        },
+        {
+          "caller": "reportPost",
+          "callee": "reportedPost.save",
+          "lineNumber": 414
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(200).json",
+          "lineNumber": 416
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 416
+        },
+        {
+          "caller": "reportPost",
+          "callee": "Report.create",
+          "lineNumber": 427
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(200).json",
+          "lineNumber": 429
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 429
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 431
+        },
+        {
+          "caller": "reportPost",
+          "callee": "res.status",
+          "lineNumber": 431
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .select(\"_id moderators\")\r\n      .lean",
+          "lineNumber": 448
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .select",
+          "lineNumber": 448
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Community.findOne",
+          "lineNumber": 448
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status(404).json",
+          "lineNumber": 455
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status",
+          "lineNumber": 455
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "User.findById",
+          "lineNumber": 460
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "community.moderators.some",
+          "lineNumber": 465
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "moderator.toString",
+          "lineNumber": 466
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status(401).json",
+          "lineNumber": 469
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status",
+          "lineNumber": 469
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Report.find({ community: communityId })\r\n      .populate({\r\n        path: \"post\",\r\n        model: \"Post\",\r\n        select: [\"_id\", \"body\", \"fileUrl\", \"createdAt\", \"user\"],\r\n        populate: {\r\n          path: \"user\",\r\n          model: \"User\",\r\n          select: [\"name\", \"avatar\"],\r\n        },\r\n      })\r\n      .populate({\r\n        path: \"reportedBy\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\"],\r\n      })\r\n      .sort({ reportDate: -1 })\r\n      .lean",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Report.find({ community: communityId })\r\n      .populate({\r\n        path: \"post\",\r\n        model: \"Post\",\r\n        select: [\"_id\", \"body\", \"fileUrl\", \"createdAt\", \"user\"],\r\n        populate: {\r\n          path: \"user\",\r\n          model: \"User\",\r\n          select: [\"name\", \"avatar\"],\r\n        },\r\n      })\r\n      .populate({\r\n        path: \"reportedBy\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\"],\r\n      })\r\n      .sort",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Report.find({ community: communityId })\r\n      .populate({\r\n        path: \"post\",\r\n        model: \"Post\",\r\n        select: [\"_id\", \"body\", \"fileUrl\", \"createdAt\", \"user\"],\r\n        populate: {\r\n          path: \"user\",\r\n          model: \"User\",\r\n          select: [\"name\", \"avatar\"],\r\n        },\r\n      })\r\n      .populate",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Report.find({ community: communityId })\r\n      .populate",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "Report.find",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status(404).json",
+          "lineNumber": 496
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status",
+          "lineNumber": 496
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "reportedPosts.forEach",
+          "lineNumber": 500
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "dayjs(post.reportDate).fromNow",
+          "lineNumber": 501
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "dayjs",
+          "lineNumber": 501
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 504
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status",
+          "lineNumber": 504
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 508
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "res.status",
+          "lineNumber": 508
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "Report.findOne",
+          "lineNumber": 521
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status(404).json",
+          "lineNumber": 526
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status",
+          "lineNumber": 526
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "Community.findById",
+          "lineNumber": 531
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "User.findById",
+          "lineNumber": 532
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "community.moderators.some",
+          "lineNumber": 538
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "moderator.toString",
+          "lineNumber": 539
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status(401).json",
+          "lineNumber": 542
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status",
+          "lineNumber": 542
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "Report.findOneAndDelete",
+          "lineNumber": 547
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status(200).json",
+          "lineNumber": 551
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status",
+          "lineNumber": 551
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 555
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "res.status",
+          "lineNumber": 555
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .populate({\r\n        path: \"members\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\", \"createdAt\", \"_id\", \"location\"],\r\n        match: { role: { $ne: \"moderator\" } },\r\n      })\r\n      .populate({\r\n        path: \"bannedUsers\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\", \"createdAt\", \"_id\", \"location\"],\r\n      })\r\n      .lean",
+          "lineNumber": 567
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .populate({\r\n        path: \"members\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\", \"createdAt\", \"_id\", \"location\"],\r\n        match: { role: { $ne: \"moderator\" } },\r\n      })\r\n      .populate",
+          "lineNumber": 567
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .populate",
+          "lineNumber": 567
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "Community.findOne",
+          "lineNumber": 567
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status(404).json",
+          "lineNumber": 584
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status",
+          "lineNumber": 584
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status(200).json",
+          "lineNumber": 592
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status",
+          "lineNumber": 592
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status(500).json",
+          "lineNumber": 594
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "res.status",
+          "lineNumber": 594
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .populate({\r\n        path: \"moderators\",\r\n        model: \"User\",\r\n        select: [\"name\", \"avatar\", \"createdAt\", \"_id\", \"location\"],\r\n        match: { role: \"moderator\" },\r\n      })\r\n      .lean",
+          "lineNumber": 606
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "Community.findOne({\r\n      name: communityName,\r\n    })\r\n      .populate",
+          "lineNumber": 606
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "Community.findOne",
+          "lineNumber": 606
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status(404).json",
+          "lineNumber": 618
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status",
+          "lineNumber": 618
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status(200).json",
+          "lineNumber": 625
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status",
+          "lineNumber": 625
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status(500).json",
+          "lineNumber": 627
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "res.status",
+          "lineNumber": 627
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 17,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/post.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 679,
+      "nonEmptyLines": 590,
+      "functions": [
+        {
+          "name": "createPost",
+          "startLine": 15,
+          "endLine": 59,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "confirmPost",
+          "startLine": 61,
+          "endLine": 104,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "rejectPost",
+          "startLine": 106,
+          "endLine": 127,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "clearPendingPosts",
+          "startLine": 129,
+          "endLine": 147,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getPost",
+          "startLine": 148,
+          "endLine": 174,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "findPostById",
+          "startLine": 176,
+          "endLine": 180,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "findCommentsByPostId",
+          "startLine": 182,
+          "endLine": 186,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "formatComments",
+          "startLine": 188,
+          "endLine": 192,
+          "params": [
+            "comments"
+          ]
+        },
+        {
+          "name": "countSavedPosts",
+          "startLine": 194,
+          "endLine": 195,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "findReportByPostAndUser",
+          "startLine": 197,
+          "endLine": 198,
+          "params": [
+            "postId",
+            "userId"
+          ]
+        },
+        {
+          "name": "getPosts",
+          "startLine": 200,
+          "endLine": 245,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getCommunityPosts",
+          "startLine": 253,
+          "endLine": 301,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getFollowingUsersPosts",
+          "startLine": 308,
+          "endLine": 346,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "deletePost",
+          "startLine": 348,
+          "endLine": 385,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "populatePost",
+          "startLine": 387,
+          "endLine": 397,
+          "params": [
+            "post"
+          ]
+        },
+        {
+          "name": "likePost",
+          "startLine": 403,
+          "endLine": 440,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "unlikePost",
+          "startLine": 442,
+          "endLine": 478,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addComment",
+          "startLine": 480,
+          "endLine": 508,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "savePost",
+          "startLine": 510,
+          "endLine": 512,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "unsavePost",
+          "startLine": 514,
+          "endLine": 516,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "saveOrUnsavePost",
+          "startLine": 526,
+          "endLine": 573,
+          "params": [
+            "req",
+            "res",
+            "operation"
+          ]
+        },
+        {
+          "name": "getSavedPosts",
+          "startLine": 578,
+          "endLine": 612,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getPublicPosts",
+          "startLine": 624,
+          "endLine": 660,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createPost",
+          "callee": "Community.findOne",
+          "lineNumber": 20
+        },
+        {
+          "caller": "createPost",
+          "callee": "deleteByPublicId",
+          "lineNumber": 27
+        },
+        {
+          "caller": "createPost",
+          "callee": "res.status(401).json",
+          "lineNumber": 30
+        },
+        {
+          "caller": "createPost",
+          "callee": "res.status",
+          "lineNumber": 30
+        },
+        {
+          "caller": "createPost",
+          "callee": "newPost.save",
+          "lineNumber": 43
+        },
+        {
+          "caller": "createPost",
+          "callee": "Post.findById(postId)\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .lean",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createPost",
+          "callee": "Post.findById(postId)\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createPost",
+          "callee": "Post.findById(postId)\r\n      .populate",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createPost",
+          "callee": "Post.findById",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createPost",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 51
+        },
+        {
+          "caller": "createPost",
+          "callee": "dayjs",
+          "lineNumber": 51
+        },
+        {
+          "caller": "createPost",
+          "callee": "res.json",
+          "lineNumber": 53
+        },
+        {
+          "caller": "createPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 55
+        },
+        {
+          "caller": "createPost",
+          "callee": "res.status",
+          "lineNumber": 55
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "PendingPost.findOne",
+          "lineNumber": 65
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "res.status(404).json",
+          "lineNumber": 71
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "res.status",
+          "lineNumber": 71
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "PendingPost.findOneAndDelete",
+          "lineNumber": 85
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "newPost.save",
+          "lineNumber": 88
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "Post.findById(postId)\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .lean",
+          "lineNumber": 91
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "Post.findById(postId)\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 91
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "Post.findById(postId)\r\n      .populate",
+          "lineNumber": 91
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "Post.findById",
+          "lineNumber": 91
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 96
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "dayjs",
+          "lineNumber": 96
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "res.json",
+          "lineNumber": 98
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 100
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "res.status",
+          "lineNumber": 100
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "PendingPost.findOne",
+          "lineNumber": 110
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status(404).json",
+          "lineNumber": 117
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status",
+          "lineNumber": 117
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "pendingPost.remove",
+          "lineNumber": 120
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status(201).json",
+          "lineNumber": 121
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status",
+          "lineNumber": 121
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 123
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "res.status",
+          "lineNumber": 123
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "User.findById",
+          "lineNumber": 131
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status(401).json",
+          "lineNumber": 133
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status",
+          "lineNumber": 133
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "date.setHours",
+          "lineNumber": 137
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "date.getHours",
+          "lineNumber": 137
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "PendingPost.deleteMany",
+          "lineNumber": 139
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 141
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status",
+          "lineNumber": 141
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 143
+        },
+        {
+          "caller": "clearPendingPosts",
+          "callee": "res.status",
+          "lineNumber": 143
+        },
+        {
+          "caller": "getPost",
+          "callee": "findPostById",
+          "lineNumber": 153
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status(404).json",
+          "lineNumber": 155
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status",
+          "lineNumber": 155
+        },
+        {
+          "caller": "getPost",
+          "callee": "findCommentsByPostId",
+          "lineNumber": 158
+        },
+        {
+          "caller": "getPost",
+          "callee": "formatComments",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getPost",
+          "callee": "formatCreatedAt",
+          "lineNumber": 161
+        },
+        {
+          "caller": "getPost",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 162
+        },
+        {
+          "caller": "getPost",
+          "callee": "dayjs",
+          "lineNumber": 162
+        },
+        {
+          "caller": "getPost",
+          "callee": "countSavedPosts",
+          "lineNumber": 163
+        },
+        {
+          "caller": "getPost",
+          "callee": "findReportByPostAndUser",
+          "lineNumber": 165
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status(200).json",
+          "lineNumber": 168
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status",
+          "lineNumber": 168
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status(500).json",
+          "lineNumber": 170
+        },
+        {
+          "caller": "getPost",
+          "callee": "res.status",
+          "lineNumber": 170
+        },
+        {
+          "caller": "findPostById",
+          "callee": "Post.findById(postId)\r\n    .populate(\"user\", \"name avatar username\")\r\n    .populate(\"community\", \"name\")\r\n    .lean",
+          "lineNumber": 177
+        },
+        {
+          "caller": "findPostById",
+          "callee": "Post.findById(postId)\r\n    .populate(\"user\", \"name avatar username\")\r\n    .populate",
+          "lineNumber": 177
+        },
+        {
+          "caller": "findPostById",
+          "callee": "Post.findById(postId)\r\n    .populate",
+          "lineNumber": 177
+        },
+        {
+          "caller": "findPostById",
+          "callee": "Post.findById",
+          "lineNumber": 177
+        },
+        {
+          "caller": "findCommentsByPostId",
+          "callee": "Comment.find({ post: postId })\r\n    .sort({ createdAt: -1 })\r\n    .populate(\"user\", \"name avatar username\")\r\n    .lean",
+          "lineNumber": 183
+        },
+        {
+          "caller": "findCommentsByPostId",
+          "callee": "Comment.find({ post: postId })\r\n    .sort({ createdAt: -1 })\r\n    .populate",
+          "lineNumber": 183
+        },
+        {
+          "caller": "findCommentsByPostId",
+          "callee": "Comment.find({ post: postId })\r\n    .sort",
+          "lineNumber": 183
+        },
+        {
+          "caller": "findCommentsByPostId",
+          "callee": "Comment.find",
+          "lineNumber": 183
+        },
+        {
+          "caller": "formatComments",
+          "callee": "comments.map",
+          "lineNumber": 189
+        },
+        {
+          "caller": "formatComments",
+          "callee": "dayjs(comment.createdAt).fromNow",
+          "lineNumber": 191
+        },
+        {
+          "caller": "formatComments",
+          "callee": "dayjs",
+          "lineNumber": 191
+        },
+        {
+          "caller": "countSavedPosts",
+          "callee": "User.countDocuments",
+          "lineNumber": 195
+        },
+        {
+          "caller": "findReportByPostAndUser",
+          "callee": "Report.findOne",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Community.find",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getPosts",
+          "callee": "communities.map",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip(parseInt(skip))\r\n      .limit(parseInt(limit))\r\n      .lean",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip(parseInt(skip))\r\n      .limit",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find({\r\n      community: {\r\n        $in: communityIds,\r\n      },\r\n    })\r\n      .sort",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.find",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getPosts",
+          "callee": "parseInt",
+          "lineNumber": 221
+        },
+        {
+          "caller": "getPosts",
+          "callee": "parseInt",
+          "lineNumber": 222
+        },
+        {
+          "caller": "getPosts",
+          "callee": "posts.map",
+          "lineNumber": 225
+        },
+        {
+          "caller": "getPosts",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 227
+        },
+        {
+          "caller": "getPosts",
+          "callee": "dayjs",
+          "lineNumber": 227
+        },
+        {
+          "caller": "getPosts",
+          "callee": "Post.countDocuments",
+          "lineNumber": 230
+        },
+        {
+          "caller": "getPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 236
+        },
+        {
+          "caller": "getPosts",
+          "callee": "res.status",
+          "lineNumber": 236
+        },
+        {
+          "caller": "getPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 241
+        },
+        {
+          "caller": "getPosts",
+          "callee": "res.status",
+          "lineNumber": 241
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Community.findOne",
+          "lineNumber": 260
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status(401).json",
+          "lineNumber": 266
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status",
+          "lineNumber": 266
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip(parseInt(skip))\r\n      .limit(parseInt(limit))\r\n      .lean",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip(parseInt(skip))\r\n      .limit",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .skip",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find({\r\n      community: communityId,\r\n    })\r\n      .sort",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.find",
+          "lineNumber": 271
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "parseInt",
+          "lineNumber": 279
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "parseInt",
+          "lineNumber": 280
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "posts.map",
+          "lineNumber": 283
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 285
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "dayjs",
+          "lineNumber": 285
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "Post.countDocuments",
+          "lineNumber": 288
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 292
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status",
+          "lineNumber": 292
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 297
+        },
+        {
+          "caller": "getCommunityPosts",
+          "callee": "res.status",
+          "lineNumber": 297
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Relationship.find",
+          "lineNumber": 313
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "following.map",
+          "lineNumber": 317
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find({\r\n      user: {\r\n        $in: followingIds,\r\n      },\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .limit(20)\r\n      .lean",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find({\r\n      user: {\r\n        $in: followingIds,\r\n      },\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate(\"community\", \"name\")\r\n      .limit",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find({\r\n      user: {\r\n        $in: followingIds,\r\n      },\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find({\r\n      user: {\r\n        $in: followingIds,\r\n      },\r\n      community: communityId,\r\n    })\r\n      .sort({\r\n        createdAt: -1,\r\n      })\r\n      .populate",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find({\r\n      user: {\r\n        $in: followingIds,\r\n      },\r\n      community: communityId,\r\n    })\r\n      .sort",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "Post.find",
+          "lineNumber": 321
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "posts.map",
+          "lineNumber": 335
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 337
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "dayjs",
+          "lineNumber": 337
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 340
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "res.status",
+          "lineNumber": 340
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 342
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "res.status",
+          "lineNumber": 342
+        },
+        {
+          "caller": "deletePost",
+          "callee": "Post.findById",
+          "lineNumber": 351
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status(404).json",
+          "lineNumber": 354
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status",
+          "lineNumber": 354
+        },
+        {
+          "caller": "deletePost",
+          "callee": "User.findById",
+          "lineNumber": 359
+        },
+        {
+          "caller": "deletePost",
+          "callee": "Community.findById",
+          "lineNumber": 360
+        },
+        {
+          "caller": "deletePost",
+          "callee": "post.user.toString",
+          "lineNumber": 364
+        },
+        {
+          "caller": "deletePost",
+          "callee": "community.moderators.some",
+          "lineNumber": 367
+        },
+        {
+          "caller": "deletePost",
+          "callee": "moderator.toString",
+          "lineNumber": 368
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status(401).json",
+          "lineNumber": 371
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status",
+          "lineNumber": 371
+        },
+        {
+          "caller": "deletePost",
+          "callee": "post.remove",
+          "lineNumber": 376
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status(200).json",
+          "lineNumber": 377
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status",
+          "lineNumber": 377
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status(404).json",
+          "lineNumber": 381
+        },
+        {
+          "caller": "deletePost",
+          "callee": "res.status",
+          "lineNumber": 381
+        },
+        {
+          "caller": "populatePost",
+          "callee": "User.countDocuments",
+          "lineNumber": 388
+        },
+        {
+          "caller": "populatePost",
+          "callee": "post.toObject",
+          "lineNumber": 393
+        },
+        {
+          "caller": "populatePost",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 394
+        },
+        {
+          "caller": "populatePost",
+          "callee": "dayjs",
+          "lineNumber": 394
+        },
+        {
+          "caller": "likePost",
+          "callee": "Post.findOneAndUpdate(\r\n      {\r\n        _id: id,\r\n        likes: {\r\n          $ne: userId,\r\n        },\r\n      },\r\n      {\r\n        $addToSet: {\r\n          likes: userId,\r\n        },\r\n      },\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 407
+        },
+        {
+          "caller": "likePost",
+          "callee": "Post.findOneAndUpdate(\r\n      {\r\n        _id: id,\r\n        likes: {\r\n          $ne: userId,\r\n        },\r\n      },\r\n      {\r\n        $addToSet: {\r\n          likes: userId,\r\n        },\r\n      },\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .populate",
+          "lineNumber": 407
+        },
+        {
+          "caller": "likePost",
+          "callee": "Post.findOneAndUpdate",
+          "lineNumber": 407
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status(404).json",
+          "lineNumber": 427
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status",
+          "lineNumber": 427
+        },
+        {
+          "caller": "likePost",
+          "callee": "populatePost",
+          "lineNumber": 432
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status(200).json",
+          "lineNumber": 434
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status",
+          "lineNumber": 434
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status(500).json",
+          "lineNumber": 436
+        },
+        {
+          "caller": "likePost",
+          "callee": "res.status",
+          "lineNumber": 436
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "Post.findOneAndUpdate(\r\n      {\r\n        _id: id,\r\n        likes: userId,\r\n      },\r\n      {\r\n        $pull: {\r\n          likes: userId,\r\n        },\r\n      },\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 447
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "Post.findOneAndUpdate(\r\n      {\r\n        _id: id,\r\n        likes: userId,\r\n      },\r\n      {\r\n        $pull: {\r\n          likes: userId,\r\n        },\r\n      },\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .populate",
+          "lineNumber": 447
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "Post.findOneAndUpdate",
+          "lineNumber": 447
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status(404).json",
+          "lineNumber": 465
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status",
+          "lineNumber": 465
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "populatePost",
+          "lineNumber": 470
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status(200).json",
+          "lineNumber": 472
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status",
+          "lineNumber": 472
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status(500).json",
+          "lineNumber": 474
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "res.status",
+          "lineNumber": 474
+        },
+        {
+          "caller": "addComment",
+          "callee": "newComment.save",
+          "lineNumber": 489
+        },
+        {
+          "caller": "addComment",
+          "callee": "Post.findOneAndUpdate",
+          "lineNumber": 490
+        },
+        {
+          "caller": "addComment",
+          "callee": "res.status(200).json",
+          "lineNumber": 500
+        },
+        {
+          "caller": "addComment",
+          "callee": "res.status",
+          "lineNumber": 500
+        },
+        {
+          "caller": "addComment",
+          "callee": "res.status(500).json",
+          "lineNumber": 504
+        },
+        {
+          "caller": "addComment",
+          "callee": "res.status",
+          "lineNumber": 504
+        },
+        {
+          "caller": "savePost",
+          "callee": "saveOrUnsavePost",
+          "lineNumber": 511
+        },
+        {
+          "caller": "unsavePost",
+          "callee": "saveOrUnsavePost",
+          "lineNumber": 515
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "User.findOneAndUpdate(\r\n      {\r\n        _id: userId,\r\n      },\r\n      update,\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .select(\"savedPosts\")\r\n      .populate",
+          "lineNumber": 538
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "User.findOneAndUpdate(\r\n      {\r\n        _id: userId,\r\n      },\r\n      update,\r\n      {\r\n        new: true,\r\n      }\r\n    )\r\n      .select",
+          "lineNumber": 538
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "User.findOneAndUpdate",
+          "lineNumber": 538
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status(404).json",
+          "lineNumber": 557
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status",
+          "lineNumber": 557
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "updatedUserPost.savedPosts.map",
+          "lineNumber": 562
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "post.toObject",
+          "lineNumber": 563
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 564
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "dayjs",
+          "lineNumber": 564
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status(200).json",
+          "lineNumber": 567
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status",
+          "lineNumber": 567
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status(500).json",
+          "lineNumber": 569
+        },
+        {
+          "caller": "saveOrUnsavePost",
+          "callee": "res.status",
+          "lineNumber": 569
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "User.findById",
+          "lineNumber": 581
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status(404).json",
+          "lineNumber": 583
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status",
+          "lineNumber": 583
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "Community.find({ members: userId }).distinct",
+          "lineNumber": 591
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "Community.find",
+          "lineNumber": 591
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "Post.find({\r\n      community: { $in: communityIds },\r\n      _id: { $in: user.savedPosts },\r\n    })\r\n      .populate(\"user\", \"name avatar username\")\r\n      .populate",
+          "lineNumber": 594
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "Post.find({\r\n      community: { $in: communityIds },\r\n      _id: { $in: user.savedPosts },\r\n    })\r\n      .populate",
+          "lineNumber": 594
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "Post.find",
+          "lineNumber": 594
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "savedPosts.map",
+          "lineNumber": 601
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "post.toObject",
+          "lineNumber": 602
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 603
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "dayjs",
+          "lineNumber": 603
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 606
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status",
+          "lineNumber": 606
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 608
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "res.status",
+          "lineNumber": 608
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Relationship.exists",
+          "lineNumber": 629
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Community.find({\r\n      members: { $all: [currentUserId, publicUserId] },\r\n    }).distinct",
+          "lineNumber": 637
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Community.find",
+          "lineNumber": 637
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find({\r\n      community: { $in: commonCommunityIds },\r\n      user: publicUserId,\r\n    })\r\n      .populate(\"user\", \"_id name avatar username\")\r\n      .populate(\"community\", \"_id name\")\r\n      .sort(\"-createdAt\")\r\n      .limit(10)\r\n      .exec",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find({\r\n      community: { $in: commonCommunityIds },\r\n      user: publicUserId,\r\n    })\r\n      .populate(\"user\", \"_id name avatar username\")\r\n      .populate(\"community\", \"_id name\")\r\n      .sort(\"-createdAt\")\r\n      .limit",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find({\r\n      community: { $in: commonCommunityIds },\r\n      user: publicUserId,\r\n    })\r\n      .populate(\"user\", \"_id name avatar username\")\r\n      .populate(\"community\", \"_id name\")\r\n      .sort",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find({\r\n      community: { $in: commonCommunityIds },\r\n      user: publicUserId,\r\n    })\r\n      .populate(\"user\", \"_id name avatar username\")\r\n      .populate",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find({\r\n      community: { $in: commonCommunityIds },\r\n      user: publicUserId,\r\n    })\r\n      .populate",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "Post.find",
+          "lineNumber": 641
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "publicPosts.map",
+          "lineNumber": 651
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "post.toObject",
+          "lineNumber": 652
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "dayjs(post.createdAt).fromNow",
+          "lineNumber": 653
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "dayjs",
+          "lineNumber": 653
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "res.status(200).json",
+          "lineNumber": 656
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "res.status",
+          "lineNumber": 656
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "res.status(500).json",
+          "lineNumber": 658
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "res.status",
+          "lineNumber": 658
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 23,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/profile.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 300,
+      "nonEmptyLines": 265,
+      "functions": [
+        {
+          "name": "getPublicUsers",
+          "startLine": 17,
+          "endLine": 75,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getPublicUser",
+          "startLine": 91,
+          "endLine": 166,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "followUser",
+          "startLine": 173,
+          "endLine": 212,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "unfollowUser",
+          "startLine": 219,
+          "endLine": 261,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getFollowingUsers",
+          "startLine": 271,
+          "endLine": 292,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getPublicUsers",
+          "callee": "Relationship.find({ follower: userId }).distinct",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "Relationship.find",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "mongoose.Types.ObjectId",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "User.aggregate",
+          "lineNumber": 29
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "res.status(200).json",
+          "lineNumber": 71
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "res.status",
+          "lineNumber": 71
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "res.status(500).json",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "res.status",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "User.findById(id).select",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "User.findById",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status(404).json",
+          "lineNumber": 101
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status",
+          "lineNumber": 101
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Post.countDocuments",
+          "lineNumber": 103
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({ members: user._id })\r\n      .select(\"name\")\r\n      .lean",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({ members: user._id })\r\n      .select",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({\r\n      members: currentUserId,\r\n    })\r\n      .select(\"_id name\")\r\n      .lean",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({\r\n      members: currentUserId,\r\n    })\r\n      .select",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({ members: user._id })\r\n      .select(\"_id name\")\r\n      .lean",
+          "lineNumber": 114
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find({ members: user._id })\r\n      .select",
+          "lineNumber": 114
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Community.find",
+          "lineNumber": 114
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "currentUserCommunities.filter",
+          "lineNumber": 118
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "userCommunities.some",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "userComm._id.equals",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Relationship.findOne",
+          "lineNumber": 122
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs(isFollowing.createdAt).format",
+          "lineNumber": 128
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs",
+          "lineNumber": 128
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs().subtract(30, \"day\").toDate",
+          "lineNumber": 131
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs().subtract",
+          "lineNumber": 131
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs",
+          "lineNumber": 131
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "Post.aggregate",
+          "lineNumber": 132
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs(user.createdAt).format",
+          "lineNumber": 151
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "dayjs",
+          "lineNumber": 151
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 162
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "res.status",
+          "lineNumber": 162
+        },
+        {
+          "caller": "followUser",
+          "callee": "Relationship.exists",
+          "lineNumber": 178
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status(400).json",
+          "lineNumber": 184
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status",
+          "lineNumber": 184
+        },
+        {
+          "caller": "followUser",
+          "callee": "Promise.all",
+          "lineNumber": 189
+        },
+        {
+          "caller": "followUser",
+          "callee": "User.findByIdAndUpdate",
+          "lineNumber": 190
+        },
+        {
+          "caller": "followUser",
+          "callee": "User.findByIdAndUpdate",
+          "lineNumber": 195
+        },
+        {
+          "caller": "followUser",
+          "callee": "Relationship.create",
+          "lineNumber": 202
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 204
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status",
+          "lineNumber": 204
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 208
+        },
+        {
+          "caller": "followUser",
+          "callee": "res.status",
+          "lineNumber": 208
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "Relationship.exists",
+          "lineNumber": 225
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status(400).json",
+          "lineNumber": 231
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status",
+          "lineNumber": 231
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "Promise.all",
+          "lineNumber": 235
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "User.findByIdAndUpdate",
+          "lineNumber": 236
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "User.findByIdAndUpdate",
+          "lineNumber": 241
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "Relationship.deleteOne",
+          "lineNumber": 248
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 253
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status",
+          "lineNumber": 253
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 257
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "res.status",
+          "lineNumber": 257
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "Relationship.find({\r\n      follower: req.userId,\r\n    })\r\n      .populate(\"following\", \"_id name avatar location username\")\r\n      .lean",
+          "lineNumber": 273
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "Relationship.find({\r\n      follower: req.userId,\r\n    })\r\n      .populate",
+          "lineNumber": 273
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "Relationship.find",
+          "lineNumber": 273
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "relationships\r\n      .map((relationship) => ({\r\n        ...relationship.following,\r\n        followingSince: relationship.createdAt,\r\n      }))\r\n      .sort",
+          "lineNumber": 279
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "relationships\r\n      .map",
+          "lineNumber": 279
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "res.status(200).json",
+          "lineNumber": 286
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "res.status",
+          "lineNumber": 286
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "res.status(500).json",
+          "lineNumber": 288
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "res.status",
+          "lineNumber": 288
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/search.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "escapeRegex",
+          "startLine": 5,
+          "endLine": 5,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "sortUsersByRelevance",
+          "startLine": 7,
+          "endLine": 17,
+          "params": [
+            "users",
+            "query"
+          ]
+        },
+        {
+          "name": "search",
+          "startLine": 19,
+          "endLine": 67,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "escapeRegex",
+          "callee": "text.replace",
+          "lineNumber": 5
+        },
+        {
+          "caller": "sortUsersByRelevance",
+          "callee": "query.toLowerCase",
+          "lineNumber": 8
+        },
+        {
+          "caller": "rank",
+          "callee": "(user.username || \"\").toLowerCase",
+          "lineNumber": 10
+        },
+        {
+          "caller": "rank",
+          "callee": "(user.name || \"\").toLowerCase",
+          "lineNumber": 11
+        },
+        {
+          "caller": "rank",
+          "callee": "username.startsWith",
+          "lineNumber": 12
+        },
+        {
+          "caller": "rank",
+          "callee": "name.startsWith",
+          "lineNumber": 13
+        },
+        {
+          "caller": "sortUsersByRelevance",
+          "callee": "users.sort",
+          "lineNumber": 16
+        },
+        {
+          "caller": "sortUsersByRelevance",
+          "callee": "rank",
+          "lineNumber": 16
+        },
+        {
+          "caller": "sortUsersByRelevance",
+          "callee": "rank",
+          "lineNumber": 16
+        },
+        {
+          "caller": "search",
+          "callee": "(searchQuery || \"\").trim().replace",
+          "lineNumber": 22
+        },
+        {
+          "caller": "search",
+          "callee": "(searchQuery || \"\").trim",
+          "lineNumber": 22
+        },
+        {
+          "caller": "search",
+          "callee": "Community.find({ members: userId }).distinct",
+          "lineNumber": 24
+        },
+        {
+          "caller": "search",
+          "callee": "Community.find",
+          "lineNumber": 24
+        },
+        {
+          "caller": "search",
+          "callee": "escapeRegex",
+          "lineNumber": 28
+        },
+        {
+          "caller": "search",
+          "callee": "Promise.all",
+          "lineNumber": 30
+        },
+        {
+          "caller": "search",
+          "callee": "User.find({\r\n        $or: [{ name: regex }, { username: regex }],\r\n      })\r\n        .select(\"_id name username avatar\")\r\n        .limit(8)\r\n        .lean()\r\n        .then",
+          "lineNumber": 31
+        },
+        {
+          "caller": "search",
+          "callee": "User.find({\r\n        $or: [{ name: regex }, { username: regex }],\r\n      })\r\n        .select(\"_id name username avatar\")\r\n        .limit(8)\r\n        .lean",
+          "lineNumber": 31
+        },
+        {
+          "caller": "search",
+          "callee": "User.find({\r\n        $or: [{ name: regex }, { username: regex }],\r\n      })\r\n        .select(\"_id name username avatar\")\r\n        .limit",
+          "lineNumber": 31
+        },
+        {
+          "caller": "search",
+          "callee": "User.find({\r\n        $or: [{ name: regex }, { username: regex }],\r\n      })\r\n        .select",
+          "lineNumber": 31
+        },
+        {
+          "caller": "search",
+          "callee": "User.find",
+          "lineNumber": 31
+        },
+        {
+          "caller": "search",
+          "callee": "sortUsersByRelevance",
+          "lineNumber": 37
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find({\r\n        community: { $in: communities },\r\n        $text: { $search: normalizedQuery },\r\n      })\r\n        .select(\"_id content\")\r\n        .populate(\"user\", \"name avatar username\")\r\n        .populate(\"community\", \"name\")\r\n        .lean()\r\n        .exec",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find({\r\n        community: { $in: communities },\r\n        $text: { $search: normalizedQuery },\r\n      })\r\n        .select(\"_id content\")\r\n        .populate(\"user\", \"name avatar username\")\r\n        .populate(\"community\", \"name\")\r\n        .lean",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find({\r\n        community: { $in: communities },\r\n        $text: { $search: normalizedQuery },\r\n      })\r\n        .select(\"_id content\")\r\n        .populate(\"user\", \"name avatar username\")\r\n        .populate",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find({\r\n        community: { $in: communities },\r\n        $text: { $search: normalizedQuery },\r\n      })\r\n        .select(\"_id content\")\r\n        .populate",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find({\r\n        community: { $in: communities },\r\n        $text: { $search: normalizedQuery },\r\n      })\r\n        .select",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Post.find",
+          "lineNumber": 38
+        },
+        {
+          "caller": "search",
+          "callee": "Community.findOne({\r\n        $text: { $search: normalizedQuery },\r\n        members: { $in: userId },\r\n      }).select",
+          "lineNumber": 47
+        },
+        {
+          "caller": "search",
+          "callee": "Community.findOne",
+          "lineNumber": 47
+        },
+        {
+          "caller": "search",
+          "callee": "Community.findOne({\r\n        $text: { $search: normalizedQuery },\r\n        members: { $nin: userId },\r\n      }).select",
+          "lineNumber": 51
+        },
+        {
+          "caller": "search",
+          "callee": "Community.findOne",
+          "lineNumber": 51
+        },
+        {
+          "caller": "search",
+          "callee": "posts.forEach",
+          "lineNumber": 57
+        },
+        {
+          "caller": "search",
+          "callee": "post.content.substring",
+          "lineNumber": 59
+        },
+        {
+          "caller": "search",
+          "callee": "res.status(200).json",
+          "lineNumber": 63
+        },
+        {
+          "caller": "search",
+          "callee": "res.status",
+          "lineNumber": 63
+        },
+        {
+          "caller": "search",
+          "callee": "res.status(500).json",
+          "lineNumber": 65
+        },
+        {
+          "caller": "search",
+          "callee": "res.status",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/controllers/user.controller.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 314,
+      "nonEmptyLines": 282,
+      "functions": [
+        {
+          "name": "refreshToken",
+          "startLine": 9,
+          "endLine": 85,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getModProfile",
+          "startLine": 88,
+          "endLine": 104,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "isBcryptHash",
+          "startLine": 108,
+          "endLine": 108,
+          "params": [
+            "password"
+          ]
+        },
+        {
+          "name": "signin",
+          "startLine": 110,
+          "endLine": 190,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "logout",
+          "startLine": 192,
+          "endLine": 203,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "getUser",
+          "startLine": 205,
+          "endLine": 221,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "updateInfo",
+          "startLine": 223,
+          "endLine": 239,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "forgotPassword",
+          "startLine": 241,
+          "endLine": 253,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "resetPassword",
+          "startLine": 255,
+          "endLine": 267,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "addUser",
+          "startLine": 269,
+          "endLine": 302,
+          "params": [
+            "req",
+            "res"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "refreshToken",
+          "callee": "Token.findOne",
+          "lineNumber": 13
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 18
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 18
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "User.findById",
+          "lineNumber": 23
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "existingToken.deleteOne",
+          "lineNumber": 25
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 27
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 27
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "jwt.verify",
+          "lineNumber": 35
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "existingToken.deleteOne",
+          "lineNumber": 41
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 43
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 43
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "Date.now",
+          "lineNumber": 50
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "existingToken.deleteOne",
+          "lineNumber": 51
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 52
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 52
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "existingUser._id.toString",
+          "lineNumber": 60
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "existingToken.deleteOne",
+          "lineNumber": 61
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 63
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 63
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "jwt.sign",
+          "lineNumber": 73
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(200).json",
+          "lineNumber": 75
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 75
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "new Date().toLocaleString",
+          "lineNumber": 78
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status(500).json",
+          "lineNumber": 81
+        },
+        {
+          "caller": "refreshToken",
+          "callee": "res.status",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "User.findById(req.user.id).select",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "User.findById",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status(404).json",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status(200).json",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status(500).json",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "res.status",
+          "lineNumber": 100
+        },
+        {
+          "caller": "isBcryptHash",
+          "callee": "/^\\$2[abyx]/.test",
+          "lineNumber": 108
+        },
+        {
+          "caller": "signin",
+          "callee": "User.findOne",
+          "lineNumber": 114
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(401).json",
+          "lineNumber": 116
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 116
+        },
+        {
+          "caller": "signin",
+          "callee": "isBcryptHash",
+          "lineNumber": 127
+        },
+        {
+          "caller": "signin",
+          "callee": "bcrypt.compare",
+          "lineNumber": 129
+        },
+        {
+          "caller": "signin",
+          "callee": "bcrypt.genSalt",
+          "lineNumber": 136
+        },
+        {
+          "caller": "signin",
+          "callee": "bcrypt.hash",
+          "lineNumber": 137
+        },
+        {
+          "caller": "signin",
+          "callee": "existingUser.save",
+          "lineNumber": 138
+        },
+        {
+          "caller": "signin",
+          "callee": "console.error",
+          "lineNumber": 140
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(401).json",
+          "lineNumber": 148
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 148
+        },
+        {
+          "caller": "signin",
+          "callee": "jwt.sign",
+          "lineNumber": 155
+        },
+        {
+          "caller": "signin",
+          "callee": "jwt.sign",
+          "lineNumber": 163
+        },
+        {
+          "caller": "signin",
+          "callee": "Token.findOneAndDelete",
+          "lineNumber": 170
+        },
+        {
+          "caller": "signin",
+          "callee": "tokenRecord.save",
+          "lineNumber": 176
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(200).json",
+          "lineNumber": 179
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 179
+        },
+        {
+          "caller": "signin",
+          "callee": "new Date().toLocaleString",
+          "lineNumber": 182
+        },
+        {
+          "caller": "signin",
+          "callee": "console.error",
+          "lineNumber": 185
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status(500).json",
+          "lineNumber": 186
+        },
+        {
+          "caller": "signin",
+          "callee": "res.status",
+          "lineNumber": 186
+        },
+        {
+          "caller": "logout",
+          "callee": "Token.deleteOne",
+          "lineNumber": 194
+        },
+        {
+          "caller": "logout",
+          "callee": "res.status(200).json",
+          "lineNumber": 195
+        },
+        {
+          "caller": "logout",
+          "callee": "res.status",
+          "lineNumber": 195
+        },
+        {
+          "caller": "logout",
+          "callee": "res.status(500).json",
+          "lineNumber": 199
+        },
+        {
+          "caller": "logout",
+          "callee": "res.status",
+          "lineNumber": 199
+        },
+        {
+          "caller": "getUser",
+          "callee": "User.findById(req.user.id).select",
+          "lineNumber": 207
+        },
+        {
+          "caller": "getUser",
+          "callee": "User.findById",
+          "lineNumber": 207
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status(404).json",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status(200).json",
+          "lineNumber": 213
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status",
+          "lineNumber": 213
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 217
+        },
+        {
+          "caller": "getUser",
+          "callee": "res.status",
+          "lineNumber": 217
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "User.findByIdAndUpdate(\n      req.user.id,\n      { name },\n      { new: true }\n    ).select",
+          "lineNumber": 226
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "User.findByIdAndUpdate",
+          "lineNumber": 226
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "res.status(200).json",
+          "lineNumber": 231
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "res.status",
+          "lineNumber": 231
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "res.status(500).json",
+          "lineNumber": 235
+        },
+        {
+          "caller": "updateInfo",
+          "callee": "res.status",
+          "lineNumber": 235
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "res.status(200).json",
+          "lineNumber": 245
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "res.status",
+          "lineNumber": 245
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "res.status(500).json",
+          "lineNumber": 249
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "res.status",
+          "lineNumber": 249
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "res.status(200).json",
+          "lineNumber": 259
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "res.status",
+          "lineNumber": 259
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "res.status(500).json",
+          "lineNumber": 263
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "res.status",
+          "lineNumber": 263
+        },
+        {
+          "caller": "addUser",
+          "callee": "User.findOne",
+          "lineNumber": 273
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status(409).json",
+          "lineNumber": 275
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status",
+          "lineNumber": 275
+        },
+        {
+          "caller": "addUser",
+          "callee": "user.save",
+          "lineNumber": 287
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status(201).json",
+          "lineNumber": 288
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status",
+          "lineNumber": 288
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status(500).json",
+          "lineNumber": 298
+        },
+        {
+          "caller": "addUser",
+          "callee": "res.status",
+          "lineNumber": 298
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/auth/adminAuth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "requireAdminAuth",
+          "startLine": 4,
+          "endLine": 19,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "requireAdminAuth",
+          "callee": "req.headers.authorization.split",
+          "lineNumber": 6
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "jwt.verify",
+          "lineNumber": 7
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "Admin.findById",
+          "lineNumber": 9
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "next",
+          "lineNumber": 12
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "res.status(401).json",
+          "lineNumber": 14
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "res.status",
+          "lineNumber": 14
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "res.status(401).json",
+          "lineNumber": 17
+        },
+        {
+          "caller": "requireAdminAuth",
+          "callee": "res.status",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/auth/decodeToken.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "decodeToken",
+          "startLine": 8,
+          "endLine": 18,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "decodeToken",
+          "callee": "authHeader.split",
+          "lineNumber": 10
+        },
+        {
+          "caller": "decodeToken",
+          "callee": "jwt.verify",
+          "lineNumber": 12
+        },
+        {
+          "caller": "decodeToken",
+          "callee": "next",
+          "lineNumber": 14
+        },
+        {
+          "caller": "decodeToken",
+          "callee": "res.status(401).json",
+          "lineNumber": 16
+        },
+        {
+          "caller": "decodeToken",
+          "callee": "res.status",
+          "lineNumber": 16
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/limiter/limiter.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "createLimiter",
+          "startLine": 4,
+          "endLine": 10,
+          "params": [
+            "windowMs",
+            "max",
+            "message"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createLimiter",
+          "callee": "rateLimit",
+          "lineNumber": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/logger/logInfo.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "saveLogInfo",
+          "startLine": 11,
+          "endLine": 31,
+          "params": [
+            "req",
+            "message",
+            "type",
+            "level"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "saveLogInfo",
+          "callee": "getCurrentContextData",
+          "lineNumber": 16
+        },
+        {
+          "caller": "saveLogInfo",
+          "callee": "log.save",
+          "lineNumber": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/post/fileUpload.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "fileUpload",
+          "startLine": 4,
+          "endLine": 55,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "fileUpload",
+          "callee": "multer.memoryStorage",
+          "lineNumber": 5
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "multer",
+          "lineNumber": 7
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "file.mimetype.startsWith",
+          "lineNumber": 14
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "file.mimetype.startsWith",
+          "lineNumber": 15
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "cb",
+          "lineNumber": 17
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "cb",
+          "lineNumber": 19
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "upload.any()",
+          "lineNumber": 24
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "upload.any",
+          "lineNumber": 24
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "res.status(500).json",
+          "lineNumber": 26
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "res.status",
+          "lineNumber": 26
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "next",
+          "lineNumber": 34
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "uploadFromBuffer",
+          "lineNumber": 39
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "file.mimetype.split",
+          "lineNumber": 45
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "next",
+          "lineNumber": 46
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "res.status(500).json",
+          "lineNumber": 48
+        },
+        {
+          "caller": "fileUpload",
+          "callee": "res.status",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/post/postConfirmation.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "postConfirmation",
+          "startLine": 9,
+          "endLine": 54,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "postConfirmation",
+          "callee": "generateConfirmationToken",
+          "lineNumber": 11
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "Community.findOne",
+          "lineNumber": 17
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "deleteByPublicId",
+          "lineNumber": 24
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status(401).json",
+          "lineNumber": 27
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status",
+          "lineNumber": 27
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "newPendingPost.save",
+          "lineNumber": 43
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status(500).json",
+          "lineNumber": 45
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status",
+          "lineNumber": 45
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status(403).json",
+          "lineNumber": 50
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "res.status",
+          "lineNumber": 50
+        },
+        {
+          "caller": "postConfirmation",
+          "callee": "next",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/post/userInputValidator.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 35,
+      "functions": [
+        {
+          "name": "validatorHandler",
+          "startLine": 23,
+          "endLine": 34,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "validatorHandler",
+          "callee": "validationResult",
+          "lineNumber": 24
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "errors.isEmpty",
+          "lineNumber": 25
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "next",
+          "lineNumber": 26
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "errors\r\n      .array()\r\n      .map((error) => error.msg)\r\n      .join",
+          "lineNumber": 28
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "errors\r\n      .array()\r\n      .map",
+          "lineNumber": 28
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "errors\r\n      .array",
+          "lineNumber": 28
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "res.status(400).json",
+          "lineNumber": 32
+        },
+        {
+          "caller": "validatorHandler",
+          "callee": "res.status",
+          "lineNumber": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/users/avatarUpload.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "avatarUpload",
+          "startLine": 4,
+          "endLine": 55,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "avatarUpload",
+          "callee": "multer.memoryStorage",
+          "lineNumber": 5
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "multer",
+          "lineNumber": 7
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "cb",
+          "lineNumber": 18
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "cb",
+          "lineNumber": 20
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "upload.any()",
+          "lineNumber": 25
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "upload.any",
+          "lineNumber": 25
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "res.status(500).json",
+          "lineNumber": 27
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "res.status",
+          "lineNumber": 27
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "next",
+          "lineNumber": 35
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "uploadFromBuffer",
+          "lineNumber": 40
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "next",
+          "lineNumber": 46
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "res.status(500).json",
+          "lineNumber": 48
+        },
+        {
+          "caller": "avatarUpload",
+          "callee": "res.status",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/users/usersValidator.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 50,
+      "functions": [
+        {
+          "name": "addUserValidatorHandler",
+          "startLine": 37,
+          "endLine": 51,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "validationResult",
+          "lineNumber": 38
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "errors.mapped",
+          "lineNumber": 39
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "Object.keys",
+          "lineNumber": 41
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "next",
+          "lineNumber": 42
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "deleteByPublicId",
+          "lineNumber": 45
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "res\r\n      .status(400)\r\n      .json",
+          "lineNumber": 47
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "res\r\n      .status",
+          "lineNumber": 47
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "Object.values(mappedErrors).map",
+          "lineNumber": 49
+        },
+        {
+          "caller": "addUserValidatorHandler",
+          "callee": "Object.values",
+          "lineNumber": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "server/middlewares/users/verifyEmail.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "sendVerificationEmail",
+          "startLine": 22,
+          "endLine": 53,
+          "params": [
+            "req",
+            "res"
+          ]
+        },
+        {
+          "name": "verifyEmail",
+          "startLine": 55,
+          "endLine": 97,
+          "params": [
+            "req",
+            "res",
+            "next"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "Math.floor",
+          "lineNumber": 25
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "Math.random",
+          "lineNumber": 25
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "sendEmail",
+          "lineNumber": 29
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "verifyEmailHTML",
+          "lineNumber": 32
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "newVerification.save",
+          "lineNumber": 42
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "res.status(200).json",
+          "lineNumber": 44
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "res.status",
+          "lineNumber": 44
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "console.log",
+          "lineNumber": 48
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "res.status(500).json",
+          "lineNumber": 51
+        },
+        {
+          "caller": "sendVerificationEmail",
+          "callee": "res.status",
+          "lineNumber": 51
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "Promise.all",
+          "lineNumber": 59
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "User.findOne",
+          "lineNumber": 60
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "EmailVerification.findOne",
+          "lineNumber": 61
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res.status(400).json",
+          "lineNumber": 68
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res.status",
+          "lineNumber": 68
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res\r\n        .status(400)\r\n        .json",
+          "lineNumber": 72
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res\r\n        .status",
+          "lineNumber": 72
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "User.findOneAndUpdate(\r\n      { email: { $eq: email } },\r\n      { isEmailVerified: true },\r\n      { new: true }\r\n    ).exec",
+          "lineNumber": 77
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "User.findOneAndUpdate",
+          "lineNumber": 77
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "Promise.all",
+          "lineNumber": 83
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "EmailVerification.deleteMany({ email: { $eq: email } }).exec",
+          "lineNumber": 84
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "EmailVerification.deleteMany",
+          "lineNumber": 84
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "new UserPreference({\r\n        user: updatedUser,\r\n        enableContextBasedAuth: true,\r\n      }).save",
+          "lineNumber": 85
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "next",
+          "lineNumber": 93
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res.status(500).json",
+          "lineNumber": 95
+        },
+        {
+          "caller": "verifyEmail",
+          "callee": "res.status",
+          "lineNumber": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    }
+  ]
+}

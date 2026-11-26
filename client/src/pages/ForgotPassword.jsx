@@ -7,6 +7,7 @@ import ConnectAILogo from "../components/brand/ConnectAILogo";
 
 const ForgotPassword = () => {
   const [email, setEmail] = useState("");
+  const [username, setUsername] = useState("");
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -16,15 +17,33 @@ const ForgotPassword = () => {
     event.preventDefault();
     setLoading(true);
     setError("");
-    setMessage("");
+    setMessage();
 
-    const { error: actionError } = await dispatch(forgotPasswordAction(email));
-    if (actionError) {
-      setError(actionError);
-    } else {
-      setMessage(
-        "If an account exists for that email, a reset link has been sent."
-      );
+    // If email provided - use existing email-based flow
+    if (email) {
+      const { error: actionError } = await dispatch(forgotPasswordAction(email));
+      if (actionError) {
+        setError(actionError);
+      } else {
+        setMessage(
+          "If an account exists for that email, a reset link has been sent."
+        );
+      }
+    }
+    // If username provided (new capability) - lookup by username
+    else if (username) {
+      const { error: actionError } = await dispatch(forgotPasswordAction(undefined, username));
+      if (actionError) {
+        setError(actionError);
+      } else {
+        setMessage(
+          "Automated password recovery is unavailable for accounts without an associated email address. Please contact support for assistance."
+        );
+      }
+    }
+    // If neither provided
+    else {
+      setError("Please provide either email or username.");
     }
     setLoading(false);
   };
@@ -40,8 +59,7 @@ const ForgotPassword = () => {
             <ConnectAILogo />
           </div>
           <p className="mt-6 text-center text-sm font-medium text-ink-500">
-            Enter your email address and we'll send you a link to reset your
-            password.
+            Enter your email address or username to request a password reset link.
           </p>
           {error && (
             <div
@@ -59,17 +77,40 @@ const ForgotPassword = () => {
               <span className="block sm:inline">{message}</span>
             </div>
           )}
-          <input
-            id="email"
-            name="email"
-            type="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            className="mt-6 block w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
-            placeholder="Email address"
-            required
-            autoComplete="off"
-          />
+          <div className="mb-4">
+            <div className="mb-2">
+              <label htmlFor="email" className="text-sm text-ink-600">
+                Email address
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="mt-1 block w-full rounded-xl border border-ink-200 bg-white px-3 py-2 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
+                placeholder="Email address"
+                disabled={!!username}  // disable if username provided
+                autoComplete="off"
+              />
+            </div>
+            <div className="mb-2">
+              <label htmlFor="username" className="text-sm text-ink-600">
+                Username
+              </label>
+              <input
+                id="username"
+                name="username"
+                type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                className="mt-1 block w-full rounded-xl border border-ink-200 bg-white px-3 py-2 text-ink-800 focus:border-primary-400 focus:outline-none focus:ring focus:ring-primary-300 focus:ring-opacity-40"
+                placeholder="Username"
+                disabled={!!email}  // disable if email provided
+                autoComplete="off"
+              />
+            </div>
+          </div>
           <div className="mt-6">
             <button
               type="submit"
@@ -99,5 +140,4 @@ const ForgotPassword = () => {
     </section>
   );
 };
-
 export default ForgotPassword;

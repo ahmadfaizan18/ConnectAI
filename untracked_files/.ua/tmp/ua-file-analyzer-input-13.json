@@ -1,0 +1,120 @@
+{
+  "projectRoot": "C:\\Users\\lenovo\\Desktop\\SocialEcho",
+  "batchFiles": [
+    {
+      "path": "server/scripts/add-rules.js",
+      "language": "javascript",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/backfill-media-storage.js",
+      "language": "javascript",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/backfill-usernames.js",
+      "language": "javascript",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/create-admin.js",
+      "language": "javascript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/scripts/remove-moderator.js",
+      "language": "javascript",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/services/analyzeContent.js",
+      "language": "javascript",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/services/apiServices.js",
+      "language": "javascript",
+      "sizeLines": 182,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/services/categoryFilterService.js",
+      "language": "javascript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/services/manageClassifier.js",
+      "language": "javascript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/services/processPost.js",
+      "language": "javascript",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/confirmationToken.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/contextData.js",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/email.js",
+      "language": "javascript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/emailTemplates.js",
+      "language": "javascript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/encryption.js",
+      "language": "javascript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "server/utils/timeConverter.js",
+      "language": "javascript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "server/scripts/add-rules.js": [],
+    "server/scripts/backfill-media-storage.js": [],
+    "server/scripts/backfill-usernames.js": [],
+    "server/scripts/create-admin.js": [],
+    "server/scripts/remove-moderator.js": [],
+    "server/services/analyzeContent.js": [],
+    "server/services/apiServices.js": [],
+    "server/services/categoryFilterService.js": [],
+    "server/services/manageClassifier.js": [],
+    "server/services/processPost.js": [],
+    "server/utils/confirmationToken.js": [],
+    "server/utils/contextData.js": [],
+    "server/utils/email.js": [],
+    "server/utils/emailTemplates.js": [],
+    "server/utils/encryption.js": [],
+    "server/utils/timeConverter.js": []
+  },
+  "neighborMap": {}
+}

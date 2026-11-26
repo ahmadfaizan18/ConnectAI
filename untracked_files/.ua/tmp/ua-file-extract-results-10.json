@@ -1,0 +1,4796 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 25,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 25,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "client/src/redux/actions/adminActions.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 191,
+      "nonEmptyLines": 179,
+      "functions": [
+        {
+          "name": "signInAction",
+          "startLine": 4,
+          "endLine": 20,
+          "params": [
+            "credential"
+          ]
+        },
+        {
+          "name": "logoutAction",
+          "startLine": 22,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "getLogsAction",
+          "startLine": 31,
+          "endLine": 47,
+          "params": []
+        },
+        {
+          "name": "deleteLogsAction",
+          "startLine": 49,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "getServicePreferencesAction",
+          "startLine": 66,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "updateServicePreferencesAction",
+          "startLine": 84,
+          "endLine": 100,
+          "params": [
+            "preferences"
+          ]
+        },
+        {
+          "name": "getCommunitiesAction",
+          "startLine": 102,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "getCommunityAction",
+          "startLine": 120,
+          "endLine": 137,
+          "params": [
+            "communityId"
+          ]
+        },
+        {
+          "name": "getModeratorsAction",
+          "startLine": 139,
+          "endLine": 155,
+          "params": []
+        },
+        {
+          "name": "addModeratorAction",
+          "startLine": 157,
+          "endLine": 173,
+          "params": [
+            "communityId",
+            "moderatorId"
+          ]
+        },
+        {
+          "name": "removeModeratorAction",
+          "startLine": 175,
+          "endLine": 191,
+          "params": [
+            "communityId",
+            "moderatorId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "signInAction",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "logoutAction",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "getLogsAction",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "deleteLogsAction",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "getServicePreferencesAction",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "updateServicePreferencesAction",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunitiesAction",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunityAction",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "getModeratorsAction",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "addModeratorAction",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "removeModeratorAction",
+          "line": 175,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "signInAction",
+          "callee": "api.signIn",
+          "lineNumber": 6
+        },
+        {
+          "caller": "signInAction",
+          "callee": "localStorage.setItem",
+          "lineNumber": 10
+        },
+        {
+          "caller": "signInAction",
+          "callee": "JSON.stringify",
+          "lineNumber": 10
+        },
+        {
+          "caller": "signInAction",
+          "callee": "dispatch",
+          "lineNumber": 11
+        },
+        {
+          "caller": "signInAction",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 24
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "dispatch",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getLogsAction",
+          "callee": "api.getLogs",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getLogsAction",
+          "callee": "dispatch",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getLogsAction",
+          "callee": "dispatch",
+          "lineNumber": 42
+        },
+        {
+          "caller": "deleteLogsAction",
+          "callee": "api.deleteLogs",
+          "lineNumber": 51
+        },
+        {
+          "caller": "deleteLogsAction",
+          "callee": "dispatch",
+          "lineNumber": 55
+        },
+        {
+          "caller": "deleteLogsAction",
+          "callee": "dispatch",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getServicePreferencesAction",
+          "callee": "api.getServicePreferences",
+          "lineNumber": 68
+        },
+        {
+          "caller": "getServicePreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getServicePreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 77
+        },
+        {
+          "caller": "updateServicePreferencesAction",
+          "callee": "api.updateServicePreferences",
+          "lineNumber": 87
+        },
+        {
+          "caller": "updateServicePreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 91
+        },
+        {
+          "caller": "updateServicePreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 95
+        },
+        {
+          "caller": "getCommunitiesAction",
+          "callee": "api.getCommunities",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 113
+        },
+        {
+          "caller": "getCommunityAction",
+          "callee": "api.getCommunity",
+          "lineNumber": 122
+        },
+        {
+          "caller": "getCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 127
+        },
+        {
+          "caller": "getCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 132
+        },
+        {
+          "caller": "getModeratorsAction",
+          "callee": "api.getModerators",
+          "lineNumber": 141
+        },
+        {
+          "caller": "getModeratorsAction",
+          "callee": "dispatch",
+          "lineNumber": 145
+        },
+        {
+          "caller": "getModeratorsAction",
+          "callee": "dispatch",
+          "lineNumber": 150
+        },
+        {
+          "caller": "addModeratorAction",
+          "callee": "api.addModerator",
+          "lineNumber": 160
+        },
+        {
+          "caller": "addModeratorAction",
+          "callee": "dispatch",
+          "lineNumber": 164
+        },
+        {
+          "caller": "addModeratorAction",
+          "callee": "dispatch",
+          "lineNumber": 168
+        },
+        {
+          "caller": "removeModeratorAction",
+          "callee": "api.removeModerator",
+          "lineNumber": 178
+        },
+        {
+          "caller": "removeModeratorAction",
+          "callee": "dispatch",
+          "lineNumber": 182
+        },
+        {
+          "caller": "removeModeratorAction",
+          "callee": "dispatch",
+          "lineNumber": 186
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 11,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/actions/authActions.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 249,
+      "functions": [
+        {
+          "name": "initializeAuth",
+          "startLine": 6,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "setAccessToken",
+          "startLine": 23,
+          "endLine": 25,
+          "params": [
+            "accessToken"
+          ]
+        },
+        {
+          "name": "setRefreshToken",
+          "startLine": 27,
+          "endLine": 29,
+          "params": [
+            "refreshToken"
+          ]
+        },
+        {
+          "name": "setUserData",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "userData"
+          ]
+        },
+        {
+          "name": "setInitialAuthState",
+          "startLine": 35,
+          "endLine": 38,
+          "params": [
+            "navigate"
+          ]
+        },
+        {
+          "name": "clearMessage",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "logoutAction",
+          "startLine": 44,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "signUpAction",
+          "startLine": 54,
+          "endLine": 89,
+          "params": [
+            "formData",
+            "navigate",
+            "email"
+          ]
+        },
+        {
+          "name": "signInAction",
+          "startLine": 91,
+          "endLine": 122,
+          "params": [
+            "formData",
+            "navigate"
+          ]
+        },
+        {
+          "name": "getModProfileAction",
+          "startLine": 124,
+          "endLine": 140,
+          "params": []
+        },
+        {
+          "name": "getContextAuthDataAction",
+          "startLine": 142,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "getTrustedContextAuthDataAction",
+          "startLine": 160,
+          "endLine": 176,
+          "params": []
+        },
+        {
+          "name": "getUserPreferencesAction",
+          "startLine": 178,
+          "endLine": 194,
+          "params": []
+        },
+        {
+          "name": "getBlockedAuthContextDataAction",
+          "startLine": 196,
+          "endLine": 212,
+          "params": []
+        },
+        {
+          "name": "deleteContextAuthDataAction",
+          "startLine": 214,
+          "endLine": 226,
+          "params": [
+            "contextId"
+          ]
+        },
+        {
+          "name": "blockContextAuthDataAction",
+          "startLine": 228,
+          "endLine": 240,
+          "params": [
+            "contextId"
+          ]
+        },
+        {
+          "name": "unblockContextAuthDataAction",
+          "startLine": 242,
+          "endLine": 254,
+          "params": [
+            "contextId"
+          ]
+        },
+        {
+          "name": "forgotPasswordAction",
+          "startLine": 256,
+          "endLine": 262,
+          "params": [
+            "email",
+            "username"
+          ]
+        },
+        {
+          "name": "resetPasswordAction",
+          "startLine": 264,
+          "endLine": 270,
+          "params": [
+            "formData"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "initializeAuth",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "setAccessToken",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "setRefreshToken",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "setUserData",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "setInitialAuthState",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "clearMessage",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "logoutAction",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "signUpAction",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "signInAction",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "getModProfileAction",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "getContextAuthDataAction",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "getTrustedContextAuthDataAction",
+          "line": 160,
+          "isDefault": false
+        },
+        {
+          "name": "getUserPreferencesAction",
+          "line": 178,
+          "isDefault": false
+        },
+        {
+          "name": "getBlockedAuthContextDataAction",
+          "line": 196,
+          "isDefault": false
+        },
+        {
+          "name": "deleteContextAuthDataAction",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "blockContextAuthDataAction",
+          "line": 228,
+          "isDefault": false
+        },
+        {
+          "name": "unblockContextAuthDataAction",
+          "line": 242,
+          "isDefault": false
+        },
+        {
+          "name": "forgotPasswordAction",
+          "line": 256,
+          "isDefault": false
+        },
+        {
+          "name": "resetPasswordAction",
+          "line": 264,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "initializeAuth",
+          "callee": "JSON.parse",
+          "lineNumber": 7
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "localStorage.getItem",
+          "lineNumber": 7
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "JSON.parse",
+          "lineNumber": 8
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "localStorage.getItem",
+          "lineNumber": 9
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "isValidToken",
+          "lineNumber": 13
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "dispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "setAccessToken",
+          "lineNumber": 14
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "dispatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "setRefreshToken",
+          "lineNumber": 15
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "dispatch",
+          "lineNumber": 16
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "setUserData",
+          "lineNumber": 16
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "JSON.parse",
+          "lineNumber": 16
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "localStorage.getItem",
+          "lineNumber": 16
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "dispatch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "initializeAuth",
+          "callee": "refreshTokenAction",
+          "lineNumber": 18
+        },
+        {
+          "caller": "setAccessToken",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "setRefreshToken",
+          "callee": "dispatch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "setUserData",
+          "callee": "dispatch",
+          "lineNumber": 32
+        },
+        {
+          "caller": "setInitialAuthState",
+          "callee": "dispatch",
+          "lineNumber": 36
+        },
+        {
+          "caller": "setInitialAuthState",
+          "callee": "navigate",
+          "lineNumber": 37
+        },
+        {
+          "caller": "clearMessage",
+          "callee": "dispatch",
+          "lineNumber": 41
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "api.logout",
+          "lineNumber": 46
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 47
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "dispatch",
+          "lineNumber": 48
+        },
+        {
+          "caller": "logoutAction",
+          "callee": "dispatch",
+          "lineNumber": 50
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 58
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "api.signUp",
+          "lineNumber": 59
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "dispatch",
+          "lineNumber": 62
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "dispatch",
+          "lineNumber": 68
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "navigate",
+          "lineNumber": 72
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "dispatch",
+          "lineNumber": 76
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "navigate",
+          "lineNumber": 80
+        },
+        {
+          "caller": "signUpAction",
+          "callee": "dispatch",
+          "lineNumber": 84
+        },
+        {
+          "caller": "signInAction",
+          "callee": "api.signIn",
+          "lineNumber": 93
+        },
+        {
+          "caller": "signInAction",
+          "callee": "dispatch",
+          "lineNumber": 96
+        },
+        {
+          "caller": "signInAction",
+          "callee": "localStorage.setItem",
+          "lineNumber": 108
+        },
+        {
+          "caller": "signInAction",
+          "callee": "JSON.stringify",
+          "lineNumber": 108
+        },
+        {
+          "caller": "signInAction",
+          "callee": "dispatch",
+          "lineNumber": 109
+        },
+        {
+          "caller": "signInAction",
+          "callee": "navigate",
+          "lineNumber": 113
+        },
+        {
+          "caller": "signInAction",
+          "callee": "dispatch",
+          "lineNumber": 116
+        },
+        {
+          "caller": "signInAction",
+          "callee": "navigate",
+          "lineNumber": 120
+        },
+        {
+          "caller": "getModProfileAction",
+          "callee": "api.getModProfile",
+          "lineNumber": 126
+        },
+        {
+          "caller": "getModProfileAction",
+          "callee": "dispatch",
+          "lineNumber": 130
+        },
+        {
+          "caller": "getModProfileAction",
+          "callee": "dispatch",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getContextAuthDataAction",
+          "callee": "api.getContextAuthData",
+          "lineNumber": 144
+        },
+        {
+          "caller": "getContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 148
+        },
+        {
+          "caller": "getContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 153
+        },
+        {
+          "caller": "getTrustedContextAuthDataAction",
+          "callee": "api.getTrustedContextAuthData",
+          "lineNumber": 162
+        },
+        {
+          "caller": "getTrustedContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 166
+        },
+        {
+          "caller": "getTrustedContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 171
+        },
+        {
+          "caller": "getUserPreferencesAction",
+          "callee": "api.getUserPreferences",
+          "lineNumber": 180
+        },
+        {
+          "caller": "getUserPreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 184
+        },
+        {
+          "caller": "getUserPreferencesAction",
+          "callee": "dispatch",
+          "lineNumber": 189
+        },
+        {
+          "caller": "getBlockedAuthContextDataAction",
+          "callee": "api.getBlockedAuthContextData",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getBlockedAuthContextDataAction",
+          "callee": "dispatch",
+          "lineNumber": 202
+        },
+        {
+          "caller": "getBlockedAuthContextDataAction",
+          "callee": "dispatch",
+          "lineNumber": 207
+        },
+        {
+          "caller": "deleteContextAuthDataAction",
+          "callee": "api.deleteContextAuthData",
+          "lineNumber": 216
+        },
+        {
+          "caller": "deleteContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 221
+        },
+        {
+          "caller": "blockContextAuthDataAction",
+          "callee": "api.blockContextAuthData",
+          "lineNumber": 230
+        },
+        {
+          "caller": "blockContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 235
+        },
+        {
+          "caller": "unblockContextAuthDataAction",
+          "callee": "api.unblockContextAuthData",
+          "lineNumber": 244
+        },
+        {
+          "caller": "unblockContextAuthDataAction",
+          "callee": "dispatch",
+          "lineNumber": 249
+        },
+        {
+          "caller": "forgotPasswordAction",
+          "callee": "api.forgotPassword",
+          "lineNumber": 257
+        },
+        {
+          "caller": "resetPasswordAction",
+          "callee": "api.resetPassword",
+          "lineNumber": 265
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 19,
+        "functionCount": 19,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/actions/communityActions.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 319,
+      "nonEmptyLines": 303,
+      "functions": [
+        {
+          "name": "getCommunityAction",
+          "startLine": 6,
+          "endLine": 29,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "getJoinedCommunitiesAction",
+          "startLine": 31,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getNotJoinedCommunitiesAction",
+          "startLine": 55,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "joinCommunityAction",
+          "startLine": 79,
+          "endLine": 101,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "leaveCommunityAction",
+          "startLine": 103,
+          "endLine": 126,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "reportPostAction",
+          "startLine": 128,
+          "endLine": 150,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "getReportedPostsAction",
+          "startLine": 152,
+          "endLine": 174,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "removeReportedPostAction",
+          "startLine": 176,
+          "endLine": 198,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "getComMembersAction",
+          "startLine": 200,
+          "endLine": 222,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "getComModsAction",
+          "startLine": 224,
+          "endLine": 246,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "banUserAction",
+          "startLine": 248,
+          "endLine": 264,
+          "params": [
+            "communityName",
+            "userId"
+          ]
+        },
+        {
+          "name": "unbanUserAction",
+          "startLine": 266,
+          "endLine": 282,
+          "params": [
+            "communityName",
+            "userId"
+          ]
+        },
+        {
+          "name": "joinCommunityAndFetchData",
+          "startLine": 284,
+          "endLine": 303,
+          "params": [
+            "communityName",
+            "userData"
+          ]
+        },
+        {
+          "name": "leaveFetchData",
+          "startLine": 305,
+          "endLine": 319,
+          "params": [
+            "communityName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getCommunityAction",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "getJoinedCommunitiesAction",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "getNotJoinedCommunitiesAction",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "joinCommunityAction",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "leaveCommunityAction",
+          "line": 103,
+          "isDefault": false
+        },
+        {
+          "name": "reportPostAction",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "getReportedPostsAction",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "removeReportedPostAction",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "getComMembersAction",
+          "line": 200,
+          "isDefault": false
+        },
+        {
+          "name": "getComModsAction",
+          "line": 224,
+          "isDefault": false
+        },
+        {
+          "name": "banUserAction",
+          "line": 248,
+          "isDefault": false
+        },
+        {
+          "name": "unbanUserAction",
+          "line": 266,
+          "isDefault": false
+        },
+        {
+          "name": "joinCommunityAndFetchData",
+          "line": 284,
+          "isDefault": false
+        },
+        {
+          "name": "leaveFetchData",
+          "line": 305,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCommunityAction",
+          "callee": "api.getCommunity",
+          "lineNumber": 8
+        },
+        {
+          "caller": "getCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getJoinedCommunitiesAction",
+          "callee": "api.getJoinedCommunities",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getJoinedCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getJoinedCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getNotJoinedCommunitiesAction",
+          "callee": "api.getNotJoinedCommunities",
+          "lineNumber": 57
+        },
+        {
+          "caller": "getNotJoinedCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getNotJoinedCommunitiesAction",
+          "callee": "dispatch",
+          "lineNumber": 69
+        },
+        {
+          "caller": "joinCommunityAction",
+          "callee": "api.joinCommunity",
+          "lineNumber": 81
+        },
+        {
+          "caller": "joinCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 85
+        },
+        {
+          "caller": "joinCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 93
+        },
+        {
+          "caller": "leaveCommunityAction",
+          "callee": "api.leaveCommunity",
+          "lineNumber": 105
+        },
+        {
+          "caller": "leaveCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 110
+        },
+        {
+          "caller": "leaveCommunityAction",
+          "callee": "dispatch",
+          "lineNumber": 118
+        },
+        {
+          "caller": "reportPostAction",
+          "callee": "api.reportPost",
+          "lineNumber": 130
+        },
+        {
+          "caller": "reportPostAction",
+          "callee": "dispatch",
+          "lineNumber": 134
+        },
+        {
+          "caller": "reportPostAction",
+          "callee": "dispatch",
+          "lineNumber": 142
+        },
+        {
+          "caller": "getReportedPostsAction",
+          "callee": "api.getReportedPosts",
+          "lineNumber": 154
+        },
+        {
+          "caller": "getReportedPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 158
+        },
+        {
+          "caller": "getReportedPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 166
+        },
+        {
+          "caller": "removeReportedPostAction",
+          "callee": "api.removeReportedPost",
+          "lineNumber": 178
+        },
+        {
+          "caller": "removeReportedPostAction",
+          "callee": "dispatch",
+          "lineNumber": 182
+        },
+        {
+          "caller": "removeReportedPostAction",
+          "callee": "dispatch",
+          "lineNumber": 190
+        },
+        {
+          "caller": "getComMembersAction",
+          "callee": "api.getCommunityMembers",
+          "lineNumber": 202
+        },
+        {
+          "caller": "getComMembersAction",
+          "callee": "dispatch",
+          "lineNumber": 206
+        },
+        {
+          "caller": "getComMembersAction",
+          "callee": "dispatch",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getComModsAction",
+          "callee": "api.getCommunityMods",
+          "lineNumber": 226
+        },
+        {
+          "caller": "getComModsAction",
+          "callee": "dispatch",
+          "lineNumber": 230
+        },
+        {
+          "caller": "getComModsAction",
+          "callee": "dispatch",
+          "lineNumber": 238
+        },
+        {
+          "caller": "banUserAction",
+          "callee": "api.banUser",
+          "lineNumber": 250
+        },
+        {
+          "caller": "banUserAction",
+          "callee": "dispatch",
+          "lineNumber": 254
+        },
+        {
+          "caller": "banUserAction",
+          "callee": "getComMembersAction",
+          "lineNumber": 254
+        },
+        {
+          "caller": "banUserAction",
+          "callee": "dispatch",
+          "lineNumber": 256
+        },
+        {
+          "caller": "unbanUserAction",
+          "callee": "api.unbanUser",
+          "lineNumber": 268
+        },
+        {
+          "caller": "unbanUserAction",
+          "callee": "dispatch",
+          "lineNumber": 272
+        },
+        {
+          "caller": "unbanUserAction",
+          "callee": "getComMembersAction",
+          "lineNumber": 272
+        },
+        {
+          "caller": "unbanUserAction",
+          "callee": "dispatch",
+          "lineNumber": 274
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 287
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "joinCommunityAction",
+          "lineNumber": 287
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 288
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "getJoinedCommunitiesAction",
+          "lineNumber": 288
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 289
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "getNotJoinedCommunitiesAction",
+          "lineNumber": 289
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 291
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "getUserAction",
+          "lineNumber": 291
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 292
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "getSavedPostsAction",
+          "lineNumber": 292
+        },
+        {
+          "caller": "joinCommunityAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 295
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "dispatch",
+          "lineNumber": 307
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "leaveCommunityAction",
+          "lineNumber": 307
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "dispatch",
+          "lineNumber": 308
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "getNotJoinedCommunitiesAction",
+          "lineNumber": 308
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "dispatch",
+          "lineNumber": 309
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "getJoinedCommunitiesAction",
+          "lineNumber": 309
+        },
+        {
+          "caller": "leaveFetchData",
+          "callee": "dispatch",
+          "lineNumber": 311
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 14,
+        "functionCount": 14,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/actions/postActions.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 525,
+      "nonEmptyLines": 470,
+      "functions": [
+        {
+          "name": "createPostAction",
+          "startLine": 4,
+          "endLine": 42,
+          "params": [
+            "formData"
+          ]
+        },
+        {
+          "name": "dispatchCreatePostSuccess",
+          "startLine": 44,
+          "endLine": 52,
+          "params": [
+            "dispatch",
+            "type",
+            "payload"
+          ]
+        },
+        {
+          "name": "dispatchCreatePostFail",
+          "startLine": 54,
+          "endLine": 62,
+          "params": [
+            "dispatch",
+            "type",
+            "payload"
+          ]
+        },
+        {
+          "name": "clearCreatePostFail",
+          "startLine": 64,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "confirmPostAction",
+          "startLine": 73,
+          "endLine": 97,
+          "params": [
+            "confirmationToken"
+          ]
+        },
+        {
+          "name": "rejectPostAction",
+          "startLine": 99,
+          "endLine": 123,
+          "params": [
+            "confirmationToken"
+          ]
+        },
+        {
+          "name": "getPostAction",
+          "startLine": 125,
+          "endLine": 149,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "clearPostAction",
+          "startLine": 151,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "clearPostsAction",
+          "startLine": 160,
+          "endLine": 167,
+          "params": []
+        },
+        {
+          "name": "getPostsAction",
+          "startLine": 169,
+          "endLine": 197,
+          "params": [
+            "limit",
+            "skip"
+          ]
+        },
+        {
+          "name": "getOwnPostAction",
+          "startLine": 199,
+          "endLine": 223,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getComPostsAction",
+          "startLine": 225,
+          "endLine": 254,
+          "params": [
+            "communityId",
+            "limit",
+            "skip"
+          ]
+        },
+        {
+          "name": "clearCommunityPostsAction",
+          "startLine": 256,
+          "endLine": 263,
+          "params": []
+        },
+        {
+          "name": "getFollowingUsersPostsAction",
+          "startLine": 265,
+          "endLine": 290,
+          "params": [
+            "communityId"
+          ]
+        },
+        {
+          "name": "deletePostAction",
+          "startLine": 292,
+          "endLine": 316,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "likePostAction",
+          "startLine": 318,
+          "endLine": 342,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unlikePostAction",
+          "startLine": 344,
+          "endLine": 366,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "addCommentAction",
+          "startLine": 368,
+          "endLine": 392,
+          "params": [
+            "postId",
+            "newComment"
+          ]
+        },
+        {
+          "name": "clearCommentFailAction",
+          "startLine": 394,
+          "endLine": 401,
+          "params": []
+        },
+        {
+          "name": "savePostAction",
+          "startLine": 403,
+          "endLine": 427,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unsavePostAction",
+          "startLine": 429,
+          "endLine": 453,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getSavedPostsAction",
+          "startLine": 455,
+          "endLine": 479,
+          "params": []
+        },
+        {
+          "name": "increaseSavedByCount",
+          "startLine": 481,
+          "endLine": 489,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "decreaseSavedByCount",
+          "startLine": 491,
+          "endLine": 499,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "getPublicPostsAction",
+          "startLine": 501,
+          "endLine": 525,
+          "params": [
+            "publicUserId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "createPostAction",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "clearCreatePostFail",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "confirmPostAction",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "rejectPostAction",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "getPostAction",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "clearPostAction",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "clearPostsAction",
+          "line": 160,
+          "isDefault": false
+        },
+        {
+          "name": "getPostsAction",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "getOwnPostAction",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "getComPostsAction",
+          "line": 225,
+          "isDefault": false
+        },
+        {
+          "name": "clearCommunityPostsAction",
+          "line": 256,
+          "isDefault": false
+        },
+        {
+          "name": "getFollowingUsersPostsAction",
+          "line": 265,
+          "isDefault": false
+        },
+        {
+          "name": "deletePostAction",
+          "line": 292,
+          "isDefault": false
+        },
+        {
+          "name": "likePostAction",
+          "line": 318,
+          "isDefault": false
+        },
+        {
+          "name": "unlikePostAction",
+          "line": 344,
+          "isDefault": false
+        },
+        {
+          "name": "addCommentAction",
+          "line": 368,
+          "isDefault": false
+        },
+        {
+          "name": "clearCommentFailAction",
+          "line": 394,
+          "isDefault": false
+        },
+        {
+          "name": "savePostAction",
+          "line": 403,
+          "isDefault": false
+        },
+        {
+          "name": "unsavePostAction",
+          "line": 429,
+          "isDefault": false
+        },
+        {
+          "name": "getSavedPostsAction",
+          "line": 455,
+          "isDefault": false
+        },
+        {
+          "name": "increaseSavedByCount",
+          "line": 481,
+          "isDefault": false
+        },
+        {
+          "name": "decreaseSavedByCount",
+          "line": 491,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicPostsAction",
+          "line": 501,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createPostAction",
+          "callee": "api.createPost",
+          "lineNumber": 12
+        },
+        {
+          "caller": "createPostAction",
+          "callee": "dispatchCreatePostFail",
+          "lineNumber": 19
+        },
+        {
+          "caller": "createPostAction",
+          "callee": "dispatchCreatePostFail",
+          "lineNumber": 25
+        },
+        {
+          "caller": "createPostAction",
+          "callee": "dispatchCreatePostFail",
+          "lineNumber": 31
+        },
+        {
+          "caller": "createPostAction",
+          "callee": "dispatchCreatePostSuccess",
+          "lineNumber": 37
+        },
+        {
+          "caller": "createPostAction",
+          "callee": "dispatchCreatePostFail",
+          "lineNumber": 40
+        },
+        {
+          "caller": "dispatchCreatePostSuccess",
+          "callee": "dispatch",
+          "lineNumber": 45
+        },
+        {
+          "caller": "dispatchCreatePostFail",
+          "callee": "dispatch",
+          "lineNumber": 55
+        },
+        {
+          "caller": "clearCreatePostFail",
+          "callee": "dispatch",
+          "lineNumber": 65
+        },
+        {
+          "caller": "confirmPostAction",
+          "callee": "api.confirmPost",
+          "lineNumber": 75
+        },
+        {
+          "caller": "confirmPostAction",
+          "callee": "dispatch",
+          "lineNumber": 81
+        },
+        {
+          "caller": "confirmPostAction",
+          "callee": "dispatch",
+          "lineNumber": 89
+        },
+        {
+          "caller": "rejectPostAction",
+          "callee": "api.rejectPost",
+          "lineNumber": 101
+        },
+        {
+          "caller": "rejectPostAction",
+          "callee": "dispatch",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rejectPostAction",
+          "callee": "dispatch",
+          "lineNumber": 115
+        },
+        {
+          "caller": "getPostAction",
+          "callee": "api.getPost",
+          "lineNumber": 127
+        },
+        {
+          "caller": "getPostAction",
+          "callee": "dispatch",
+          "lineNumber": 133
+        },
+        {
+          "caller": "getPostAction",
+          "callee": "dispatch",
+          "lineNumber": 141
+        },
+        {
+          "caller": "clearPostAction",
+          "callee": "dispatch",
+          "lineNumber": 152
+        },
+        {
+          "caller": "clearPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 161
+        },
+        {
+          "caller": "getPostsAction",
+          "callee": "api.getPosts",
+          "lineNumber": 171
+        },
+        {
+          "caller": "getPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 189
+        },
+        {
+          "caller": "getOwnPostAction",
+          "callee": "api.getPost",
+          "lineNumber": 201
+        },
+        {
+          "caller": "getOwnPostAction",
+          "callee": "dispatch",
+          "lineNumber": 207
+        },
+        {
+          "caller": "getOwnPostAction",
+          "callee": "dispatch",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getComPostsAction",
+          "callee": "api.getComPosts",
+          "lineNumber": 228
+        },
+        {
+          "caller": "getComPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 234
+        },
+        {
+          "caller": "getComPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 246
+        },
+        {
+          "caller": "clearCommunityPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 257
+        },
+        {
+          "caller": "getFollowingUsersPostsAction",
+          "callee": "api.getFollowingUsersPosts",
+          "lineNumber": 268
+        },
+        {
+          "caller": "getFollowingUsersPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 274
+        },
+        {
+          "caller": "getFollowingUsersPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 282
+        },
+        {
+          "caller": "deletePostAction",
+          "callee": "api.deletePost",
+          "lineNumber": 294
+        },
+        {
+          "caller": "deletePostAction",
+          "callee": "dispatch",
+          "lineNumber": 300
+        },
+        {
+          "caller": "deletePostAction",
+          "callee": "dispatch",
+          "lineNumber": 308
+        },
+        {
+          "caller": "likePostAction",
+          "callee": "api.likePost",
+          "lineNumber": 320
+        },
+        {
+          "caller": "likePostAction",
+          "callee": "dispatch",
+          "lineNumber": 326
+        },
+        {
+          "caller": "likePostAction",
+          "callee": "dispatch",
+          "lineNumber": 334
+        },
+        {
+          "caller": "unlikePostAction",
+          "callee": "api.unlikePost",
+          "lineNumber": 346
+        },
+        {
+          "caller": "unlikePostAction",
+          "callee": "dispatch",
+          "lineNumber": 350
+        },
+        {
+          "caller": "unlikePostAction",
+          "callee": "dispatch",
+          "lineNumber": 358
+        },
+        {
+          "caller": "addCommentAction",
+          "callee": "api.addComment",
+          "lineNumber": 370
+        },
+        {
+          "caller": "addCommentAction",
+          "callee": "dispatch",
+          "lineNumber": 373
+        },
+        {
+          "caller": "addCommentAction",
+          "callee": "dispatch",
+          "lineNumber": 384
+        },
+        {
+          "caller": "clearCommentFailAction",
+          "callee": "dispatch",
+          "lineNumber": 395
+        },
+        {
+          "caller": "savePostAction",
+          "callee": "api.savePost",
+          "lineNumber": 405
+        },
+        {
+          "caller": "savePostAction",
+          "callee": "dispatch",
+          "lineNumber": 411
+        },
+        {
+          "caller": "savePostAction",
+          "callee": "dispatch",
+          "lineNumber": 419
+        },
+        {
+          "caller": "unsavePostAction",
+          "callee": "api.unsavePost",
+          "lineNumber": 431
+        },
+        {
+          "caller": "unsavePostAction",
+          "callee": "dispatch",
+          "lineNumber": 437
+        },
+        {
+          "caller": "unsavePostAction",
+          "callee": "dispatch",
+          "lineNumber": 445
+        },
+        {
+          "caller": "getSavedPostsAction",
+          "callee": "api.getSavedPosts",
+          "lineNumber": 457
+        },
+        {
+          "caller": "getSavedPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 463
+        },
+        {
+          "caller": "getSavedPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 471
+        },
+        {
+          "caller": "increaseSavedByCount",
+          "callee": "dispatch",
+          "lineNumber": 482
+        },
+        {
+          "caller": "decreaseSavedByCount",
+          "callee": "dispatch",
+          "lineNumber": 492
+        },
+        {
+          "caller": "getPublicPostsAction",
+          "callee": "api.getPublicPosts",
+          "lineNumber": 503
+        },
+        {
+          "caller": "getPublicPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 509
+        },
+        {
+          "caller": "getPublicPostsAction",
+          "callee": "dispatch",
+          "lineNumber": 517
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 23,
+        "functionCount": 25,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/actions/refreshTokenAction.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 34,
+      "functions": [
+        {
+          "name": "refreshTokenAction",
+          "startLine": 16,
+          "endLine": 35,
+          "params": [
+            "refreshToken"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "refreshTokenAction",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "refreshTokenAction",
+          "callee": "API.post",
+          "lineNumber": 18
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "JSON.parse",
+          "lineNumber": 21
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "localStorage.getItem",
+          "lineNumber": 21
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "localStorage.setItem",
+          "lineNumber": 23
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "JSON.stringify",
+          "lineNumber": 23
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "dispatch",
+          "lineNumber": 24
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 29
+        },
+        {
+          "caller": "refreshTokenAction",
+          "callee": "dispatch",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/actions/userActions.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 139,
+      "functions": [
+        {
+          "name": "getUserAction",
+          "startLine": 5,
+          "endLine": 23,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "updateUserAction",
+          "startLine": 25,
+          "endLine": 43,
+          "params": [
+            "id",
+            "formData"
+          ]
+        },
+        {
+          "name": "getPublicUsersAction",
+          "startLine": 45,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "getPublicUserAction",
+          "startLine": 65,
+          "endLine": 81,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "followUserAction",
+          "startLine": 83,
+          "endLine": 99,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unfollowUserAction",
+          "startLine": 101,
+          "endLine": 118,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getFollowingUsersAction",
+          "startLine": 119,
+          "endLine": 135,
+          "params": []
+        },
+        {
+          "name": "followUserAndFetchData",
+          "startLine": 138,
+          "endLine": 154,
+          "params": [
+            "toFollowId",
+            "currentUser"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getUserAction",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "updateUserAction",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicUsersAction",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicUserAction",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "followUserAction",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "unfollowUserAction",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "getFollowingUsersAction",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "followUserAndFetchData",
+          "line": 138,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getUserAction",
+          "callee": "api.getUser",
+          "lineNumber": 7
+        },
+        {
+          "caller": "getUserAction",
+          "callee": "dispatch",
+          "lineNumber": 13
+        },
+        {
+          "caller": "getUserAction",
+          "callee": "dispatch",
+          "lineNumber": 18
+        },
+        {
+          "caller": "updateUserAction",
+          "callee": "api.updateUser",
+          "lineNumber": 27
+        },
+        {
+          "caller": "updateUserAction",
+          "callee": "dispatch",
+          "lineNumber": 33
+        },
+        {
+          "caller": "updateUserAction",
+          "callee": "dispatch",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getPublicUsersAction",
+          "callee": "api.getPublicUsers",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getPublicUsersAction",
+          "callee": "dispatch",
+          "lineNumber": 53
+        },
+        {
+          "caller": "getPublicUsersAction",
+          "callee": "dispatch",
+          "lineNumber": 58
+        },
+        {
+          "caller": "getPublicUserAction",
+          "callee": "api.getPublicUser",
+          "lineNumber": 67
+        },
+        {
+          "caller": "getPublicUserAction",
+          "callee": "dispatch",
+          "lineNumber": 71
+        },
+        {
+          "caller": "getPublicUserAction",
+          "callee": "dispatch",
+          "lineNumber": 76
+        },
+        {
+          "caller": "followUserAction",
+          "callee": "api.followUser",
+          "lineNumber": 85
+        },
+        {
+          "caller": "followUserAction",
+          "callee": "dispatch",
+          "lineNumber": 89
+        },
+        {
+          "caller": "followUserAction",
+          "callee": "dispatch",
+          "lineNumber": 94
+        },
+        {
+          "caller": "unfollowUserAction",
+          "callee": "api.unfollowUser",
+          "lineNumber": 103
+        },
+        {
+          "caller": "unfollowUserAction",
+          "callee": "dispatch",
+          "lineNumber": 108
+        },
+        {
+          "caller": "unfollowUserAction",
+          "callee": "dispatch",
+          "lineNumber": 113
+        },
+        {
+          "caller": "getFollowingUsersAction",
+          "callee": "api.getFollowingUsers",
+          "lineNumber": 121
+        },
+        {
+          "caller": "getFollowingUsersAction",
+          "callee": "dispatch",
+          "lineNumber": 125
+        },
+        {
+          "caller": "getFollowingUsersAction",
+          "callee": "dispatch",
+          "lineNumber": 130
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 141
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "followUserAction",
+          "lineNumber": 141
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 142
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "getPublicUsersAction",
+          "lineNumber": 142
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 144
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "getPostsAction",
+          "lineNumber": 144
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 145
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "getUserAction",
+          "lineNumber": 145
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 146
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "getSavedPostsAction",
+          "lineNumber": 146
+        },
+        {
+          "caller": "followUserAndFetchData",
+          "callee": "dispatch",
+          "lineNumber": 149
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/adminAPI.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 91,
+      "nonEmptyLines": 81,
+      "functions": [
+        {
+          "name": "signIn",
+          "startLine": 3,
+          "endLine": 10,
+          "params": [
+            "credential"
+          ]
+        },
+        {
+          "name": "getServicePreferences",
+          "startLine": 12,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "updateServicePreferences",
+          "startLine": 21,
+          "endLine": 27,
+          "params": [
+            "preferences"
+          ]
+        },
+        {
+          "name": "getLogs",
+          "startLine": 29,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "deleteLogs",
+          "startLine": 38,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "getCommunities",
+          "startLine": 46,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getCommunity",
+          "startLine": 55,
+          "endLine": 62,
+          "params": [
+            "communityId"
+          ]
+        },
+        {
+          "name": "getModerators",
+          "startLine": 64,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "addModerator",
+          "startLine": 73,
+          "endLine": 81,
+          "params": [
+            "communityId",
+            "moderatorId"
+          ]
+        },
+        {
+          "name": "removeModerator",
+          "startLine": 83,
+          "endLine": 91,
+          "params": [
+            "communityId",
+            "moderatorId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "signIn",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "getServicePreferences",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "updateServicePreferences",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "getLogs",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "deleteLogs",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunities",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunity",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "getModerators",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "addModerator",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "removeModerator",
+          "line": 83,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "signIn",
+          "callee": "ADMIN_API.post",
+          "lineNumber": 5
+        },
+        {
+          "caller": "signIn",
+          "callee": "handleApiError",
+          "lineNumber": 8
+        },
+        {
+          "caller": "getServicePreferences",
+          "callee": "ADMIN_API.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "getServicePreferences",
+          "callee": "handleApiError",
+          "lineNumber": 17
+        },
+        {
+          "caller": "updateServicePreferences",
+          "callee": "ADMIN_API.put",
+          "lineNumber": 23
+        },
+        {
+          "caller": "updateServicePreferences",
+          "callee": "handleApiError",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getLogs",
+          "callee": "ADMIN_API.get",
+          "lineNumber": 31
+        },
+        {
+          "caller": "getLogs",
+          "callee": "handleApiError",
+          "lineNumber": 34
+        },
+        {
+          "caller": "deleteLogs",
+          "callee": "ADMIN_API.delete",
+          "lineNumber": 40
+        },
+        {
+          "caller": "deleteLogs",
+          "callee": "handleApiError",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "ADMIN_API.get",
+          "lineNumber": 48
+        },
+        {
+          "caller": "getCommunities",
+          "callee": "handleApiError",
+          "lineNumber": 51
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "ADMIN_API.get",
+          "lineNumber": 57
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "handleApiError",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getModerators",
+          "callee": "ADMIN_API.get",
+          "lineNumber": 66
+        },
+        {
+          "caller": "getModerators",
+          "callee": "handleApiError",
+          "lineNumber": 69
+        },
+        {
+          "caller": "addModerator",
+          "callee": "ADMIN_API.patch",
+          "lineNumber": 75
+        },
+        {
+          "caller": "addModerator",
+          "callee": "handleApiError",
+          "lineNumber": 79
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "ADMIN_API.patch",
+          "lineNumber": 85
+        },
+        {
+          "caller": "removeModerator",
+          "callee": "handleApiError",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 10,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/authAPI.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 136,
+      "functions": [
+        {
+          "name": "signIn",
+          "startLine": 3,
+          "endLine": 14,
+          "params": [
+            "formData"
+          ]
+        },
+        {
+          "name": "signUp",
+          "startLine": 16,
+          "endLine": 30,
+          "params": [
+            "formData"
+          ]
+        },
+        {
+          "name": "logout",
+          "startLine": 32,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "forgotPassword",
+          "startLine": 45,
+          "endLine": 60,
+          "params": [
+            "email"
+          ]
+        },
+        {
+          "name": "resetPassword",
+          "startLine": 62,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "getModProfile",
+          "startLine": 79,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "getContextAuthData",
+          "startLine": 88,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "getTrustedContextAuthData",
+          "startLine": 97,
+          "endLine": 104,
+          "params": []
+        },
+        {
+          "name": "getBlockedAuthContextData",
+          "startLine": 106,
+          "endLine": 113,
+          "params": []
+        },
+        {
+          "name": "getUserPreferences",
+          "startLine": 115,
+          "endLine": 122,
+          "params": []
+        },
+        {
+          "name": "deleteContextAuthData",
+          "startLine": 124,
+          "endLine": 131,
+          "params": [
+            "contextId"
+          ]
+        },
+        {
+          "name": "blockContextAuthData",
+          "startLine": 133,
+          "endLine": 140,
+          "params": [
+            "contextId"
+          ]
+        },
+        {
+          "name": "unblockContextAuthData",
+          "startLine": 142,
+          "endLine": 149,
+          "params": [
+            "contextId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "signIn",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "signUp",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "logout",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "forgotPassword",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "resetPassword",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "getModProfile",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "getContextAuthData",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "getTrustedContextAuthData",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "getBlockedAuthContextData",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "getUserPreferences",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "deleteContextAuthData",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "blockContextAuthData",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "unblockContextAuthData",
+          "line": 142,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "signIn",
+          "callee": "API.post",
+          "lineNumber": 5
+        },
+        {
+          "caller": "signIn",
+          "callee": "handleApiError",
+          "lineNumber": 12
+        },
+        {
+          "caller": "signUp",
+          "callee": "API.post",
+          "lineNumber": 18
+        },
+        {
+          "caller": "logout",
+          "callee": "API.post",
+          "lineNumber": 34
+        },
+        {
+          "caller": "logout",
+          "callee": "handleApiError",
+          "lineNumber": 41
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "API.post",
+          "lineNumber": 47
+        },
+        {
+          "caller": "forgotPassword",
+          "callee": "handleApiError",
+          "lineNumber": 58
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "API.post",
+          "lineNumber": 64
+        },
+        {
+          "caller": "resetPassword",
+          "callee": "handleApiError",
+          "lineNumber": 75
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "API.get",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getModProfile",
+          "callee": "handleApiError",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getContextAuthData",
+          "callee": "API.get",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getContextAuthData",
+          "callee": "handleApiError",
+          "lineNumber": 93
+        },
+        {
+          "caller": "getTrustedContextAuthData",
+          "callee": "API.get",
+          "lineNumber": 99
+        },
+        {
+          "caller": "getTrustedContextAuthData",
+          "callee": "handleApiError",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "API.get",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getBlockedAuthContextData",
+          "callee": "handleApiError",
+          "lineNumber": 111
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "API.get",
+          "lineNumber": 117
+        },
+        {
+          "caller": "getUserPreferences",
+          "callee": "handleApiError",
+          "lineNumber": 120
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "API.delete",
+          "lineNumber": 126
+        },
+        {
+          "caller": "deleteContextAuthData",
+          "callee": "handleApiError",
+          "lineNumber": 129
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "API.patch",
+          "lineNumber": 135
+        },
+        {
+          "caller": "blockContextAuthData",
+          "callee": "handleApiError",
+          "lineNumber": 138
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "API.patch",
+          "lineNumber": 144
+        },
+        {
+          "caller": "unblockContextAuthData",
+          "callee": "handleApiError",
+          "lineNumber": 147
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/communityAPI.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 115,
+      "functions": [
+        {
+          "name": "getCommunity",
+          "startLine": 3,
+          "endLine": 10,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "getJoinedCommunities",
+          "startLine": 12,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "getNotJoinedCommunities",
+          "startLine": 21,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "joinCommunity",
+          "startLine": 30,
+          "endLine": 39,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "leaveCommunity",
+          "startLine": 41,
+          "endLine": 50,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "reportPost",
+          "startLine": 52,
+          "endLine": 61,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "getReportedPosts",
+          "startLine": 63,
+          "endLine": 72,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "removeReportedPost",
+          "startLine": 74,
+          "endLine": 83,
+          "params": [
+            "postId"
+          ]
+        },
+        {
+          "name": "getCommunityMembers",
+          "startLine": 85,
+          "endLine": 94,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "getCommunityMods",
+          "startLine": 96,
+          "endLine": 105,
+          "params": [
+            "communityName"
+          ]
+        },
+        {
+          "name": "banUser",
+          "startLine": 107,
+          "endLine": 116,
+          "params": [
+            "communityName",
+            "userId"
+          ]
+        },
+        {
+          "name": "unbanUser",
+          "startLine": 118,
+          "endLine": 127,
+          "params": [
+            "communityName",
+            "userId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getCommunity",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "getJoinedCommunities",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "getNotJoinedCommunities",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "joinCommunity",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "leaveCommunity",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "reportPost",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "getReportedPosts",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "removeReportedPost",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunityMembers",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "getCommunityMods",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "banUser",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "unbanUser",
+          "line": 118,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCommunity",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 5
+        },
+        {
+          "caller": "getCommunity",
+          "callee": "handleApiError",
+          "lineNumber": 8
+        },
+        {
+          "caller": "getJoinedCommunities",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "getJoinedCommunities",
+          "callee": "handleApiError",
+          "lineNumber": 17
+        },
+        {
+          "caller": "getNotJoinedCommunities",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 23
+        },
+        {
+          "caller": "getNotJoinedCommunities",
+          "callee": "handleApiError",
+          "lineNumber": 26
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "COMMUNITY_API.post",
+          "lineNumber": 32
+        },
+        {
+          "caller": "joinCommunity",
+          "callee": "handleApiError",
+          "lineNumber": 37
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "COMMUNITY_API.post",
+          "lineNumber": 43
+        },
+        {
+          "caller": "leaveCommunity",
+          "callee": "handleApiError",
+          "lineNumber": 48
+        },
+        {
+          "caller": "reportPost",
+          "callee": "COMMUNITY_API.post",
+          "lineNumber": 54
+        },
+        {
+          "caller": "reportPost",
+          "callee": "handleApiError",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getReportedPosts",
+          "callee": "handleApiError",
+          "lineNumber": 70
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "COMMUNITY_API.delete",
+          "lineNumber": 76
+        },
+        {
+          "caller": "removeReportedPost",
+          "callee": "handleApiError",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 87
+        },
+        {
+          "caller": "getCommunityMembers",
+          "callee": "handleApiError",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "COMMUNITY_API.get",
+          "lineNumber": 98
+        },
+        {
+          "caller": "getCommunityMods",
+          "callee": "handleApiError",
+          "lineNumber": 103
+        },
+        {
+          "caller": "banUser",
+          "callee": "COMMUNITY_API.post",
+          "lineNumber": 109
+        },
+        {
+          "caller": "banUser",
+          "callee": "handleApiError",
+          "lineNumber": 114
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "COMMUNITY_API.post",
+          "lineNumber": 120
+        },
+        {
+          "caller": "unbanUser",
+          "callee": "handleApiError",
+          "lineNumber": 125
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 12,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/postAPI.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 160,
+      "nonEmptyLines": 144,
+      "functions": [
+        {
+          "name": "createPost",
+          "startLine": 3,
+          "endLine": 25,
+          "params": [
+            "formData"
+          ]
+        },
+        {
+          "name": "confirmPost",
+          "startLine": 27,
+          "endLine": 34,
+          "params": [
+            "confirmationToken"
+          ]
+        },
+        {
+          "name": "rejectPost",
+          "startLine": 36,
+          "endLine": 43,
+          "params": [
+            "confirmationToken"
+          ]
+        },
+        {
+          "name": "getPost",
+          "startLine": 45,
+          "endLine": 52,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getPosts",
+          "startLine": 54,
+          "endLine": 61,
+          "params": []
+        },
+        {
+          "name": "getComPosts",
+          "startLine": 63,
+          "endLine": 72,
+          "params": [
+            "communityId"
+          ]
+        },
+        {
+          "name": "deletePost",
+          "startLine": 74,
+          "endLine": 81,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "likePost",
+          "startLine": 83,
+          "endLine": 90,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unlikePost",
+          "startLine": 92,
+          "endLine": 99,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "addComment",
+          "startLine": 101,
+          "endLine": 114,
+          "params": [
+            "id",
+            "newComment"
+          ]
+        },
+        {
+          "name": "savePost",
+          "startLine": 116,
+          "endLine": 123,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unsavePost",
+          "startLine": 125,
+          "endLine": 132,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getSavedPosts",
+          "startLine": 134,
+          "endLine": 141,
+          "params": []
+        },
+        {
+          "name": "getPublicPosts",
+          "startLine": 143,
+          "endLine": 150,
+          "params": [
+            "publicUserId"
+          ]
+        },
+        {
+          "name": "getFollowingUsersPosts",
+          "startLine": 152,
+          "endLine": 160,
+          "params": [
+            "communityId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "createPost",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "confirmPost",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "rejectPost",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "getPost",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "getPosts",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "getComPosts",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "deletePost",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "likePost",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "unlikePost",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "addComment",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "savePost",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "unsavePost",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "getSavedPosts",
+          "line": 134,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicPosts",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "getFollowingUsersPosts",
+          "line": 152,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createPost",
+          "callee": "API.post",
+          "lineNumber": 5
+        },
+        {
+          "caller": "createPost",
+          "callee": "handleApiError",
+          "lineNumber": 23
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "API.post",
+          "lineNumber": 29
+        },
+        {
+          "caller": "confirmPost",
+          "callee": "handleApiError",
+          "lineNumber": 32
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "API.post",
+          "lineNumber": 38
+        },
+        {
+          "caller": "rejectPost",
+          "callee": "handleApiError",
+          "lineNumber": 41
+        },
+        {
+          "caller": "getPost",
+          "callee": "API.get",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getPost",
+          "callee": "handleApiError",
+          "lineNumber": 50
+        },
+        {
+          "caller": "getPosts",
+          "callee": "API.get",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getPosts",
+          "callee": "handleApiError",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getComPosts",
+          "callee": "API.get",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getComPosts",
+          "callee": "handleApiError",
+          "lineNumber": 70
+        },
+        {
+          "caller": "deletePost",
+          "callee": "API.delete",
+          "lineNumber": 76
+        },
+        {
+          "caller": "deletePost",
+          "callee": "handleApiError",
+          "lineNumber": 79
+        },
+        {
+          "caller": "likePost",
+          "callee": "API.patch",
+          "lineNumber": 85
+        },
+        {
+          "caller": "likePost",
+          "callee": "handleApiError",
+          "lineNumber": 88
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "API.patch",
+          "lineNumber": 94
+        },
+        {
+          "caller": "unlikePost",
+          "callee": "handleApiError",
+          "lineNumber": 97
+        },
+        {
+          "caller": "addComment",
+          "callee": "API.post",
+          "lineNumber": 103
+        },
+        {
+          "caller": "addComment",
+          "callee": "handleApiError",
+          "lineNumber": 112
+        },
+        {
+          "caller": "savePost",
+          "callee": "API.patch",
+          "lineNumber": 118
+        },
+        {
+          "caller": "savePost",
+          "callee": "handleApiError",
+          "lineNumber": 121
+        },
+        {
+          "caller": "unsavePost",
+          "callee": "API.patch",
+          "lineNumber": 127
+        },
+        {
+          "caller": "unsavePost",
+          "callee": "handleApiError",
+          "lineNumber": 130
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "API.get",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getSavedPosts",
+          "callee": "handleApiError",
+          "lineNumber": 139
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "API.get",
+          "lineNumber": 145
+        },
+        {
+          "caller": "getPublicPosts",
+          "callee": "handleApiError",
+          "lineNumber": 148
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "API.get",
+          "lineNumber": 154
+        },
+        {
+          "caller": "getFollowingUsersPosts",
+          "callee": "handleApiError",
+          "lineNumber": 158
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 15,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/userAPI.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "getUser",
+          "startLine": 3,
+          "endLine": 10,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "updateUser",
+          "startLine": 12,
+          "endLine": 23,
+          "params": [
+            "id",
+            "formData"
+          ]
+        },
+        {
+          "name": "getPublicUsers",
+          "startLine": 25,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "getPublicUser",
+          "startLine": 33,
+          "endLine": 40,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "followUser",
+          "startLine": 42,
+          "endLine": 49,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "unfollowUser",
+          "startLine": 51,
+          "endLine": 58,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getFollowingUsers",
+          "startLine": 60,
+          "endLine": 67,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getUser",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "updateUser",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicUsers",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "getPublicUser",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "followUser",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "unfollowUser",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getFollowingUsers",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getUser",
+          "callee": "API.get",
+          "lineNumber": 5
+        },
+        {
+          "caller": "getUser",
+          "callee": "handleApiError",
+          "lineNumber": 8
+        },
+        {
+          "caller": "updateUser",
+          "callee": "API.put",
+          "lineNumber": 14
+        },
+        {
+          "caller": "updateUser",
+          "callee": "handleApiError",
+          "lineNumber": 21
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "API.get",
+          "lineNumber": 27
+        },
+        {
+          "caller": "getPublicUsers",
+          "callee": "handleApiError",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "API.get",
+          "lineNumber": 35
+        },
+        {
+          "caller": "getPublicUser",
+          "callee": "handleApiError",
+          "lineNumber": 38
+        },
+        {
+          "caller": "followUser",
+          "callee": "API.patch",
+          "lineNumber": 44
+        },
+        {
+          "caller": "followUser",
+          "callee": "handleApiError",
+          "lineNumber": 47
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "API.patch",
+          "lineNumber": 53
+        },
+        {
+          "caller": "unfollowUser",
+          "callee": "handleApiError",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "API.get",
+          "lineNumber": 62
+        },
+        {
+          "caller": "getFollowingUsers",
+          "callee": "handleApiError",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/api/utils.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 42,
+      "functions": [
+        {
+          "name": "authInterceptor",
+          "startLine": 6,
+          "endLine": 12,
+          "params": [
+            "req"
+          ]
+        },
+        {
+          "name": "adminAuthInterceptor",
+          "startLine": 14,
+          "endLine": 20,
+          "params": [
+            "req"
+          ]
+        },
+        {
+          "name": "handleApiError",
+          "startLine": 41,
+          "endLine": 50,
+          "params": [
+            "error"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "API",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "ADMIN_API",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "COMMUNITY_API",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "handleApiError",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "authInterceptor",
+          "callee": "JSON.parse",
+          "lineNumber": 7
+        },
+        {
+          "caller": "authInterceptor",
+          "callee": "localStorage.getItem",
+          "lineNumber": 7
+        },
+        {
+          "caller": "adminAuthInterceptor",
+          "callee": "JSON.parse",
+          "lineNumber": 15
+        },
+        {
+          "caller": "adminAuthInterceptor",
+          "callee": "localStorage.getItem",
+          "lineNumber": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/constants/adminConstants.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 24,
+      "exports": [
+        {
+          "name": "SIGN_IN_SUCCESS",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "SIGN_IN_FAIL",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "LOGOUT_SUCCESS",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "GET_SERVICE_PREFERENCES_SUCCESS",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "GET_SERVICE_PREFERENCES_FAIL",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "UPDATE_SERVICE_PREFERENCES_SUCCESS",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "UPDATE_SERVICE_PREFERENCES_FAIL",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "GET_LOGS_SUCCESS",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "GET_LOGS_FAIL",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_LOGS_SUCCESS",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_LOGS_FAIL",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITIES_SUCCESS",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITIES_FAIL",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_SUCCESS",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_FAIL",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "GET_MODERATORS_SUCCESS",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "GET_MODERATORS_FAIL",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "ADD_MODERATOR_SUCCESS",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "ADD_MODERATOR_FAIL",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "REMOVE_MODERATOR_SUCCESS",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "REMOVE_MODERATOR_FAIL",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 21,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/constants/authConstants.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 31,
+      "exports": [
+        {
+          "name": "SIGNUP_SUCCESS",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "SIGNUP_FAIL",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "SIGNIN_SUCCESS",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "SIGNIN_FAIL",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "LOGOUT",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "REFRESH_TOKEN_SUCCESS",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "REFRESH_TOKEN_FAIL",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "GET_MOD_PROFILE_SUCCESS",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "GET_MOD_PROFILE_FAIL",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "GET_CONTEXT_AUTH_DATA_SUCCESS",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "GET_CONTEXT_AUTH_DATA_FAIL",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "GET_TRUSTED_AUTH_CONTEXT_DATA_SUCCESS",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "GET_TRUSTED_AUTH_CONTEXT_DATA_FAIL",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "GET_BLOCKED_AUTH_CONTEXT_DATA_SUCCESS",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "GET_BLOCKED_AUTH_CONTEXT_DATA_FAIL",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_CONTEXT_AUTH_DATA_FAIL",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "BLOCK_CONTEXT_AUTH_DATA_FAIL",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "UNBLOCK_CONTEXT_AUTH_DATA_FAIL",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "GET_USER_PREFERENCES_SUCCESS",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "GET_USER_PREFERENCES_FAIL",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "ERROR_MESSAGE",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SIGNUP_SUCCESS_MESSAGE",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_MESSAGE",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "SET_ACCESS_TOKEN",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "SET_REFRESH_TOKEN",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "SET_USER_DATA",
+          "line": 46,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 26,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/constants/communityConstants.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 25,
+      "exports": [
+        {
+          "name": "GET_COMMUNITY_SUCCESS",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_FAIL",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "GET_JOINED_COMMUNITIES_SUCCESS",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "GET_JOINED_COMMUNITIES_FAIL",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "GET_NOT_JOINED_COMMUNITIES_SUCCESS",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "GET_NOT_JOINED_COMMUNITIES_FAIL",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "JOIN_COMMUNITY_SUCCESS",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "JOIN_COMMUNITY_FAIL",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "LEAVE_COMMUNITY_SUCCESS",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "LEAVE_COMMUNITY_FAIL",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "REPORT_POST_SUCCESS",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "REPORT_POST_FAIL",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "GET_REPORTED_POSTS_SUCCESS",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "GET_REPORTED_POSTS_FAIL",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_REPORTED_POST_SUCCESS",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_REPORTED_POST_FAIL",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_MEMBERS_SUCCESS",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_MEMBERS_FAIL",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_MODS_SUCCESS",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_MODS_FAIL",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "BAN_USER_SUCCESS",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "BAN_USER_FAIL",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "UNBAN_USER_FAIL",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 23,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/constants/postConstants.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 47,
+      "exports": [
+        {
+          "name": "CREATE_POST_SUCCESS",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "CREATE_POST_FAIL",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "CREATE_POST_FAIL_INAPPROPRIATE",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "CREATE_POST_FAIL_DETECT_CATEGORY",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "CREATE_POST_FAIL_CATEGORY_MISMATCH",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_CREATE_POST_FAIL",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "CONFIRM_POST_SUCCESS",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "CONFIRM_POST_FAIL",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "REJECT_POST_SUCCESS",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "REJECT_POST_FAIL",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "GET_POST_SUCCESS",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "GET_POST_FAIL",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "GET_OWN_POST_SUCCESS",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "GET_OWN_POST_FAIL",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "GET_POSTS_SUCCESS",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "GET_POSTS_FAIL",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_POST",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_POSTS",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_COMMUNITY_POSTS",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_POSTS_SUCCESS",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "GET_COMMUNITY_POSTS_FAIL",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_POST_SUCCESS",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "DELETE_POST_FAIL",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "UPDATE_POST_SUCCESS",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "UPDATE_POST_FAIL",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "LIKE_POST_SUCCESS",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "LIKE_POST_FAIL",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "UNLIKE_POST_SUCCESS",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "UNLIKE_POST_FAIL",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "SAVE_POST_SUCCESS",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "SAVE_POST_FAIL",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "UNSAVE_POST_SUCCESS",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "UNSAVE_POST_FAIL",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "GET_SAVED_POSTS_SUCCESS",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "GET_SAVED_POSTS_FAIL",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "ADD_COMMENT_FAIL",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "ADD_COMMENT_FAIL_INAPPROPRIATE",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "CLEAR_COMMENT_FAIL",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_POSTS_SUCCESS",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_POSTS_FAIL",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "GET_FOLLOWING_USERS_POSTS_SUCCESS",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "GET_FOLLOWING_USERS_POSTS_FAIL",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "INCREASE_SAVED_BY_COUNT",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "DECREASE_SAVED_BY_COUNT",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 44,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/constants/userConstants.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 11,
+      "exports": [
+        {
+          "name": "GET_USER_SUCCESS",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "GET_USER_FAIL",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_USERS_SUCCESS",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_USERS_FAIL",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_USER_PROFILE_SUCCESS",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "GET_PUBLIC_USER_PROFILE_FAIL",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "CHANGE_FOLLOW_STATUS_SUCCESS",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "CHANGE_FOLLOW_STATUS_FAIL",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "GET_FOLLOWING_USERS_SUCCESS",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "GET_FOLLOWING_USERS_FAIL",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/admin.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 153,
+      "nonEmptyLines": 138,
+      "functions": [
+        {
+          "name": "adminReducer",
+          "startLine": 13,
+          "endLine": 151,
+          "params": [
+            "action"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/auth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 200,
+      "nonEmptyLines": 176,
+      "functions": [
+        {
+          "name": "authReducer",
+          "startLine": 22,
+          "endLine": 198,
+          "params": [
+            "action"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "authReducer",
+          "callee": "moderators.some",
+          "lineNumber": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/community.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 113,
+      "functions": [
+        {
+          "name": "communityReducer",
+          "startLine": 12,
+          "endLine": 126,
+          "params": [
+            "action"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "communityReducer",
+          "callee": "state.notJoinedCommunities.filter",
+          "lineNumber": 66
+        },
+        {
+          "caller": "communityReducer",
+          "callee": "state.joinedCommunities.filter",
+          "lineNumber": 80
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/index.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 16,
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/moderation.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 75,
+      "functions": [
+        {
+          "name": "moderationReducer",
+          "startLine": 16,
+          "endLine": 87,
+          "params": [
+            "action"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/posts.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 340,
+      "nonEmptyLines": 307,
+      "functions": [
+        {
+          "name": "postsReducer",
+          "startLine": 21,
+          "endLine": 328,
+          "params": [
+            "action"
+          ]
+        },
+        {
+          "name": "updatePostLike",
+          "startLine": 330,
+          "endLine": 338,
+          "params": [
+            "state",
+            "updatedPost"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "postsReducer",
+          "callee": "state.posts.map",
+          "lineNumber": 145
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "(payload ? payload.posts : []).filter",
+          "lineNumber": 146
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "existingPosts.includes",
+          "lineNumber": 147
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "state.posts.filter",
+          "lineNumber": 205
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "state.communityPosts.filter",
+          "lineNumber": 206
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "state.posts.map",
+          "lineNumber": 222
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "state.communityPosts.map",
+          "lineNumber": 225
+        },
+        {
+          "caller": "postsReducer",
+          "callee": "updatePostLike",
+          "lineNumber": 257
+        },
+        {
+          "caller": "updatePostLike",
+          "callee": "state.posts.map",
+          "lineNumber": 331
+        },
+        {
+          "caller": "updatePostLike",
+          "callee": "state.communityPosts.map",
+          "lineNumber": 334
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/reducers/user.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 76,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "userReducer",
+          "startLine": 13,
+          "endLine": 74,
+          "params": [
+            "action"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "client/src/redux/store.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "functions": [
+        {
+          "name": "createAppStore",
+          "startLine": 7,
+          "endLine": 20,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createAppStore",
+          "callee": "configureStore",
+          "lineNumber": 9
+        },
+        {
+          "caller": "createAppStore",
+          "callee": "store.dispatch",
+          "lineNumber": 14
+        },
+        {
+          "caller": "createAppStore",
+          "callee": "initializeAuth",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

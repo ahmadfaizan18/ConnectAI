@@ -253,8 +253,8 @@ export const unblockContextAuthDataAction = (contextId) => async (dispatch) => {
   }
 };
 
-export const forgotPasswordAction = (email) => async () => {
-  const { error, data } = await api.forgotPassword(email);
+export const forgotPasswordAction = (email, username) => async () => {
+  const { error, data } = await api.forgotPassword(email, username);
   if (error) {
     return { error, data: null };
   }

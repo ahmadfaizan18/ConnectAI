@@ -1,0 +1,87 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 1,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 1,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "classifier_server/Dockerfile",
+      "language": "dockerfile",
+      "fileCategory": "infra",
+      "totalLines": 17,
+      "nonEmptyLines": 9,
+      "services": [
+        {
+          "name": "python",
+          "image": "python:3.11-slim-buster",
+          "ports": [
+            5000
+          ],
+          "startLine": 1,
+          "endLine": 17
+        }
+      ],
+      "steps": [
+        {
+          "name": "FROM python:3.11-slim-buster",
+          "startLine": 1,
+          "endLine": 1
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "COPY requirements.txt .",
+          "startLine": 5,
+          "endLine": 5
+        },
+        {
+          "name": "RUN pip install --no-cache-dir -r requirements.txt",
+          "startLine": 7,
+          "endLine": 7
+        },
+        {
+          "name": "RUN pip install torch --index-url https://download.pytorch.org/w",
+          "startLine": 9,
+          "endLine": 9
+        },
+        {
+          "name": "COPY . .",
+          "startLine": 13,
+          "endLine": 13
+        },
+        {
+          "name": "EXPOSE 5000",
+          "startLine": 15,
+          "endLine": 15
+        },
+        {
+          "name": "CMD [ \"python\", \"classifier_api.py\" ]",
+          "startLine": 17,
+          "endLine": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "serviceCount": 1,
+        "stepCount": 8
+      }
+    }
+  ]
+}

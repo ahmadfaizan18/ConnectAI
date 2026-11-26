@@ -1,0 +1,721 @@
+{
+  "nodes": [
+    {
+      "id": "function:client/src/components/form/PostForm.jsx:PostForm",
+      "type": "function",
+      "name": "PostForm",
+      "filePath": "client/src/components/form/PostForm.jsx",
+      "lineRange": [
+        11,
+        245
+      ],
+      "summary": "Function PostForm",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:client/src/components/form/PostForm.jsx",
+      "type": "file",
+      "name": "PostForm.jsx",
+      "filePath": "client/src/components/form/PostForm.jsx",
+      "summary": "Source code file client/src/components/form/PostForm.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/components/home/MainSection.jsx:MainSection",
+      "type": "function",
+      "name": "MainSection",
+      "filePath": "client/src/components/home/MainSection.jsx",
+      "lineRange": [
+        23,
+        98
+      ],
+      "summary": "Function MainSection",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/home/MainSection.jsx",
+      "type": "file",
+      "name": "MainSection.jsx",
+      "filePath": "client/src/components/home/MainSection.jsx",
+      "summary": "Source code file client/src/components/home/MainSection.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/loader/ButtonLoadingSpinner.jsx:ButtonLoadingSpinner",
+      "type": "function",
+      "name": "ButtonLoadingSpinner",
+      "filePath": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "lineRange": [
+        1,
+        31
+      ],
+      "summary": "Function ButtonLoadingSpinner",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "type": "file",
+      "name": "ButtonLoadingSpinner.jsx",
+      "filePath": "client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "summary": "Source code file client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/loader/CommonLoading.jsx",
+      "type": "file",
+      "name": "CommonLoading.jsx",
+      "filePath": "client/src/components/loader/CommonLoading.jsx",
+      "summary": "Source code file client/src/components/loader/CommonLoading.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/loader/FallbackLoading.jsx",
+      "type": "file",
+      "name": "FallbackLoading.jsx",
+      "filePath": "client/src/components/loader/FallbackLoading.jsx",
+      "summary": "Source code file client/src/components/loader/FallbackLoading.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/modals/BanUserModal.jsx:BanUserModal",
+      "type": "function",
+      "name": "BanUserModal",
+      "filePath": "client/src/components/modals/BanUserModal.jsx",
+      "lineRange": [
+        9,
+        88
+      ],
+      "summary": "Function BanUserModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/BanUserModal.jsx",
+      "type": "file",
+      "name": "BanUserModal.jsx",
+      "filePath": "client/src/components/modals/BanUserModal.jsx",
+      "summary": "Source code file client/src/components/modals/BanUserModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/ContextAuthModal.jsx:ContextAuthModal",
+      "type": "function",
+      "name": "ContextAuthModal",
+      "filePath": "client/src/components/modals/ContextAuthModal.jsx",
+      "lineRange": [
+        1,
+        66
+      ],
+      "summary": "Function ContextAuthModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/ContextAuthModal.jsx",
+      "type": "file",
+      "name": "ContextAuthModal.jsx",
+      "filePath": "client/src/components/modals/ContextAuthModal.jsx",
+      "summary": "Source code file client/src/components/modals/ContextAuthModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/DeleteModal.jsx",
+      "type": "file",
+      "name": "DeleteModal.jsx",
+      "filePath": "client/src/components/modals/DeleteModal.jsx",
+      "summary": "Source code file client/src/components/modals/DeleteModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/EligibilityDetectionFailModal.jsx:EligibilityDetectionFailModal",
+      "type": "function",
+      "name": "EligibilityDetectionFailModal",
+      "filePath": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "lineRange": [
+        8,
+        70
+      ],
+      "summary": "Function EligibilityDetectionFailModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "type": "file",
+      "name": "EligibilityDetectionFailModal.jsx",
+      "filePath": "client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "summary": "Source code file client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/InappropriatePostModal.jsx:InappropriatePost",
+      "type": "function",
+      "name": "InappropriatePost",
+      "filePath": "client/src/components/modals/InappropriatePostModal.jsx",
+      "lineRange": [
+        3,
+        54
+      ],
+      "summary": "Function InappropriatePost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/InappropriatePostModal.jsx",
+      "type": "file",
+      "name": "InappropriatePostModal.jsx",
+      "filePath": "client/src/components/modals/InappropriatePostModal.jsx",
+      "summary": "Source code file client/src/components/modals/InappropriatePostModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/JoinModal.jsx",
+      "type": "file",
+      "name": "JoinModal.jsx",
+      "filePath": "client/src/components/modals/JoinModal.jsx",
+      "summary": "Source code file client/src/components/modals/JoinModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/LeaveModal.jsx:LeaveModal",
+      "type": "function",
+      "name": "LeaveModal",
+      "filePath": "client/src/components/modals/LeaveModal.jsx",
+      "lineRange": [
+        7,
+        83
+      ],
+      "summary": "Function LeaveModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/LeaveModal.jsx",
+      "type": "file",
+      "name": "LeaveModal.jsx",
+      "filePath": "client/src/components/modals/LeaveModal.jsx",
+      "summary": "Source code file client/src/components/modals/LeaveModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/ProfileUpdateModal.jsx:ProfileUpdateModal",
+      "type": "function",
+      "name": "ProfileUpdateModal",
+      "filePath": "client/src/components/modals/ProfileUpdateModal.jsx",
+      "lineRange": [
+        34,
+        209
+      ],
+      "summary": "Function ProfileUpdateModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/ProfileUpdateModal.jsx",
+      "type": "file",
+      "name": "ProfileUpdateModal.jsx",
+      "filePath": "client/src/components/modals/ProfileUpdateModal.jsx",
+      "summary": "Source code file client/src/components/modals/ProfileUpdateModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:client/src/components/modals/ReportPostModal.jsx:ReportPostModal",
+      "type": "function",
+      "name": "ReportPostModal",
+      "filePath": "client/src/components/modals/ReportPostModal.jsx",
+      "lineRange": [
+        8,
+        103
+      ],
+      "summary": "Function ReportPostModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/ReportPostModal.jsx",
+      "type": "file",
+      "name": "ReportPostModal.jsx",
+      "filePath": "client/src/components/modals/ReportPostModal.jsx",
+      "summary": "Source code file client/src/components/modals/ReportPostModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/modals/TopicConflictModal.jsx:TopicConflictModal",
+      "type": "function",
+      "name": "TopicConflictModal",
+      "filePath": "client/src/components/modals/TopicConflictModal.jsx",
+      "lineRange": [
+        1,
+        40
+      ],
+      "summary": "Function TopicConflictModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/modals/TopicConflictModal.jsx",
+      "type": "file",
+      "name": "TopicConflictModal.jsx",
+      "filePath": "client/src/components/modals/TopicConflictModal.jsx",
+      "summary": "Source code file client/src/components/modals/TopicConflictModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/modals/UnbanUserModal.jsx:UnbanUserModal",
+      "type": "function",
+      "name": "UnbanUserModal",
+      "filePath": "client/src/components/modals/UnbanUserModal.jsx",
+      "lineRange": [
+        8,
+        85
+      ],
+      "summary": "Function UnbanUserModal",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/modals/UnbanUserModal.jsx",
+      "type": "file",
+      "name": "UnbanUserModal.jsx",
+      "filePath": "client/src/components/modals/UnbanUserModal.jsx",
+      "summary": "Source code file client/src/components/modals/UnbanUserModal.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/BannerMembersList.jsx:BannerMembersList",
+      "type": "function",
+      "name": "BannerMembersList",
+      "filePath": "client/src/components/moderator/BannerMembersList.jsx",
+      "lineRange": [
+        10,
+        93
+      ],
+      "summary": "Function BannerMembersList",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/moderator/BannerMembersList.jsx",
+      "type": "file",
+      "name": "BannerMembersList.jsx",
+      "filePath": "client/src/components/moderator/BannerMembersList.jsx",
+      "summary": "Source code file client/src/components/moderator/BannerMembersList.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/MainSection.jsx:MainSection",
+      "type": "function",
+      "name": "MainSection",
+      "filePath": "client/src/components/moderator/MainSection.jsx",
+      "lineRange": [
+        6,
+        59
+      ],
+      "summary": "Function MainSection",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/moderator/MainSection.jsx",
+      "type": "file",
+      "name": "MainSection.jsx",
+      "filePath": "client/src/components/moderator/MainSection.jsx",
+      "summary": "Source code file client/src/components/moderator/MainSection.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/MembersList.jsx:MembersList",
+      "type": "function",
+      "name": "MembersList",
+      "filePath": "client/src/components/moderator/MembersList.jsx",
+      "lineRange": [
+        10,
+        99
+      ],
+      "summary": "Function MembersList",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/moderator/MembersList.jsx",
+      "type": "file",
+      "name": "MembersList.jsx",
+      "filePath": "client/src/components/moderator/MembersList.jsx",
+      "summary": "Source code file client/src/components/moderator/MembersList.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/ModeratorProfile.jsx:ModeratorProfile",
+      "type": "function",
+      "name": "ModeratorProfile",
+      "filePath": "client/src/components/moderator/ModeratorProfile.jsx",
+      "lineRange": [
+        6,
+        35
+      ],
+      "summary": "Function ModeratorProfile",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/moderator/ModeratorProfile.jsx",
+      "type": "file",
+      "name": "ModeratorProfile.jsx",
+      "filePath": "client/src/components/moderator/ModeratorProfile.jsx",
+      "summary": "Source code file client/src/components/moderator/ModeratorProfile.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/moderator/ModeratorsList.jsx:ModeratorsList",
+      "type": "function",
+      "name": "ModeratorsList",
+      "filePath": "client/src/components/moderator/ModeratorsList.jsx",
+      "lineRange": [
+        9,
+        54
+      ],
+      "summary": "Function ModeratorsList",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/moderator/ModeratorsList.jsx",
+      "type": "file",
+      "name": "ModeratorsList.jsx",
+      "filePath": "client/src/components/moderator/ModeratorsList.jsx",
+      "summary": "Source code file client/src/components/moderator/ModeratorsList.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/ReportedPost.jsx:ReportedPost",
+      "type": "function",
+      "name": "ReportedPost",
+      "filePath": "client/src/components/moderator/ReportedPost.jsx",
+      "lineRange": [
+        4,
+        58
+      ],
+      "summary": "Function ReportedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/moderator/ReportedPost.jsx",
+      "type": "file",
+      "name": "ReportedPost.jsx",
+      "filePath": "client/src/components/moderator/ReportedPost.jsx",
+      "summary": "Source code file client/src/components/moderator/ReportedPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:client/src/components/moderator/ReportedPosts.jsx:ReportedPosts",
+      "type": "function",
+      "name": "ReportedPosts",
+      "filePath": "client/src/components/moderator/ReportedPosts.jsx",
+      "lineRange": [
+        7,
+        33
+      ],
+      "summary": "Function ReportedPosts",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/moderator/ReportedPosts.jsx",
+      "type": "file",
+      "name": "ReportedPosts.jsx",
+      "filePath": "client/src/components/moderator/ReportedPosts.jsx",
+      "summary": "Source code file client/src/components/moderator/ReportedPosts.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:client/src/components/moderator/Rightbar.jsx",
+      "type": "file",
+      "name": "Rightbar.jsx",
+      "filePath": "client/src/components/moderator/Rightbar.jsx",
+      "summary": "Source code file client/src/components/moderator/Rightbar.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:client/src/components/moderator/ViewReportedPost.jsx:ViewReportedPost",
+      "type": "function",
+      "name": "ViewReportedPost",
+      "filePath": "client/src/components/moderator/ViewReportedPost.jsx",
+      "lineRange": [
+        7,
+        86
+      ],
+      "summary": "Function ViewReportedPost",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:client/src/components/moderator/ViewReportedPost.jsx",
+      "type": "file",
+      "name": "ViewReportedPost.jsx",
+      "filePath": "client/src/components/moderator/ViewReportedPost.jsx",
+      "summary": "Source code file client/src/components/moderator/ViewReportedPost.jsx",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:client/src/components/form/PostForm.jsx",
+      "target": "function:client/src/components/form/PostForm.jsx:PostForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/home/MainSection.jsx",
+      "target": "function:client/src/components/home/MainSection.jsx:MainSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/loader/ButtonLoadingSpinner.jsx",
+      "target": "function:client/src/components/loader/ButtonLoadingSpinner.jsx:ButtonLoadingSpinner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/BanUserModal.jsx",
+      "target": "function:client/src/components/modals/BanUserModal.jsx:BanUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/ContextAuthModal.jsx",
+      "target": "function:client/src/components/modals/ContextAuthModal.jsx:ContextAuthModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/EligibilityDetectionFailModal.jsx",
+      "target": "function:client/src/components/modals/EligibilityDetectionFailModal.jsx:EligibilityDetectionFailModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/InappropriatePostModal.jsx",
+      "target": "function:client/src/components/modals/InappropriatePostModal.jsx:InappropriatePost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/LeaveModal.jsx",
+      "target": "function:client/src/components/modals/LeaveModal.jsx:LeaveModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/ProfileUpdateModal.jsx",
+      "target": "function:client/src/components/modals/ProfileUpdateModal.jsx:ProfileUpdateModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/ReportPostModal.jsx",
+      "target": "function:client/src/components/modals/ReportPostModal.jsx:ReportPostModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/TopicConflictModal.jsx",
+      "target": "function:client/src/components/modals/TopicConflictModal.jsx:TopicConflictModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/modals/UnbanUserModal.jsx",
+      "target": "function:client/src/components/modals/UnbanUserModal.jsx:UnbanUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/BannerMembersList.jsx",
+      "target": "function:client/src/components/moderator/BannerMembersList.jsx:BannerMembersList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/MainSection.jsx",
+      "target": "function:client/src/components/moderator/MainSection.jsx:MainSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/MembersList.jsx",
+      "target": "function:client/src/components/moderator/MembersList.jsx:MembersList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/ModeratorProfile.jsx",
+      "target": "function:client/src/components/moderator/ModeratorProfile.jsx:ModeratorProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/ModeratorsList.jsx",
+      "target": "function:client/src/components/moderator/ModeratorsList.jsx:ModeratorsList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/ReportedPost.jsx",
+      "target": "function:client/src/components/moderator/ReportedPost.jsx:ReportedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/ReportedPosts.jsx",
+      "target": "function:client/src/components/moderator/ReportedPosts.jsx:ReportedPosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:client/src/components/moderator/ViewReportedPost.jsx",
+      "target": "function:client/src/components/moderator/ViewReportedPost.jsx:ViewReportedPost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}
